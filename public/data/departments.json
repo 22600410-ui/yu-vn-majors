@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 2,
     "source": "https://www.yu.ac.kr/main/academics/university.do",
-    "crawledAt": "2026-12-14T07:38:51+00:00",
+    "crawledAt": "2026-12-20T21:24:00+00:00",
     "sourceLanguage": "ko",
     "languages": [
       "ko",
@@ -30,9 +30,9 @@
     },
     "copyright": "Nội dung gốc © Yeungnam University / 원문 저작권: 영남대학교",
     "untranslated": {
-      "vi": 296
+      "vi": 526
     },
-    "untranslatedCount": 296
+    "untranslatedCount": 526
   },
   "colleges": [
     {
@@ -89,12 +89,10 @@
           "careers": [
             {
               "category": {
-                "ko": "교육, 연구",
-                "vi": "Giáo dục, nghiên cứu"
+                "ko": "교육 및 연구"
               },
               "detail": {
-                "ko": "중·고교 교사, 교수, 연구원, 학원강사, 외국어로서의 한국어 교육자 등",
-                "vi": "Giáo viên trung học cơ sở và phổ thông, giảng viên đại học, nghiên cứu viên, giảng viên trung tâm, giáo viên dạy tiếng Hàn cho người nước ngoài…"
+                "ko": "중·고교 교사, 교수, 연구원, 외국어로서의 한국어 교육자 등"
               }
             },
             {
@@ -123,8 +121,7 @@
                 "vi": "Công chức"
               },
               "detail": {
-                "ko": "교육행정공무원, 입법공무원, 법원공무원, 정부행정관리자 등",
-                "vi": "Công chức hành chính giáo dục, công chức lập pháp, công chức tòa án, cán bộ quản lý hành chính nhà nước…"
+                "ko": "교육행정공무원, 입법공무원, 법원공무원, 정부행정 관리자 등"
               }
             },
             {
@@ -148,38 +145,32 @@
               "vi": "Thủ thư"
             },
             {
-              "ko": "중등학교2급정교사",
-              "vi": "Chứng chỉ giáo viên trung học hạng 2"
-            },
-            {
               "ko": "한국어교육능력검정시험",
               "vi": "Kỳ thi chứng nhận năng lực giảng dạy tiếng Hàn"
+            },
+            {
+              "ko": "중등학교2급정교사",
+              "vi": "Chứng chỉ giáo viên trung học hạng 2"
             }
           ],
           "programs": [
             {
-              "ko": "사회산업수요연계 전문가특강\n창작, 출판, 교육, 공무원, 기업 등 다양한 영역의 전문가 특강을 통해\n학생들의 진로 취업 설계에 도움을 줍니다.",
-              "vi": "Chuyên đề của chuyên gia gắn với nhu cầu xã hội – công nghiệp\nQua các buổi chuyên đề của chuyên gia trong nhiều lĩnh vực như sáng tác, xuất bản, giáo dục, công chức, doanh nghiệp,\nsinh viên được hỗ trợ định hướng nghề nghiệp và việc làm."
+              "ko": "사회산업수요연계 전문가특강\n창작, 출판, 교육, 공무원, 기업 등 다양한 영역의 전문가 특강"
             },
             {
-              "ko": "창작, 출판, 교육, 공무원, 기업 등 다양한 영역의 전문가 특강을 통해\n학생들의 진로 취업 설계에 도움을 줍니다.",
-              "vi": "Qua các buổi chuyên đề của chuyên gia trong nhiều lĩnh vực như sáng tác, xuất bản, giáo dục, công chức, doanh nghiệp,\nsinh viên được hỗ trợ định hướng nghề nghiệp và việc làm."
+              "ko": "창작, 출판, 교육, 공무원, 기업 등 다양한 영역의 전문가 특강"
             },
             {
-              "ko": "다문화시대 문학답사 프로그램\n내외국인 학생이 함께 한국문화를 이해하고 체험합니다.",
-              "vi": "Chương trình khảo sát văn học thời đại đa văn hóa\nSinh viên Hàn Quốc và sinh viên quốc tế cùng tìm hiểu và trải nghiệm văn hóa Hàn Quốc."
+              "ko": "다문화시대 문학답사 프로그램\n내·외국인 학생이 함께 한국문화를 이해하고 체험"
             },
             {
-              "ko": "내외국인 학생이 함께 한국문화를 이해하고 체험합니다.",
-              "vi": "Sinh viên Hàn Quốc và sinh viên quốc tế cùng tìm hiểu và trải nghiệm văn hóa Hàn Quốc."
+              "ko": "내·외국인 학생이 함께 한국문화를 이해하고 체험"
             },
             {
-              "ko": "내외국인 멘토-멘티 프로그램\n외국인 유학생 및 내국인 학생의 1대 1로 멘티와 멘토로 짝을 지어\n외국인학생에게 전공과목 학습 지원하는 한편, 상호문화 교류를 통한\n다문화 네트워크를 구축합니다.",
-              "vi": "Chương trình mentor – mentee giữa sinh viên Hàn Quốc và quốc tế\nDu học sinh quốc tế và sinh viên Hàn Quốc được ghép cặp 1:1 làm mentee và mentor,\nhỗ trợ du học sinh học các môn chuyên ngành, đồng thời xây dựng\nmạng lưới đa văn hóa qua giao lưu văn hóa hai chiều."
+              "ko": "내외국인 멘토-멘티 프로그램\n외국인 유학생 및 내국인 학생의 1대 1로 멘티와 멘토로 짝을 지어 외국인 학생에게 전공과목 학습 지원 및 상호 문화 교류"
             },
             {
-              "ko": "외국인 유학생 및 내국인 학생의 1대 1로 멘티와 멘토로 짝을 지어\n외국인학생에게 전공과목 학습 지원하는 한편, 상호문화 교류를 통한\n다문화 네트워크를 구축합니다.",
-              "vi": "Du học sinh quốc tế và sinh viên Hàn Quốc được ghép cặp 1:1 làm mentee và mentor,\nhỗ trợ du học sinh học các môn chuyên ngành, đồng thời xây dựng\nmạng lưới đa văn hóa qua giao lưu văn hóa hai chiều."
+              "ko": "외국인 유학생 및 내국인 학생의 1대 1로 멘티와 멘토로 짝을 지어 외국인 학생에게 전공과목 학습 지원 및 상호 문화 교류"
             },
             {
               "ko": "신진창작예술인 인증제 등 전공 특화 프로그램"
@@ -212,27 +203,30 @@
           },
           "phone": "053-810-3160",
           "slogan": {
-            "ko": "일본에 대한 이해부터, 나아가 교류까지! 일본 전문가 양성",
-            "vi": "Từ hiểu về Nhật Bản đến giao lưu với Nhật Bản! Đào tạo chuyên gia về Nhật Bản"
+            "ko": "지역에서 세계로, 미래로! 지역사회에 기여하고 세계에서 활약하며 미래의 가치를 창출하는 일본 전문가 양성"
           },
           "tags": [
             {
-              "ko": "가까운 이웃나라"
+              "ko": "차별화된 교환유학"
             },
             {
-              "ko": "일본어와 문화까지"
+              "ko": "지역일본학"
             },
             {
-              "ko": "일본을 제대로 아는 일어일문"
+              "ko": "번역프로젝트"
+            },
+            {
+              "ko": "디지털일본학"
+            },
+            {
+              "ko": "인터로컬 평화교류"
             }
           ],
           "description": {
-            "ko": "1979년 일어교육학과로 창설된 후 2005년도에 일어일문학과로 변경하여 현재에 이르고 있습니다. 국제화·개방화 시대의 요구에 따라 일본어학과 일본 문학을 체계적으로 이해하고, 일본문화에 대한 폭넓은 이해를 바탕으로 학문적 시야를 넓히며, 일본과의 교류에 이바지할 인재를 양성합니다. 더 나아가 21세기 국제화 시대에 요구되는 국제적인 지식과 안목을 갖춘 전문가와 국내·외에서 필요로 하는 인재를 양성하는 것을 교육목표로 삼고 있습니다.",
-            "vi": "Khoa được thành lập năm 1979 với tên Khoa Sư phạm tiếng Nhật, đến năm 2005 đổi thành Khoa Ngôn ngữ và Văn học Nhật như hiện nay. Đáp ứng yêu cầu của thời đại quốc tế hóa và mở cửa, khoa đào tạo nhân tài hiểu một cách hệ thống về ngôn ngữ học và văn học Nhật Bản, mở rộng tầm nhìn học thuật dựa trên hiểu biết sâu rộng về văn hóa Nhật Bản, và đóng góp cho giao lưu với Nhật Bản. Hơn nữa, mục tiêu giáo dục của khoa là đào tạo chuyên gia có kiến thức và tầm nhìn quốc tế mà thời đại toàn cầu hóa thế kỷ 21 đòi hỏi, cũng như nhân tài cần thiết ở trong và ngoài nước."
+            "ko": "일어일문학과는 ‘지역에서 세계로, 미래로’라는 비전을 세우고 “어디서나 하는 것은 기본, 어디서도 하지 않는 프로그램과 프로젝트”를 지속하고 있습니다. 일본어학, 일본문학, 일본문화를 이해하는 체계적인 커리큘럼은 기본이고, 전공을 지역과 연계한 번역출판 프로젝트, 디지털시대에 전공 영역을 확장하는 디지털일본학 커리큘럼, 미래사회 가치를 공유하는 국제교류 프로그램이 있습니다. 이렇게 특화된 프로그램은 전국 어디에도 없다고 자부합니다. “어디서도 하지 않는” 가치 있는 교육과 성과를 축적하는 곳, 그곳이 바로 명문입니다."
           },
           "majorGuide": {
-            "ko": "일본은 우리나라와 역사·문화·사회적으로 서로 영향을 주고받는 나라입니다. 따라서 어학·문학·역사·문화 등을 비교·연구해 볼 수 있는 국문학, 국사학, 사학을 부·복수 전공으로 선택할 수 있습니다. 또한, 세계화 시대에 발맞춰 일어일문을 전공으로 하며, 정치·행정학, 경제금융학, 경영학, 국제통상학 등의 부·복수전공을 선택한다면 유리할 것입니다.",
-            "vi": "Nhật Bản là quốc gia có ảnh hưởng qua lại với Hàn Quốc về lịch sử, văn hóa và xã hội. Vì vậy, sinh viên có thể chọn ngành phụ hoặc song ngành như Ngữ văn Hàn Quốc, Quốc sử, Sử học để so sánh và nghiên cứu ngôn ngữ, văn học, lịch sử, văn hóa. Ngoài ra, để bắt kịp thời đại toàn cầu hóa, khi học chuyên ngành tiếng Nhật và chọn thêm ngành phụ hoặc song ngành như Chính trị – Hành chính, Kinh tế – Tài chính, Quản trị kinh doanh, Thương mại quốc tế sẽ rất có lợi."
+            "ko": "일어일문학과는 일본어, 일본어학, 일본문학, 일본문화 등의 쳬계적 기본커리큘럼과 더불어 번역학, 지역문화와 일본, 디지털일본학, 지역문화 디지털데이터CDP와 같은 창의적이고 혁신적인 교육과정을 운영합니다."
           },
           "fields": [],
           "curriculum": [
@@ -243,8 +237,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "기초적인 교양과 기초 전공.",
-                "vi": "Kiến thức đại cương cơ bản và nền tảng chuyên ngành."
+                "ko": "일본어 기초, 현대일본 입문, 필수 교양"
               }
             },
             {
@@ -254,8 +247,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "기초문법, 작문, 회화, 일본문화.",
-                "vi": "Ngữ pháp cơ bản, viết, hội thoại, văn hóa Nhật Bản."
+                "ko": "일본어 심화, 일본어학 입문, 근대일본 입문, 일본문화"
               }
             },
             {
@@ -265,8 +257,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "심화학습으로서 고전문학, 어휘, 한자, 문법, 근대문학, 미디어 문화.",
-                "vi": "Học nâng cao: văn học cổ điển, từ vựng, chữ Hán, ngữ pháp, văn học cận đại, văn hóa truyền thông."
+                "ko": "일본어학 심화, 일본 현대문학, 번역학 입문, 디지털일본학"
               }
             },
             {
@@ -276,8 +267,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "문학사, 번역, 사상, 언어론.",
-                "vi": "Lịch sử văn học, biên dịch, tư tưởng, lý luận ngôn ngữ."
+                "ko": "어학 심화, 근대문학, 고전문학, 지역디지털데이터, 교직 이수"
               }
             }
           ],
@@ -299,18 +289,21 @@
               "vi": "Chứng chỉ JLPT/JPT"
             },
             {
-              "ko": "교원교육 이수 시 교원자격증 취득",
-              "vi": "Nhận chứng chỉ giáo viên khi hoàn thành chương trình sư phạm"
+              "ko": "교직 이수 시 교원자격증 취득"
             }
           ],
           "programs": [
             {
-              "ko": "교환학생제도 : 일어일문학과 학생은 일본의 24개 대학에 1년간 교환학생으로서 현지에서 학업을 수행할 수 있습니다. 또한 홋카이도 대학과는 실시간으로 이문화 수업 교류가 있으며, 天理대학이나 広島경제대학의 학생들과 우리 학과의 학생들과의 교류도 매년 행하고 있습니다.",
-              "vi": "Chương trình trao đổi sinh viên: Sinh viên khoa có thể sang học 1 năm tại 24 trường đại học của Nhật Bản dưới dạng sinh viên trao đổi. Ngoài ra, khoa có lớp học giao lưu liên văn hóa trực tuyến với Đại học Hokkaido và hằng năm tổ chức giao lưu với sinh viên Đại học Tenri và Đại học Kinh tế Hiroshima."
+              "ko": "차별화된 교환학생제도 : 일본의 수준 높은 24개 대학과 다양한 교환학생 프로그램 운영"
             },
             {
-              "ko": "학과 졸업요건 : 학과를 졸업하기 위해서는 JLPT 1급, JPT 740점 이상, TOEIC 900점 또는 TOEIC 700점과 JPT 700점을 동시에 취득하는 등 이 요건 중 한 가지를 충족한 후 졸업할 수 있습니다.",
-              "vi": "Điều kiện tốt nghiệp: Để tốt nghiệp, sinh viên phải đáp ứng một trong các điều kiện như JLPT N1, JPT từ 740 điểm trở lên, TOEIC 900 điểm, hoặc đồng thời có TOEIC 700 điểm và JPT 700 điểm."
+              "ko": "일본 역사문화 아카이브 프로젝트 : 2020년부터 전공 강의 기반으로 Wikipedia 플랫폼에 일본 역사문화 관련 콘텐츠 작성하고 아카이브하는 프로젝트"
+            },
+            {
+              "ko": "학부생 번역출판 프로젝트 : 2021년부터 학부생들이 지역 일본어 기록물을 공동 번역. 매년 1권씩 번역 출판. 전국에서 주목."
+            },
+            {
+              "ko": "지역문화 디지털데이터 프로젝트 : 2025년부터 전공 강의 기반으로 지역의 중요한 일본어 기록물 속 정보를 디지털데이터로 구축"
             }
           ],
           "admission": {
@@ -340,12 +333,11 @@
           },
           "phone": "053-810-2130",
           "slogan": {
-            "ko": "세계공용어 영어! 글로벌 세계관을 만나다",
-            "vi": "Tiếng Anh – ngôn ngữ chung của thế giới! Mở ra thế giới quan toàn cầu"
+            "ko": "세계공용어 영어, 세상을 만나다!"
           },
           "tags": [
             {
-              "ko": "영어전문가로의 도약"
+              "ko": "영어전문가로 도약"
             },
             {
               "ko": "영어 없이 살 수 있어?"
@@ -355,35 +347,13 @@
             }
           ],
           "description": {
-            "ko": "여러분은 영문학을 통해 수많은 작품의 의미와 문화적 맥락을 접하면서 영미 문화와 사회를 이해하고, 영어학을 통해 영어라는 언어에 관한 과학적이고 체계적인 전문 지식을 습득하며, 영어교육을 통해 영어교육자의 자질을 기르고, 원어민 교수진이 가르치는 영어 말하기와 쓰기 교과목을 통해 영어 구사력을 함양할 수 있습니다. 1947년에 설립되어 역사와 전통을 자랑하는 영어영문학과는 훌륭한 교수진과 체계적인 교육과정, 다양한 학생 지원 프로그램을 갖추고 경제계, 문화예술계, 언론계, 교육계 등 다양한 분야로 졸업생들을 배출해 왔습니다. 졸업생들은 국영기업체, 대기업, 외국인 기업체에서 일하거나 방송국 PD, 아나운서, 기자, 극작가, 교수, 교사, 승무원, 공무원, 법조인 등으로 활동하고 있습니다.",
-            "vi": "Qua văn học Anh, bạn sẽ tiếp xúc với ý nghĩa và bối cảnh văn hóa của vô số tác phẩm để hiểu văn hóa và xã hội Anh – Mỹ; qua ngôn ngữ học tiếng Anh, bạn sẽ có kiến thức chuyên môn khoa học và hệ thống về tiếng Anh; qua giáo dục tiếng Anh, bạn bồi dưỡng phẩm chất của nhà giáo dục; và qua các môn nói, viết do giảng viên bản ngữ giảng dạy, bạn nâng cao khả năng sử dụng tiếng Anh. Thành lập năm 1947 với bề dày lịch sử và truyền thống, khoa có đội ngũ giảng viên xuất sắc, chương trình học bài bản và nhiều chương trình hỗ trợ sinh viên, đã đào tạo cựu sinh viên làm việc trong nhiều lĩnh vực như kinh tế, văn hóa nghệ thuật, báo chí, giáo dục. Cựu sinh viên đang làm việc tại doanh nghiệp nhà nước, tập đoàn lớn, doanh nghiệp nước ngoài hoặc hoạt động với vai trò PD đài truyền hình, phát thanh viên, phóng viên, nhà viết kịch, giảng viên, giáo viên, tiếp viên, công chức, luật gia…"
+            "ko": "여러분은 영문학을 통해 수많은 영어 문장을 접하면서 영미 문화와 사회를 이해하고, 영어학을 통해 영어라는 언어에 관한 과학적이고 체계적인 전문 지식을 습득하며, 영어교육을 통해 영어교육자의 자질을 기르고, 원어민 교수진이 가르치는 영어 말하기와 쓰기 교과목을 통해 영어 구사력을 함양할 수 있습니다."
           },
           "majorGuide": {
             "ko": "교육과정은 영문학, 영어학, 영어교육, 영어구사훈련(실용영어), 산학연계전공교육 다섯 분야에 걸쳐 전공기초부터 심화까지 학년별로 체계적으로 구성되어 있습니다.",
             "vi": "Chương trình học được xây dựng bài bản theo từng năm, từ nền tảng đến chuyên sâu, trải rộng trên 5 lĩnh vực: văn học Anh, ngôn ngữ học tiếng Anh, giáo dục tiếng Anh, rèn luyện kỹ năng sử dụng tiếng Anh (tiếng Anh thực hành) và giáo dục chuyên ngành gắn với doanh nghiệp."
           },
-          "fields": [
-            {
-              "ko": "영문학 : 영미문학과 영미문화를 이해하기 위하여 영미문화와 사회, 영국문학사, 미국문학사, 영미소설, 영미시, 영미연극과뮤지컬, 시네마영어, 영미아동문학, 영미문학비평을 연구한다.",
-              "vi": "Văn học Anh: Để hiểu văn học và văn hóa Anh – Mỹ, sinh viên nghiên cứu văn hóa và xã hội Anh – Mỹ, lịch sử văn học Anh, lịch sử văn học Mỹ, tiểu thuyết Anh – Mỹ, thơ Anh – Mỹ, kịch và nhạc kịch Anh – Mỹ, tiếng Anh qua điện ảnh, văn học thiếu nhi Anh – Mỹ và phê bình văn học Anh – Mỹ."
-            },
-            {
-              "ko": "영어학 : 영어를 언어학적으로 탐구하기 위하여 영어발음과 실용영문법을 연습하고, 영어문장의구조와 영어구문과의미를 학습한다.",
-              "vi": "Ngôn ngữ học tiếng Anh: Để tìm hiểu tiếng Anh dưới góc độ ngôn ngữ học, sinh viên luyện phát âm và ngữ pháp tiếng Anh thực hành, học cấu trúc câu, cú pháp và ngữ nghĩa tiếng Anh."
-            },
-            {
-              "ko": "영어교육 : 영어교육론, 영어교육방법, 영어교재연구및지도법 공부를 통해 영어교육자의 자질을 기른다.",
-              "vi": "Giáo dục tiếng Anh: Bồi dưỡng phẩm chất của nhà giáo dục tiếng Anh qua các môn lý luận giáo dục tiếng Anh, phương pháp giảng dạy tiếng Anh, nghiên cứu giáo trình và phương pháp hướng dẫn."
-            },
-            {
-              "ko": "영어구사훈련(실용영어) : 영어회화, 영어작문, 영어인터뷰연습, 실무영어, 영어논리및논술 등 강도 높은 영어구사훈련을 통해 수준급의 영어구사력을 함양한다.",
-              "vi": "Rèn luyện kỹ năng sử dụng tiếng Anh (tiếng Anh thực hành): Nâng cao năng lực tiếng Anh ở trình độ cao qua luyện tập chuyên sâu như hội thoại, viết, luyện phỏng vấn, tiếng Anh công việc, lập luận và viết luận bằng tiếng Anh."
-            },
-            {
-              "ko": "산학연계전공교육 : 글로벌문화콘텐츠와항공서비스영어와 영어구문분석과응용 수업을 통해 사회가 요구하는 전공영어 역량을 고취한다.",
-              "vi": "Giáo dục chuyên ngành gắn với doanh nghiệp: Nâng cao năng lực tiếng Anh chuyên ngành mà xã hội cần qua các môn Nội dung văn hóa toàn cầu và tiếng Anh dịch vụ hàng không, Phân tích và ứng dụng cú pháp tiếng Anh."
-            }
-          ],
+          "fields": [],
           "curriculum": [
             {
               "year": 1,
@@ -403,8 +373,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "영어회화, 미국문학사, 영국문학사, 19세기영국소설, 영어발음과연습, 영어학습방법, 실용영문법과연습",
-                "vi": "Hội thoại tiếng Anh, Lịch sử văn học Mỹ, Lịch sử văn học Anh, Tiểu thuyết Anh thế kỷ 19, Phát âm tiếng Anh và luyện tập, Phương pháp học tiếng Anh, Ngữ pháp tiếng Anh thực hành và luyện tập"
+                "ko": "영어회화, 미국문학사, 영국문학사, 19세기영국소설, 영어발음과연습, 영어학습방법, 실용영문 법과연습"
               }
             },
             {
@@ -414,8 +383,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "영어작문, 글로벌문화콘텐츠와항공서비스영어, 현대영국연극과뮤지컬, 미국연극과뮤지컬, 영화로만나는셰익스피어, 시네마영어, 근대영미시, 18세기영국소설, 근대미국소설, 영어교재연구및지도법, 영어문장의구조, 영어구문과의미, 영어구문분석과응용, 서양어문학과진로개발",
-                "vi": "Viết tiếng Anh, Nội dung văn hóa toàn cầu và tiếng Anh dịch vụ hàng không, Kịch và nhạc kịch Anh hiện đại, Kịch và nhạc kịch Mỹ, Shakespeare qua điện ảnh, Tiếng Anh qua điện ảnh, Thơ Anh – Mỹ cận đại, Tiểu thuyết Anh thế kỷ 18, Tiểu thuyết Mỹ cận đại, Nghiên cứu giáo trình và phương pháp dạy tiếng Anh, Cấu trúc câu tiếng Anh, Cú pháp và ngữ nghĩa tiếng Anh, Phân tích và ứng dụng cú pháp tiếng Anh, Ngôn ngữ văn học phương Tây và phát triển nghề nghiệp"
+                "ko": "영어작문, 글로벌문화콘텐츠와항공서비스영어, 현대영국연극과뮤지컬, 미국연극과뮤지컬, 영화로만나는셰익스피어, 시네마영어, 근대영미시, 18세기영국소설, 근대미국소설, 영어교재연구 및지도법, 영어문장의구조, 영어구문과의미, 영어구문분석과응용, 서양어문학과진로개발"
               }
             },
             {
@@ -481,24 +449,16 @@
           ],
           "programs": [
             {
-              "ko": "원어(영어)연극 공연",
-              "vi": "Biểu diễn kịch bằng tiếng Anh"
+              "ko": "원어(영어) 연극 공연: 매년 영어영문학과 학생들은 비평적으로나 문화적으로 의미 있는 공연 작품을 선정하고 대본을 분석하면서 영미 연극과 뮤지컬에 대해 생동감 있는 공부를 합니다. 공연 준비 과정에서는 reading부터 dress rehearsal까지 여러 단계의 연습과 리허설 과정을 거치면서 다양한 경험을 할 수 있습니다."
             },
             {
-              "ko": "방학 중 영어에세이쓰기 집중 교육",
-              "vi": "Khóa học chuyên sâu viết tiểu luận tiếng Anh trong kỳ nghỉ"
+              "ko": "학자문위원회: 금융, 문화, 법조, 항공서비스 분야의 전문가들이 교육과정과 내용에 대해 자문하여 사회 변화와 수요에 맞도록 교육내용을 개선하고 학생들의 취업을 돕습니다."
             },
             {
-              "ko": "방학 중 영어대본을 이용한 영어구사 훈련",
-              "vi": "Luyện kỹ năng sử dụng tiếng Anh qua kịch bản tiếng Anh trong kỳ nghỉ"
+              "ko": "방학 중 영어에세이쓰기 집중 교육, 방학 중 영어대본을 활용한 영어구사훈련"
             },
             {
-              "ko": "영어장기자랑대회",
-              "vi": "Cuộc thi tài năng tiếng Anh"
-            },
-            {
-              "ko": "영미와 유럽권 교환학생 프로그램 참여",
-              "vi": "Tham gia chương trình trao đổi sinh viên tại Anh, Mỹ và châu Âu"
+              "ko": "영미·유럽권 교환학생 프로그램 등"
             }
           ],
           "admission": {
@@ -528,7 +488,7 @@
                 "vi": "Văn học Pháp"
               },
               "links": {
-                "official": null,
+                "official": "https://www.yu.ac.kr/main/academics/french.do",
                 "homepage": "http://french.yu.ac.kr/"
               }
             },
@@ -538,112 +498,31 @@
                 "vi": "Văn hóa ngôn ngữ Đức"
               },
               "links": {
-                "official": null,
+                "official": "https://www.yu.ac.kr/main/academics/gori.do",
                 "homepage": "http://gori.yu.ac.kr/"
               }
             }
           ],
           "links": {
-            "official": "https://www.yu.ac.kr/main/academics/europe.do",
+            "official": null,
             "homepage": "https://europe.yu.ac.kr/"
           },
           "phone": "053-810-2180",
           "slogan": {
-            "ko": "한국과 유럽을 잇는 인재양성의 요람",
-            "vi": "Cái nôi đào tạo nhân tài kết nối Hàn Quốc và châu Âu"
+            "ko": ""
           },
-          "tags": [
-            {
-              "ko": "번역기 어플은 이제 그만!"
-            },
-            {
-              "ko": "프랑스에서 독일까지!"
-            }
-          ],
+          "tags": [],
           "description": {
-            "ko": "유럽은 정치, 학문, 문화, 예술, 테크놀로지 등 많은 분야에서 세계적으로 큰 영향을 끼치고 있으며, 미국 문화의 범람에 맞서 고유한 문화적 정체성을 유지하고자 노력하는 자부심 가득 찬 대륙입니다. 우리 유럽언어문화학부는 프랑스와 독일의 언어를 익히고 문학과 문화에 대한 심도 있는 지식을 바탕으로 인간과 세계를 이해하고 제반 영역에서 한국과 유럽의 교류를 위해 필요한 국제적인 안목과 능력을 갖춘 인재를 길러내는 것을 목표로 합니다.",
-            "vi": "Châu Âu có ảnh hưởng lớn trên thế giới trong nhiều lĩnh vực như chính trị, học thuật, văn hóa, nghệ thuật, công nghệ, và là châu lục đầy tự hào nỗ lực giữ gìn bản sắc văn hóa riêng trước làn sóng văn hóa Mỹ. Khoa Ngôn ngữ và Văn hóa Châu Âu đặt mục tiêu đào tạo nhân tài học ngôn ngữ Pháp và Đức, hiểu con người và thế giới trên nền tảng kiến thức sâu về văn học và văn hóa, có tầm nhìn và năng lực quốc tế cần thiết cho giao lưu giữa Hàn Quốc và châu Âu trong mọi lĩnh vực."
+            "ko": ""
           },
           "majorGuide": {
-            "ko": "유럽언어문화학부에서는 유럽의 핵심 국가인 프랑스와 독일의 언어와 문화를 배웁니다. 입학 후 2학기 동안 프랑스어와 독일어, 기타 교양 과목을 이수한 후, 프랑스어문 전공과 독일언어문화 전공 중 하나를 선택, 지원하게 됩니다.",
-            "vi": "Khoa Ngôn ngữ và Văn hóa Châu Âu dạy ngôn ngữ và văn hóa của Pháp và Đức – hai quốc gia cốt lõi của châu Âu. Sau khi nhập học và hoàn thành 2 học kỳ tiếng Pháp, tiếng Đức cùng các môn đại cương khác, sinh viên chọn và đăng ký một trong hai chuyên ngành: Văn học Pháp hoặc Văn hóa ngôn ngữ Đức."
+            "ko": ""
           },
-          "fields": [
-            {
-              "ko": "프랑스어문 전공\n체계적인 프랑스어 학습을 통해 프랑스 문학과 문화에 대한 전문가적인 식견과 한국과 프랑스 두 나라 사이의 문화교류에 필요한 소양을 갖춘 인재들을 길러내는 것을 목표로 합니다.",
-              "vi": "Chuyên ngành Văn học Pháp\nThông qua việc học tiếng Pháp một cách bài bản, chuyên ngành đặt mục tiêu đào tạo nhân tài có hiểu biết chuyên sâu về văn học, văn hóa Pháp và có năng lực cần thiết cho giao lưu văn hóa giữa Hàn Quốc và Pháp."
-            },
-            {
-              "ko": "체계적인 프랑스어 학습을 통해 프랑스 문학과 문화에 대한 전문가적인 식견과 한국과 프랑스 두 나라 사이의 문화교류에 필요한 소양을 갖춘 인재들을 길러내는 것을 목표로 합니다.",
-              "vi": "Thông qua việc học tiếng Pháp một cách bài bản, chuyên ngành đặt mục tiêu đào tạo nhân tài có hiểu biết chuyên sâu về văn học, văn hóa Pháp và có năng lực cần thiết cho giao lưu văn hóa giữa Hàn Quốc và Pháp."
-            },
-            {
-              "ko": "프랑스어문 전공 교과목\n어학관련 : 기초프랑스어, 생활프랑스어, 프랑스어로 표현하기, 프랑스어 글쓰기, 프랑스어회화, 델프프랑스어, 비즈니스프랑스어, 프랑스어번역연습\n문학및문화 : 프랑스동화읽기, 프랑스어작품읽기, 프랑스소설, 프랑스영화읽기, 프랑스공연예술의이해, 프랑스시, 프랑스도시문화, 프랑스문학과예술, 프랑스샹송의이해와감상"
-            },
-            {
-              "ko": "어학관련 : 기초프랑스어, 생활프랑스어, 프랑스어로 표현하기, 프랑스어 글쓰기, 프랑스어회화, 델프프랑스어, 비즈니스프랑스어, 프랑스어번역연습",
-              "vi": "Ngôn ngữ: Tiếng Pháp cơ bản, Tiếng Pháp đời sống, Diễn đạt bằng tiếng Pháp, Viết tiếng Pháp, Hội thoại tiếng Pháp, Tiếng Pháp DELF, Tiếng Pháp thương mại, Luyện dịch tiếng Pháp"
-            },
-            {
-              "ko": "문학및문화 : 프랑스동화읽기, 프랑스어작품읽기, 프랑스소설, 프랑스영화읽기, 프랑스공연예술의이해, 프랑스시, 프랑스도시문화, 프랑스문학과예술, 프랑스샹송의이해와감상"
-            },
-            {
-              "ko": "독일언어문화 전공\n보편적인 교양과 지도적인 인격을 배양하면서, 현대사회의 국제화 흐름에 능동적으로 참여할 수 있는 독일 전문가를 양성하는데 교육의 목표를 둡니다.",
-              "vi": "Chuyên ngành Văn hóa ngôn ngữ Đức\nMục tiêu giáo dục là đào tạo chuyên gia về Đức có kiến thức rộng, nhân cách lãnh đạo và có thể chủ động tham gia vào xu thế quốc tế hóa của xã hội hiện đại."
-            },
-            {
-              "ko": "보편적인 교양과 지도적인 인격을 배양하면서, 현대사회의 국제화 흐름에 능동적으로 참여할 수 있는 독일 전문가를 양성하는데 교육의 목표를 둡니다.",
-              "vi": "Mục tiêu giáo dục là đào tạo chuyên gia về Đức có kiến thức rộng, nhân cách lãnh đạo và có thể chủ động tham gia vào xu thế quốc tế hóa của xã hội hiện đại."
-            },
-            {
-              "ko": "독일언어문화 전공 교과목\n어학관련 : 기초독일어, 기초독문법, 생활독일어, 초급독일어회회, 초급독일어연습, 독일어번역, 중급독일어, B1대비반\n문학및문화 : 독어독문학입문, 독일역사와문화, 독일작가와작품, 현대독일의언어문화, 독일드라마의이해, 유럽의영화예술, 독일광고와커뮤니케이션, 독일미디어의이해",
-              "vi": "Các môn học chuyên ngành Văn hóa ngôn ngữ Đức\nNgôn ngữ: Tiếng Đức cơ bản, Ngữ pháp tiếng Đức cơ bản, Tiếng Đức đời sống, Hội thoại tiếng Đức sơ cấp, Luyện tập tiếng Đức sơ cấp, Dịch tiếng Đức, Tiếng Đức trung cấp, Lớp luyện thi B1\nVăn học và văn hóa: Nhập môn ngôn ngữ và văn học Đức, Lịch sử và văn hóa Đức, Nhà văn và tác phẩm Đức, Văn hóa ngôn ngữ Đức hiện đại, Hiểu kịch Đức, Nghệ thuật điện ảnh châu Âu, Quảng cáo và truyền thông Đức, Hiểu truyền thông Đức"
-            },
-            {
-              "ko": "어학관련 : 기초독일어, 기초독문법, 생활독일어, 초급독일어회회, 초급독일어연습, 독일어번역, 중급독일어, B1대비반",
-              "vi": "Ngôn ngữ: Tiếng Đức cơ bản, Ngữ pháp tiếng Đức cơ bản, Tiếng Đức đời sống, Hội thoại tiếng Đức sơ cấp, Luyện tập tiếng Đức sơ cấp, Dịch tiếng Đức, Tiếng Đức trung cấp, Lớp luyện thi B1"
-            },
-            {
-              "ko": "문학및문화 : 독어독문학입문, 독일역사와문화, 독일작가와작품, 현대독일의언어문화, 독일드라마의이해, 유럽의영화예술, 독일광고와커뮤니케이션, 독일미디어의이해",
-              "vi": "Văn học và văn hóa: Nhập môn ngôn ngữ và văn học Đức, Lịch sử và văn hóa Đức, Nhà văn và tác phẩm Đức, Văn hóa ngôn ngữ Đức hiện đại, Hiểu kịch Đức, Nghệ thuật điện ảnh châu Âu, Quảng cáo và truyền thông Đức, Hiểu truyền thông Đức"
-            }
-          ],
+          "fields": [],
           "curriculum": [],
-          "careers": [
-            {
-              "category": {
-                "ko": ""
-              },
-              "detail": {
-                "ko": "무역해외영업, 항공·관광·호텔, 교육, 유통·마케팅·홍보, 문화·공연예술, 언론방송, 금융, 다문화·외국어지원, 번역가·통역가, 작가·방송작가·방송리포터, 출판사, 광고기획, 출입국관리공무원, 여행관광가이드",
-                "vi": "Kinh doanh thương mại quốc tế, hàng không – du lịch – khách sạn, giáo dục, phân phối – marketing – PR, văn hóa – nghệ thuật biểu diễn, báo chí – truyền hình, tài chính, hỗ trợ đa văn hóa – ngoại ngữ, biên dịch – phiên dịch, nhà văn – biên kịch – phóng viên truyền hình, nhà xuất bản, lên kế hoạch quảng cáo, công chức quản lý xuất nhập cảnh, hướng dẫn viên du lịch"
-              }
-            }
-          ],
-          "certificates": [
-            {
-              "ko": "프랑스어능력시험 DELF A, B",
-              "vi": "Kỳ thi năng lực tiếng Pháp DELF A, B"
-            },
-            {
-              "ko": "독일어능력시험, Goethe-Zertifikat B1",
-              "vi": "Kỳ thi năng lực tiếng Đức, Goethe-Zertifikat B1"
-            }
-          ],
-          "programs": [
-            {
-              "ko": "교환학생 프로그램 : 프랑스와 독일의 대학에 파견",
-              "vi": "Chương trình trao đổi sinh viên: cử sinh viên sang các trường đại học ở Pháp và Đức"
-            },
-            {
-              "ko": "LINC+ 사업에 참여하여 학생들에게 취업에 도움이 되는 다양한 프로그램에 참여할 수 있는 기회 제공. 현장실습, 캡스톤디자인, 취업역량강화사업, 산업체 상호교류교육 등",
-              "vi": "Tham gia dự án LINC+, tạo cơ hội cho sinh viên tham gia nhiều chương trình hỗ trợ việc làm: thực tập thực tế, capstone design, nâng cao năng lực việc làm, đào tạo giao lưu với doanh nghiệp…"
-            },
-            {
-              "ko": "자매대학",
-              "vi": "Trường đại học kết nghĩa"
-            }
-          ],
+          "careers": [],
+          "certificates": [],
+          "programs": [],
           "admission": {
             "freshman": {
               "majors": [
@@ -884,24 +763,54 @@
             }
           ],
           "description": {
-            "ko": "1969년 학과 개설 이후 역사 연구 및 학습의 중심지로 기능하였고 국사학과와 사학과로 분리되어 운영되다 2015년 종합적인 학과 발전을 위해 역사학과로 통합되었습니다. 역사학과는 한국사 뿐만 아닌 동양사, 서양사 등 세계사 전반에 대한 역사적 사실을 학습하고 연구하고 있습니다. 현재까지도 올바른 역사 교육과 심도 깊은 연구를 위해 학과 교수님들과 학부생들이 활발하게 활동하고 있습니다.",
-            "vi": "Từ khi mở khoa năm 1969, khoa đã là trung tâm nghiên cứu và học tập lịch sử; sau thời gian vận hành tách thành Khoa Quốc sử và Khoa Sử học, năm 2015 hai khoa được hợp nhất thành Khoa Lịch sử học để phát triển toàn diện. Khoa học tập và nghiên cứu sự kiện lịch sử không chỉ của Hàn Quốc mà của toàn bộ lịch sử thế giới như lịch sử phương Đông, phương Tây. Đến nay, giảng viên và sinh viên của khoa vẫn tích cực hoạt động vì giáo dục lịch sử đúng đắn và nghiên cứu chuyên sâu."
+            "ko": "역사학과는 한국사뿐만 아닌 동양사, 서양사 등 세계사 전반에 대한 역사적 사실을 학습하고 연구하고 있습니다. 현재까지도 올바른 역사 교육과 심도깊은 연구를 위해 학과 교수님들과 학부생들이 활발하게 활동하고 있습니다. 영남대학교 역사학과는 1969년 학과 개설 이후 역사 연구 및 학습의 중심지로 기능하면서 국사학과와 사학과로 분리되어 운영되었습니다. 이후 2015년 종합적인 학과 발전을 위해 역사학과로 통합되었습니다."
           },
           "majorGuide": {
-            "ko": "역사학과에서는 한국사를 비롯하여 동양사, 서양사 등 세계사 전반에 대한 역사적 사실을 학습하고 연구합니다.",
-            "vi": "Khoa Lịch sử học học tập và nghiên cứu sự kiện lịch sử của toàn bộ lịch sử thế giới, bao gồm lịch sử Hàn Quốc, lịch sử phương Đông và phương Tây."
+            "ko": "역사학과는 한국사뿐만 아닌 동양사, 서양사 등 세계사 전반에 대한 역사적 사실을 학습하고 연구하고 있습니다. 현재까지도 올바른 역사 교육과 심도깊은 연구를 위해 학과 교수님들과 학부생들이 활발하게 활동하고 있습니다. 영남대학교 역사학과는 1969년 학과 개설 이후 역사 연구 및 학습의 중심지로 기능하면서 국사학과와 사학과로 분리되어 운영되었습니다. 이후 2015년 종합적인 학과 발전을 위해 역사학과로 통합되었습니다."
           },
-          "fields": [
+          "fields": [],
+          "curriculum": [
             {
-              "ko": "한국사 영역: 고대사, 중세사, 조선시대사, 근대사, 현대사 등의 시대사 연구과정과 함께 경제사, 실학사상사, 한국근대사의 쟁점, 일제 식민정책사, 한국근대민족운동사, 인물한국사 등의 심층 연구과정도 개설되어 있습니다. 매년 국내 답사를 진행하며 역사 이해의 폭을 넓히고 있습니다.",
-              "vi": "Lịch sử Hàn Quốc: Bên cạnh các khóa học theo thời kỳ như cổ đại, trung đại, thời Joseon, cận đại và hiện đại, khoa còn mở các khóa chuyên sâu như lịch sử kinh tế, lịch sử tư tưởng Thực học, các vấn đề tranh luận của lịch sử cận đại Hàn Quốc, lịch sử chính sách thuộc địa của Nhật, lịch sử phong trào dân tộc cận đại và lịch sử Hàn Quốc qua nhân vật. Hằng năm khoa tổ chức các chuyến khảo sát thực địa trong nước để mở rộng hiểu biết về lịch sử."
+              "year": 1,
+              "label": {
+                "ko": "1학년",
+                "vi": "Năm 1"
+              },
+              "text": {
+                "ko": "한국사의이해, 동아시아사의이해, 서양사의이해, 역사연구와디지털인문학의기초"
+              }
             },
             {
-              "ko": "동양사·서양사 등의 세계사 영역: 중국, 일본, 동남아시아를 포함한 동아시아의 역사와 영국, 미국, 독일, 이탈리아, 러시아를 포함한 서양의 역사에 대한 정치, 경제 사회 및 문화의 실용적인 지식을 학습하고 있습니다. 아울러 현장 학습을 통한 이해의 심화를 위하여 정기적으로 중국, 일본 및 유럽의 역사 유적지를 답사하며 역사적 감각을 키우고 있습니다.",
-              "vi": "Lịch sử thế giới (phương Đông và phương Tây): Sinh viên học kiến thức thực tiễn về chính trị, kinh tế, xã hội và văn hóa của lịch sử Đông Á (Trung Quốc, Nhật Bản, Đông Nam Á) và lịch sử phương Tây (Anh, Mỹ, Đức, Ý, Nga). Để hiểu sâu hơn qua học tập thực tế, khoa định kỳ tổ chức khảo sát các di tích lịch sử ở Trung Quốc, Nhật Bản và châu Âu, giúp phát triển cảm quan lịch sử."
+              "year": 2,
+              "label": {
+                "ko": "2학년",
+                "vi": "Năm 2"
+              },
+              "text": {
+                "ko": "한국고대사, 한국근대사, 동아시아고대사, 동아시아중세사, 고려시대사, 서양사강독, 사학개론, 조선후기사, 디지털인문학의입문과 탐색, 일본의역사와문화, 답사를위한동아시아지역사 서양고중세사, 지역사탐구와디지털재생"
+              }
+            },
+            {
+              "year": 3,
+              "label": {
+                "ko": "3학년",
+                "vi": "Năm 3"
+              },
+              "text": {
+                "ko": "조선전기사, 한국현대사, 동아시아근대사, 동아시아현대사, 서양근대사, 서양현대사, 서양의인물과사상, 한국사상사, 동아시아사적강독, 조선의사회와문화, 한국고대사특강, 한국사회경제사, 한전통시대생활사, 동남아시아사, 영국의역사와문화, 역사교육론, 역사교재연구및지도법, 역사문화와진로개발, 캡스톤디자인(역사), 한국근현대사특강, 현장실습1(역사)"
+              }
+            },
+            {
+              "year": 4,
+              "label": {
+                "ko": "4학년",
+                "vi": "Năm 4"
+              },
+              "text": {
+                "ko": "한국지방사, 조선시대사특강, 한국근대민족운동사, 실크로드와유목민의역사, 중국의인물과사상, 서양사연습, 역사논리및논술, 현장실습2(역사)"
+              }
             }
           ],
-          "curriculum": [],
           "careers": [
             {
               "category": {
@@ -965,20 +874,19 @@
             },
             {
               "category": {
-                "ko": ""
-              },
-              "detail": {
                 "ko": "지역 전문가",
                 "vi": "Chuyên gia khu vực"
+              },
+              "detail": {
+                "ko": ""
               }
             },
             {
               "category": {
-                "ko": ""
+                "ko": "통번역가"
               },
               "detail": {
-                "ko": "통번역가 등",
-                "vi": "Biên phiên dịch viên…"
+                "ko": ""
               }
             }
           ],
@@ -1041,12 +949,6 @@
               "ko": "박물관 큐레이터의 꿈이 시작되는 곳"
             },
             {
-              "ko": "문화와 함께 떠나는 여행"
-            },
-            {
-              "ko": "함께 떠날래?"
-            },
-            {
               "ko": "지역문화기획",
               "vi": "Hoạch định văn hóa địa phương"
             },
@@ -1055,8 +957,7 @@
             }
           ],
           "description": {
-            "ko": "영남대학교 문화인류학과는 1972년 전국 최초로 설립되었으며, ‘지역문화전문가’ 양성의 오랜 전통이 있습니다. 문화인류학은 문화다양성을 탐구하는 학문입니다. 문화인류학과는 인류학, 고고학, 민속학의 학제연구와 융합교육을 실천하고 있으며, 학생들은 이론 뿐 아니라 다양한 현장실습의 기회를 통해 깊이 있는 문화연구를 할 수 있습니다. 문화인류학과는 그간의 학문적 성과를 인정받아 2020년에는 한국연구재단 4단계 BK21 사업에 선정(“지역재생을 위한 문화유산 큐레이팅” 교육연구팀)되는 쾌거를 이루었습니다.",
-            "vi": "Khoa Văn hóa nhân loại của Đại học Yeungnam được thành lập năm 1972, là khoa đầu tiên của cả nước, có truyền thống lâu đời đào tạo 'chuyên gia văn hóa địa phương'. Nhân học văn hóa là ngành nghiên cứu sự đa dạng văn hóa. Khoa thực hiện nghiên cứu liên ngành và đào tạo hội tụ giữa nhân học, khảo cổ học và dân tộc học; sinh viên có thể nghiên cứu văn hóa chuyên sâu không chỉ qua lý thuyết mà còn qua nhiều cơ hội thực tập thực địa. Nhờ thành tựu học thuật được công nhận, năm 2020 khoa đã được chọn vào dự án BK21 giai đoạn 4 của Quỹ Nghiên cứu Quốc gia Hàn Quốc (nhóm nghiên cứu – giáo dục 'Curating di sản văn hóa vì tái sinh địa phương')."
+            "ko": "문화인류학은 문화다양성을 탐구하는 학문입니다. 문화인류학과는 인류학, 고고학, 민속학의 학제연구와 융합교육을 실천하고 있으며, 학생들은 이론을 기반으로 다양한 현장실습의 기회를 통해 깊이 있는 문화연구를 할 수 있습니다. 영남대학교 문화인류학과는 1972년 전국 최초로 설립되었으며, ‘지역문화전문가’ 양성의 오랜 전통이 있습니다. 또한 그간의 학문적 성과를 인정받아 2020년에는 한국연구재단 4단계 BK21 사업에 선정(“지역재생을 위한 문화유산 큐레이팅” 교육연구팀)되는 쾌거를 이루었습니다."
           },
           "majorGuide": {
             "ko": ""
@@ -1102,8 +1003,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "현대고고학의 이해, 선사고고학, 박물관학, 지역문화기획, 공동체와민속문화, 인류학연구방법",
-                "vi": "Hiểu khảo cổ học hiện đại, Khảo cổ học tiền sử, Bảo tàng học, Hoạch định văn hóa địa phương, Cộng đồng và văn hóa dân gian, Phương pháp nghiên cứu nhân học"
+                "ko": "현대고고학의이해, 선사시대고고문화, 박물관학, 지역문화기획, 공동체와민속문화, 인류학연구방법, 경제와사회, 문화유산조사실습, 한국인과한국문화, 현대가족과혼인"
               }
             },
             {
@@ -1113,8 +1013,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "문화와산업, 민속문화와콘텐츠, 역사고고학, 도시의문화, 동아시아고고학, 문화변동과문화유산, 아시아인의삶과문화",
-                "vi": "Văn hóa và công nghiệp, Văn hóa dân gian và nội dung, Khảo cổ học lịch sử, Văn hóa đô thị, Khảo cổ học Đông Á, Biến đổi văn hóa và di sản văn hóa, Đời sống và văn hóa người châu Á"
+                "ko": "구술사와디지털아카이브, 민속문화와콘텐츠, 역사시대고고문화, 도시의문화, 동아시아고고학, 문화변동과문화유산, 아시아소수종족과문화, 고고유산실습과활용, 한국고고학, 현장의인류학, 기술의고고학, 대중고고학, 동아시아고고문화, 역사교육론, 역사교재연구및지도법, 역사문화와진로개발, 현장실습(문화인류)"
               }
             },
             {
@@ -1124,8 +1023,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "구술사와생활사, 민속과박물관, 박물관전시기획, 영상과문화, 유라시아고고학",
-                "vi": "Lịch sử truyền miệng và lịch sử đời sống, Dân gian và bảo tàng, Lên kế hoạch triển lãm bảo tàng, Hình ảnh và văn hóa, Khảo cổ học Á – Âu"
+                "ko": "민속과박물관, 박물관전시기획, 영상과문화, 실크로드고고학, 지역재생과문화유산콘텐츠, 문화인류학과현대사회, 놀이·관광·문화, 역사논리및논술, 로컬콘텐츠캡스톤디자인"
               }
             }
           ],
@@ -1225,8 +1123,7 @@
             }
           ],
           "description": {
-            "ko": "수학은 다양한 수학적 대상을 뜨거운 창의성과 차가운 논리로 표현해주는 과학의 언어입니다. 고도로 정밀화된 현대 사회의 거의 모든 분야에서 수학적 논리에 대한 수요가 증가하고 있습니다. 특히 4차 산업혁명이 가속화됨에 따라, 알고리즘 개발에 있어서 그 수요는 점점 더 커지고 있습니다. 우리 수학과는 이러한 사회적 수요에 부응하는 창의적이고 논리적인 인재의 양성을 목표로 합니다.",
-            "vi": "Toán học là ngôn ngữ của khoa học, biểu đạt các đối tượng toán học đa dạng bằng sự sáng tạo nồng nhiệt và tư duy logic lạnh lùng. Trong hầu hết mọi lĩnh vực của xã hội hiện đại được chính xác hóa cao độ, nhu cầu về tư duy toán học ngày càng tăng. Đặc biệt khi Cách mạng công nghiệp 4.0 tăng tốc, nhu cầu này trong phát triển thuật toán ngày càng lớn. Khoa Toán đặt mục tiêu đào tạo nhân tài sáng tạo và logic đáp ứng nhu cầu đó của xã hội."
+            "ko": "수학은 다양한 수학적 대상을 뜨거운 창의성과 차가운 논리로 표현하는 과학의 언어입니다. 고도로 정밀화된 현대 사회의 거의 모든 분야에서 수학적 논리에 대한 수요가 증가하고 있습니다. 특히 4차 산업혁명이 가속화됨에 따라, 알고리즘 개발에 있어서 그 수요는 점점 더 커지고 있습니다. 우리 수학과는 이러한 사회적 수요에 부응하는 창의적이고 논리적인 인재의 양성을 목표로 합니다."
           },
           "majorGuide": {
             "ko": "수학과에서는 함수의 연속, 미분과 적분에 대하여 더 깊게 공부하는 해석학분야, 수의 체계를 이해하고 다양한 집합에 계산 체계를 부여해보는 대수학분야, 컵과 도넛 같은 여러 물체의 모양이 같고 다름을 설명하는 위상수학/기하학분야, 다양한 사회, 과학적 현상을 수학적으로 표현하고 풀어내는 응용수학분야를 공부합니다.",
@@ -1298,14 +1195,13 @@
                 "vi": "Học lên cao học"
               },
               "detail": {
-                "ko": ""
+                "ko": "일반대학원 또는 교육대학원"
               }
             }
           ],
           "certificates": [
             {
-              "ko": "교원자격증\n교육 분야에 관심이 있는 학생은 수학과 재학 중 중등교원 자격증을 취득할 수 있습니다. 또한, 졸업 후에도 교육대학원에 진학하여 중등교원 자격증을 취득할 수도 있습니다.",
-              "vi": "Chứng chỉ giáo viên\nSinh viên quan tâm đến giáo dục có thể lấy chứng chỉ giáo viên trung học trong thời gian học tại Khoa Toán. Ngoài ra, sau khi tốt nghiệp cũng có thể học cao học sư phạm để lấy chứng chỉ giáo viên trung học."
+              "ko": "교원자격증\n재학 중 교직이수를 통한 중등교원 자격증 취득 또는 졸업 후 교육대학원 진학 후 중등교원 자격증 취득"
             }
           ],
           "programs": [],
@@ -1341,7 +1237,7 @@
           },
           "tags": [
             {
-              "ko": "4차혁명시대 핵심역량"
+              "ko": "데이터 수집부터 빅데이터 분석까지"
             },
             {
               "ko": "데이터분석"
@@ -1351,18 +1247,13 @@
             },
             {
               "ko": "통계학고수"
-            },
-            {
-              "ko": "데이터 수집부터 빅데이터 분석까지 A to Z"
             }
           ],
           "description": {
-            "ko": "통계학은 데이터 수집과정을 설계하고 데이터를 요약, 설명하며 결론 혹은 일반성을 이끌어내는데 쓰이는 원리와 방법을 다루는 학문입니다. 통계학은 오늘날 자연과학, 의학, 공학, 사회과학 등 거의 모든 학문분야와 산업체에서 폭넓게 활용되고 있으며 4차혁명 시대를 맞아 빅데이터 분석 관련 분야를 위시하여 그 적용분야가 더욱 확대되고 보편화되고 있습니다. 영남대학교 통계학과는 1981년 설립 이래 통계학의 학문적 기반을 구축케 하고 올바른 데이터수집 능력과 다양한 데이터분석 방법을 습득시켜 4차혁명 시대를 선도하는 인재를 양성하는 것을 목표로 합니다.",
-            "vi": "Thống kê học là ngành nghiên cứu các nguyên lý và phương pháp thiết kế quá trình thu thập dữ liệu, tóm tắt, mô tả dữ liệu và rút ra kết luận hay tính khái quát. Ngày nay thống kê được ứng dụng rộng rãi trong hầu hết các ngành học và doanh nghiệp như khoa học tự nhiên, y học, kỹ thuật, khoa học xã hội; và trong thời đại Cách mạng 4.0, phạm vi ứng dụng càng mở rộng và phổ biến, đặc biệt là lĩnh vực phân tích dữ liệu lớn. Từ khi thành lập năm 1981, Khoa Thống kê của Đại học Yeungnam đặt mục tiêu xây dựng nền tảng học thuật về thống kê, giúp sinh viên có năng lực thu thập dữ liệu đúng đắn và nắm vững các phương pháp phân tích dữ liệu đa dạng, đào tạo nhân tài dẫn đầu thời đại Cách mạng 4.0."
+            "ko": "통계학은 데이터 수집과정을 설계하고 데이터를 요약, 설명하며 결론 혹은 일반성을 이끌어내는데 쓰이는 원리와 방법을 다루는 학문입니다. 통계학은 오늘날 자연과학, 의학, 공학, 사회과학 등 거의 모든 학문 분야와 산업체에서 폭넓게 활용되고 있으며 오늘날 빅데이터 분석 관련 분야를 위시하여 그 적용 분야가 더욱 확대되고 보편화되고 있습니다."
           },
           "majorGuide": {
-            "ko": "통계학과에서는 데이터를 수집하는 방법 및 다양한 형태의 데이터를 분석하는 기법을 배웁니다. 데이터분석 이론을 습득하는 것 뿐 아니라 다양한 통계분석도구(SPSS, SAS, R, Python, SQL, C언어 등)를 이용한 실습을 통해 실무형 인재를 양성하고자 합니다.",
-            "vi": "Khoa Thống kê dạy phương pháp thu thập dữ liệu và kỹ thuật phân tích dữ liệu dưới nhiều hình thức. Không chỉ học lý thuyết phân tích dữ liệu, sinh viên còn thực hành với nhiều công cụ phân tích thống kê (SPSS, SAS, R, Python, SQL, ngôn ngữ C…) để trở thành nhân tài thực tiễn."
+            "ko": "통계학과에서는 데이터를 수집하는 방법 및 다양한 형태의 데이터를 분석하는 기법을 배웁니다. 데이터 분석 이론 습득뿐만 아니라 다양한 통계분석도구(SPSS, SAS, R, Python, SQL, C언어 등)를 이용한 실습을 통해 실무형 인재를 양성하고자 합니다."
           },
           "fields": [
             {
@@ -1370,8 +1261,7 @@
               "vi": "Lộ trình chuyên sâu chuyên ngành"
             },
             {
-              "ko": "IT취업 트랙",
-              "vi": "Lộ trình việc làm IT"
+              "ko": "IT트랙"
             },
             {
               "ko": "금융취업트랙",
@@ -1390,8 +1280,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "기초확률및분포이론,통계수학\n통계패키지,통계계산,통계프로그래밍,통계적품질관리,통계전공영어,통계조사방법및분석",
-                "vi": "Lý thuyết xác suất và phân phối cơ bản, Toán thống kê\nGói phần mềm thống kê, Tính toán thống kê, Lập trình thống kê, Quản lý chất lượng bằng thống kê, Tiếng Anh chuyên ngành thống kê, Phương pháp điều tra và phân tích thống kê"
+                "ko": "기초확률및분포이론, 통계수학, 통계패키지, 통계계산, 통계프로그래밍, 통계적품질관리, 통계전공영어, 통계조사방법및분석"
               }
             },
             {
@@ -1401,8 +1290,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "다변량자료분석,확률시뮬레이션,수리통계학(1),수리통계학(2),회귀분석,실험설계와분석,확률과정모형,빅데이터분석",
-                "vi": "Phân tích dữ liệu đa biến, Mô phỏng xác suất, Thống kê toán học (1), Thống kê toán học (2), Phân tích hồi quy, Thiết kế và phân tích thí nghiệm, Mô hình quá trình ngẫu nhiên, Phân tích dữ liệu lớn"
+                "ko": "다변량자료분석, 확률시뮬레이션, 수리통계학(1), 수리통계학(2), 회귀분석, 실험설계와분석, 확률과정모형, 빅데이터분석"
               }
             },
             {
@@ -1412,8 +1300,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "데이터마이닝입문,범주형자료분석,비모수통계학입문,시계열자료분석과예측,통계상담",
-                "vi": "Nhập môn khai phá dữ liệu, Phân tích dữ liệu định danh, Nhập môn thống kê phi tham số, Phân tích và dự báo chuỗi thời gian, Tư vấn thống kê"
+                "ko": "데이터마이닝입문, 범주형자료분석, 비모수통계학입문, 시계열자료분석과예측, 통계자료분석"
               }
             },
             {
@@ -1423,8 +1310,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "통계패키지,통계계산,통계데이터베이스,통계프로그래밍",
-                "vi": "Gói phần mềm thống kê, Tính toán thống kê, Cơ sở dữ liệu thống kê, Lập trình thống kê"
+                "ko": "통계패키지, 통계계산, 통계데이터베이스, 통계프로그래밍"
               }
             },
             {
@@ -1434,8 +1320,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "확률시뮬레이션,회귀분석,\n빅데이터분석",
-                "vi": "Mô phỏng xác suất, Phân tích hồi quy,\nPhân tích dữ liệu lớn"
+                "ko": "확률시뮬레이션, 회귀분석, 빅데이터분석"
               }
             },
             {
@@ -1445,8 +1330,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "데이터마이닝입문,\n통계상담",
-                "vi": "Nhập môn khai phá dữ liệu,\nTư vấn thống kê"
+                "ko": "데이터마이닝입문, 통계상담, 통계머신러닝"
               }
             },
             {
@@ -1456,8 +1340,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "기초확률및분포이론,통계패키지,통계적품질관리,통계조사방법및분석",
-                "vi": "Lý thuyết xác suất và phân phối cơ bản, Gói phần mềm thống kê, Quản lý chất lượng bằng thống kê, Phương pháp điều tra và phân tích thống kê"
+                "ko": "기초확률및분포이론, 통계패키지, 통계적품질관리, 통계조사방법및분석"
               }
             },
             {
@@ -1467,8 +1350,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "보험통계,다변량자료분석,확률시뮬레이션,회귀분석,빅데이터분석",
-                "vi": "Thống kê bảo hiểm, Phân tích dữ liệu đa biến, Mô phỏng xác suất, Phân tích hồi quy, Phân tích dữ liệu lớn"
+                "ko": "보험통계, 다변량자료분석, 확률시뮬레이션, 회귀분석, 빅데이터분석"
               }
             },
             {
@@ -1478,8 +1360,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "금융통계학입문,금융통계학,데이터마이닝입문,시계열자료분석과예측",
-                "vi": "Nhập môn thống kê tài chính, Thống kê tài chính, Nhập môn khai phá dữ liệu, Phân tích và dự báo chuỗi thời gian"
+                "ko": "금융통계학입문, 금융통계학, 데이터마이닝입문, 시계열자료분석과예측"
               }
             },
             {
@@ -1489,8 +1370,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "기초확률및분포이론,통계수학,통계적방법론,통계전공영어,수학논리및논술",
-                "vi": "Lý thuyết xác suất và phân phối cơ bản, Toán thống kê, Phương pháp luận thống kê, Tiếng Anh chuyên ngành thống kê, Logic và viết luận toán học"
+                "ko": "기초확률및분포이론, 통계수학, 통계적방법론, 통계전공영어, 수학논리및논술"
               }
             },
             {
@@ -1500,8 +1380,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "수리통계학(1),수리통계학(2),수학교재연구및지도법",
-                "vi": "Thống kê toán học (1), Thống kê toán học (2), Nghiên cứu giáo trình và phương pháp dạy toán"
+                "ko": "수리통계학(1), 수리통계학(2), 수학교재연구및지도법"
               }
             },
             {
@@ -1519,70 +1398,44 @@
           "careers": [
             {
               "category": {
-                "ko": "금융",
-                "vi": "Tài chính"
+                "ko": "금융분야/대기업"
               },
               "detail": {
-                "ko": "하나은행, 산업은행, 농협, 교보생명 등",
-                "vi": "Hana Bank, KDB (Ngân hàng Phát triển Hàn Quốc), NongHyup, Kyobo Life…"
+                "ko": "은행, 농협, 보험회사, 카드회사 등/삼성전자, GS 등"
               }
             },
             {
               "category": {
-                "ko": "공사, 공기업",
-                "vi": "Tổng công ty, doanh nghiệp nhà nước"
+                "ko": "데이터·통계분석·IT분야"
               },
               "detail": {
-                "ko": "한국부동산원, 한국지능정보사회진흥원, 한국토지주택공사, 한국철도공사 등",
-                "vi": "Korea Real Estate Board, Cơ quan Xã hội Thông tin Trí tuệ Quốc gia, Tổng công ty Đất đai và Nhà ở Hàn Quốc (LH), Tổng công ty Đường sắt Hàn Quốc (Korail)…"
+                "ko": "베가스, 텍슨, NICE평가정보 등"
               }
             },
             {
               "category": {
-                "ko": "공무원",
-                "vi": "Công chức"
+                "ko": "공공분야"
               },
               "detail": {
-                "ko": "통계청, 국세청, 경북도청 등",
-                "vi": "Cục Thống kê Hàn Quốc, Tổng cục Thuế quốc gia, Chính quyền tỉnh Gyeongbuk…"
+                "ko": "한국부동산원, 한국지능정보사회진흥원, 한국토지주택공사, 한국철도공사, 통계청, 국세청, 경북도청 등"
               }
             },
             {
               "category": {
-                "ko": "IT",
-                "vi": "IT"
-              },
-              "detail": {
-                "ko": "넥슨, NICE평가정보 등",
-                "vi": "Nexon, NICE Information Service…"
-              }
-            },
-            {
-              "category": {
-                "ko": "그 외 마케팅 분야",
-                "vi": "Các lĩnh vực marketing khác"
-              },
-              "detail": {
-                "ko": "대학병원 등의 연구소",
-                "vi": "Viện nghiên cứu của bệnh viện đại học…"
-              }
-            },
-            {
-              "category": {
-                "ko": ""
-              },
-              "detail": {
-                "ko": "대기업(삼성전자, GS 등) 및 통계분석전문회사(베가스 등)",
-                "vi": "Tập đoàn lớn (Samsung Electronics, GS…) và công ty chuyên phân tích thống kê (VEGAS…)"
-              }
-            },
-            {
-              "category": {
-                "ko": ""
+                "ko": "교육분야"
               },
               "detail": {
                 "ko": "수학교사, 대학교수",
                 "vi": "Giáo viên toán, giảng viên đại học"
+              }
+            },
+            {
+              "category": {
+                "ko": "그 외",
+                "vi": "Khác"
+              },
+              "detail": {
+                "ko": "마케팅 분야, 대학병원 등의 연구소"
               }
             }
           ],
@@ -1662,7 +1515,7 @@
             }
           ],
           "description": {
-            "ko": "물리학은 다양한 물리 현상 저변의 기본 법칙과 지식을 바탕으로 새로운 물리 지식 혹은 공학 응용기술의 개발을 추구하는 학문입니다. 학생들은 전공과정에서 익힌 양자역학과 전자기학, 역학 등의 물리적 법칙을 응용하여 양자컴퓨터, 우주산업, AI 반도체, 레이저, 에너지소자, OLED, 중이온 가속기 의학, 방위산업 등의 현재와 미래의 첨단 산업을 선도하는 다양한 분야에 진출할 수 있습니다. 물리학과는 1968년에 설립되어 현재까지 다양한 교육부 지원사업(지방대학특성화, LINC, BK21, 등)을 운영해 왔습니다. 특히, 반도체 인력양성과 OLED, 레이저, 나노 기술 기반 인재양성, 방사선종양학과 분야의 의학물리사(medical physicists)를 다수 배출하는 등 반도체·에너지, 광·디스플레이, 의학물리 분야로의 특성화를 성공적으로 이루어왔습니다."
+            "ko": "물리학은 다양한 물리 현상 저변의 기본 법칙과 지식을 바탕으로 새로운 물리 지식 혹은 공학 응용기술의 개발을 추구하는 학문입니다. 학생들은 전공과정에서 익힌 양자역학과 전자기학, 역학 등의 물리적 법칙을 응용하여 양자컴퓨터, 우주산업, AI 반도체, 레이저, 에너지소자, OLED, 중이온 가속기 의학, 방위산업 등의 현재와 미래의 첨단 산업을 선도하는 다양한 분야에 진출할 수 있습니다. 물리학과는 1968년에 설립되어 현재까지 다양한 교육부 지원사업을 운영해 왔습니다. 특히, 반도체 인력양성과 OLED, 레이저, 나노 기술 기반 인재양성, 방사선종양학과 분야의 의학물리사(medical physicists)를 다수 배출하는 등 반도체·에너지, 레이저·디스플레이, 의학물리 분야로의 특성화를 성공적으로 이루어왔습니다."
           },
           "majorGuide": {
             "ko": ""
@@ -1792,7 +1645,7 @@
           ],
           "programs": [
             {
-              "ko": "4차 산업혁명을 선도하는 반도체/에너지 및 광/디스플레이 인재양성, 초연결사회 대응 광나노기반 인재양성 (BK21사업), 대학병원 및 방사광 의료기 산업에 필요한 의학물리 인재양성 등의 특성화 프로그램을 통한 연구역량 강화 및 높은 취업률 달성을 추구합니다."
+              "ko": "4차 산업혁명을 선도하는 반도체/에너지 및 광/디스플레이 인재양성, 초연결사회 대응 광나노기반 인재양성(BK21사업), 대학병원 및 방사광 의료기 산업에 필요한 의학물리사 양성 프로그램 등"
             }
           ],
           "admission": {
@@ -1822,18 +1675,17 @@
           },
           "phone": "053-810-2350",
           "slogan": {
-            "ko": "기초과학으로서의 화학의 탐구를 통한 핵심적 과학인재 양성",
-            "vi": "Đào tạo nhân tài khoa học cốt lõi thông qua nghiên cứu hóa học như một ngành khoa học cơ bản"
+            "ko": "기초 및 응용 과학으로서의 화학의 탐구를 통한 핵심적 과학인재 양성"
           },
           "tags": [
             {
-              "ko": "무한한영향력"
+              "ko": "무한한 영향력"
             },
             {
               "ko": "실험실에서 세계로"
             },
             {
-              "ko": "기술혁신MVP"
+              "ko": "화학이 지구를 푸르게"
             },
             {
               "ko": "취업뽀개기"
@@ -1843,12 +1695,10 @@
             }
           ],
           "description": {
-            "ko": "화학생화학과는 인류의 건강과 삶의 질을 향상시키기 위해서 화학 및 생화학 분야의 기초뿐만 아니라 응용 분야 등 광범위한 분야를 커리큘럼으로 개설했으며, 충실한 실험·실습교육으로 기초적 이해와 화학 및 생화학의 응용력을 키워 지식을 현장에 직접 적용할 수 있는 창의적 능력을 기르는데 중점을 두고 있습니다. 화학 및 생화학은 공학, 약학, 의학 등의 분야에서도 널리 응용되고 있으며, 21세기 더 나은 삶을 위한 기술 혁신의 원동력을 제공 합니다. 졸업생은 정밀화학, 화장품, 바이오산업, 에너지, 석유화학, 제약, 소재, IT 등 다양한 분야로 진출하여 활발히 활동하고 있으며, 또 다수의 졸업생은 대학원에 진학하여 전문연구인력으로 나아가는 교육을 받아 대학교, 국공립 및 기업 연구소에서 연구 인력으로 활동하고 있습니다.",
-            "vi": "Khoa Hóa học – Hóa sinh mở chương trình học bao quát không chỉ nền tảng mà cả các lĩnh vực ứng dụng của hóa học và hóa sinh nhằm nâng cao sức khỏe và chất lượng cuộc sống của nhân loại; chú trọng phát triển năng lực sáng tạo để áp dụng trực tiếp kiến thức vào thực tế qua đào tạo thí nghiệm, thực hành bài bản. Hóa học và hóa sinh được ứng dụng rộng rãi trong kỹ thuật, dược học, y học và là động lực đổi mới công nghệ cho cuộc sống tốt đẹp hơn ở thế kỷ 21. Sinh viên tốt nghiệp đang hoạt động tích cực trong nhiều lĩnh vực như hóa chất tinh, mỹ phẩm, công nghiệp sinh học, năng lượng, hóa dầu, dược phẩm, vật liệu, IT; nhiều người học tiếp cao học để trở thành nhân lực nghiên cứu chuyên nghiệp tại các trường đại học, viện nghiên cứu công lập và doanh nghiệp."
+            "ko": "화학과는 인류의 건강과 삶의 질 향상을 위해서 물질의 특성과 변화를 이해하고 활용하는데 반드시 필요한 화학(유기화학, 무기화학, 물리화학, 분석화학, 및 생화학)에 대한 기초개념부터 응용까지 광범위한 분야를 교과목으로 개설·운영 중입니다. 또한, 각 세부전공별 실험·실습교육을 통해 이론교육과 더불어 스스로 경험하는 체험교육이 동시에 이루어질 수 있도록 하고 있습니다. 이를 통해, 기초과학 및 응용과학으로서의 화학에 대한 역량을 키워 화학 관련 지식을 현장에 직접 적용할 수 있는 창의적 인재를 양성합니다. 수학, 물리와 더불어, 기초과학학문인 화학은 그 활용 및 적용범위가 지속적으로 넓어져 공학, 약학, 의학 등의 분야에서도 널리 이용되고 있으며, 나아가 인류의 보다 나은 삶을 위한 기술혁신의 원동력을 제공합니다."
           },
           "majorGuide": {
-            "ko": "화학생화학과는 물질의 성질, 조성, 구조 및 반응을 이해하고 응용할 수 있는 소양을 지닌 과학자를 양성하는 것을 목표로 하며, 화학 및 생화학의 기초 분야뿐만 아니라 의약, 전자, 나노 및 바이오 재료 개발 분야에서 능동적으로 활약할 수 있도록 교육하고 있습니다.",
-            "vi": "Khoa Hóa học – Hóa sinh đặt mục tiêu đào tạo nhà khoa học có năng lực hiểu và ứng dụng tính chất, thành phần, cấu trúc và phản ứng của vật chất; đào tạo để sinh viên có thể hoạt động chủ động không chỉ trong lĩnh vực cơ bản của hóa học và hóa sinh mà cả trong phát triển dược phẩm, điện tử, vật liệu nano và vật liệu sinh học."
+            "ko": "화학과는 물질의 성질, 조성, 구조 및 반응을 이해하고 응용할 수 있는 소양을 지닌 과학자를 양성하는 것을 목표로 하며, 화학 및 생화학의 기초 분야뿐만 아니라 의약, 전자, 나노 및 바이오 재료 개발 분야에서 능동적으로 활약할 수 있도록 교육하고 있습니다."
           },
           "fields": [],
           "curriculum": [
@@ -1881,8 +1731,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "기기분석, 배위화학, 양자화학, 유기구조분석, 생화학 및 관련 전공 실험",
-                "vi": "Phân tích bằng thiết bị, Hóa học phối trí, Hóa học lượng tử, Phân tích cấu trúc hữu cơ, Hóa sinh và các thí nghiệm chuyên ngành liên quan"
+                "ko": "기기분석, 배위화학, 양자화학, 유기구조분석, 유기합성, 생화학 및 관련 전공 실험"
               }
             },
             {
@@ -1892,30 +1741,17 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "유기재료화학, 물리재료화학, 고체무기화학, 생분자화학, 캡스톤디자인, 현장실습",
-                "vi": "Hóa học vật liệu hữu cơ, Hóa lý vật liệu, Hóa vô cơ chất rắn, Hóa học phân tử sinh học, Capstone design, Thực tập thực tế"
+                "ko": "유기재료화학, 물리재료화학, 고체무기화학, 생분자화학, 캡스톤디자인, 현장실습 등"
               }
             }
           ],
           "careers": [
             {
               "category": {
-                "ko": "정부 출연 연구소",
-                "vi": "Viện nghiên cứu do chính phủ tài trợ"
+                "ko": "정부 출연 연구소 또는 정부기관"
               },
               "detail": {
-                "ko": "한국화학연구원, 한국표준과학연구원, 한국원자력연구원, 한국석유품질관리원, 한국생산기술연구원 등",
-                "vi": "Viện Nghiên cứu Công nghệ Hóa học Hàn Quốc, Viện Tiêu chuẩn và Khoa học Hàn Quốc, Viện Nghiên cứu Năng lượng Nguyên tử Hàn Quốc, Viện Quản lý Chất lượng Dầu mỏ Hàn Quốc, Viện Công nghệ Công nghiệp Hàn Quốc…"
-              }
-            },
-            {
-              "category": {
-                "ko": "정부기관",
-                "vi": "Cơ quan chính phủ"
-              },
-              "detail": {
-                "ko": "미래창조과학부, 환경부, 농림수산식품부, 보건복지부, 식품의약품안전처, 특허청, 국립과학수사연구소 등",
-                "vi": "Bộ Khoa học và Sáng tạo Tương lai, Bộ Môi trường, Bộ Nông Lâm Thủy sản và Thực phẩm, Bộ Y tế và Phúc lợi, Cục An toàn Thực phẩm và Dược phẩm, Cục Sở hữu trí tuệ, Viện Khoa học Pháp y Quốc gia…"
+                "ko": "한국화학연구원, 한국표준과학연구원, 한국원자력연구원, 한국석유품질관리원, 과학기술정보통신부, 환경부, 보건복지부, 국립과학수사연구소 등"
               }
             },
             {
@@ -1924,27 +1760,17 @@
                 "vi": "Doanh nghiệp thông thường"
               },
               "detail": {
-                "ko": "제약회사, 식품회사, 화장품회사, 환경관련회사, 석유관련회사, 대학병원 등 화학분야가 필요한 산업분야",
-                "vi": "Các ngành cần chuyên môn hóa học: công ty dược phẩm, công ty thực phẩm, công ty mỹ phẩm, công ty môi trường, công ty dầu khí, bệnh viện đại học…"
+                "ko": "제약회사, 식품회사, 화장품회사, 환경관련회사, 석유관련회사, 2차전지 등의 에너지소재 기업 등 화학전반에 걸친 산업분야"
               }
             },
             {
               "category": {
-                "ko": "교직",
-                "vi": "Ngành sư phạm"
+                "ko": "교육 분야",
+                "vi": "Lĩnh vực giáo dục"
               },
               "detail": {
                 "ko": "중·고등학교 교사, 대학교수 등",
                 "vi": "Giáo viên trung học cơ sở và phổ thông, giảng viên đại học…"
-              }
-            },
-            {
-              "category": {
-                "ko": ""
-              },
-              "detail": {
-                "ko": "국내 외 대학원 진학",
-                "vi": "Học cao học trong và ngoài nước"
               }
             }
           ],
@@ -1960,16 +1786,13 @@
           ],
           "programs": [
             {
-              "ko": "학·석사 대학원 연계프로그램 : 기존의 학과 4년 + 대학원 2년 외에 학과 3.5년 + 대학원 1.5년 교육체제를 도입하여 5년 만에 학석사 연계과정까지 마칠 수 있는 대학원 연계프로그램",
-              "vi": "Chương trình liên thông cử nhân – thạc sĩ: bên cạnh hệ 4 năm đại học + 2 năm cao học, áp dụng hệ 3,5 năm đại học + 1,5 năm cao học, giúp hoàn thành chương trình liên thông cử nhân – thạc sĩ chỉ trong 5 năm"
+              "ko": "학·석사 대학원 연계프로그램"
             },
             {
-              "ko": "지도교수제도 : 학과 1학년부터 지도교수를 결정하며, 지도교수는 학생들의 취업, 대학원 진학, 인생 상담 등을 포함하는 평생지도교수로 운영",
-              "vi": "Chế độ giảng viên hướng dẫn: Mỗi sinh viên có giảng viên hướng dẫn từ năm 1; giảng viên hướng dẫn đồng hành suốt đời, tư vấn cả việc làm, học cao học và cuộc sống"
+              "ko": "지도교수제도"
             },
             {
-              "ko": "졸업논문발표회 : 학과 4학년 마지막 학기 때 졸업논문 발표회를 진행하며 포스터 발표 및 구두 발표 경험을 통해서 학술 발표 능력을 향상시킨다.",
-              "vi": "Hội nghị báo cáo luận văn tốt nghiệp: Tổ chức vào học kỳ cuối năm 4, giúp sinh viên nâng cao năng lực trình bày học thuật qua báo cáo poster và báo cáo miệng."
+              "ko": "졸업논문발표회"
             }
           ],
           "admission": {
@@ -1999,36 +1822,30 @@
           },
           "phone": "053-810-2370",
           "slogan": {
-            "ko": "We connect natural sciences to LIFE for improving our future LIFE\n(보다 나은 미래 가치를 위해 자연과학을 생명에 연결시키다)",
-            "vi": "We connect natural sciences to LIFE for improving our future LIFE\n(Kết nối khoa học tự nhiên với sự sống vì những giá trị tốt đẹp hơn cho tương lai)"
+            "ko": "보다 나은 미래 가치를 위해 자연과학을 생명에 연결시키다"
           },
           "tags": [
             {
               "ko": "바이오산업"
             },
             {
-              "ko": "미래성장동력"
+              "ko": "미래 성장동력"
             },
             {
               "ko": "생명현상"
             },
             {
-              "ko": "기후변화전문가"
+              "ko": "기후변화 전문가"
             },
             {
-              "ko": "코로나해결책"
-            },
-            {
-              "ko": "코로나는우리가잡는다"
+              "ko": "코로나 해결책"
             }
           ],
           "description": {
-            "ko": "영남대학교 생명과학과는 생명체의 구조와 기능을 이해하고 연구하여 급속히 발전하는 생명과학 분야의 리더를 배출하고자, 지난 40년 동안 ‘생명과학’이란 외길을 걸어온 역사깊은 학과입니다. 최근 들어 우리의 일상에서 빈번하게 접하게 되는 난치병, 감염병 그리고 환경 및 기후변화 등의 문제들은 모두 생명과학의 범주에 속하며, 우리학과는 이 문제들에 대응하여 세포로부터 개체 및 생명체의 구조와 기능, 환경, 유전과 진화, 종의 다양성, 분자 및 유전체, 생명정보학, 뇌과학 등의 분야에서 다양한 해법을 제시하기 위한 연구와 교육을 수행하고 있습니다. 최근 코로나 팬데믹과 더불어 찾아온 바이오 르네상스 시대를 영남대학교 생명과학과에서 경험하시길 바랍니다. 환영합니다.",
-            "vi": "Khoa Khoa học Đời sống của Đại học Yeungnam là khoa có bề dày lịch sử, suốt 40 năm qua kiên định đi trên con đường 'khoa học sự sống' nhằm đào tạo những người dẫn đầu trong lĩnh vực khoa học sự sống đang phát triển nhanh chóng thông qua việc tìm hiểu và nghiên cứu cấu trúc, chức năng của sinh vật. Các vấn đề chúng ta thường gặp trong đời sống gần đây như bệnh nan y, bệnh truyền nhiễm, môi trường và biến đổi khí hậu đều thuộc phạm vi khoa học sự sống; khoa tiến hành nghiên cứu và giáo dục để đưa ra nhiều giải pháp trong các lĩnh vực: cấu trúc và chức năng từ tế bào đến cá thể và sinh vật, môi trường, di truyền và tiến hóa, đa dạng loài, phân tử và hệ gen, tin sinh học, khoa học thần kinh… Hãy trải nghiệm thời đại phục hưng sinh học đến cùng đại dịch COVID-19 tại Khoa Khoa học Đời sống Đại học Yeungnam. Chào mừng bạn!"
+            "ko": "최근 들어 우리의 일상에서 빈번하게 접하게 되는 난치병, 감염병 그리고 환경 및 기후변화 등의 문제들은 모두 생명과학의 범주에 속하며, 생명과학과는 이 문제들에 대응하여 세포로부터 개체 및 생명체의 구조와 기능, 환경, 유전과 진화, 종의 다양성, 분자 및 유전체, 생명정보학, 뇌과학 등의 분야에서 다양한 해법을 제시하기 위한 연구와 교육을 수행하고 있습니다."
           },
           "majorGuide": {
-            "ko": "영남대학교 생명과학과는 미시생명과학(유전학, 분자생물학, 세포생물학 등)과 거시생명과학(발달생물학, 분류학, 생태학 등)에 특성화된 학과입니다.",
-            "vi": "Khoa Khoa học Đời sống của Đại học Yeungnam đặc thù hóa về khoa học sự sống vi mô (di truyền học, sinh học phân tử, sinh học tế bào…) và khoa học sự sống vĩ mô (sinh học phát triển, phân loại học, sinh thái học…)."
+            "ko": "영남대학교 생명과학과는 생명체의 구조와 기능을 이해하고 연구하여 급속히 발전하는 생명과학 분야의 리더를 배출하고자, 지난 40년 동안 ‘생명과학’이란 외길을 걸어온 역사깊은 학과로써 미시생명과학(유전학, 분자생물학, 세포생물학 등)과 거시생명과학(발달생물학, 분류학, 생태학 등)에 특성화된 학과입니다."
           },
           "fields": [],
           "curriculum": [
@@ -2039,8 +1856,7 @@
                 "vi": "Năm 1, năm 2"
               },
               "text": {
-                "ko": "생명과학의 저변확대를 위해, 1~2학년에서는 생명과학 전반의 스케치, 생물의 분류, 생태, 유전 등의 기본 개념을 다루게 됩니다.\n#세포생물학 #동식물계통학 #생태학 #유전학 #생화학 #인체생물학",
-                "vi": "Để mở rộng nền tảng khoa học sự sống, năm 1 – 2 học tổng quan về khoa học sự sống và các khái niệm cơ bản như phân loại sinh vật, sinh thái, di truyền.\n#Sinh học tế bào #Hệ thống học động thực vật #Sinh thái học #Di truyền học #Hóa sinh #Sinh học cơ thể người"
+                "ko": "생명과학 전반의 스케치, 생물의 분류, 생태, 유전 등의 기본 개념 습득\n#세포생물학 #동식물계통학 #생태학 #유전학 #생화학 #인체생물학"
               }
             },
             {
@@ -2050,8 +1866,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "3학년에는 전공심화와 실험, 분석을 통한 심층적 생명과학 세계를 경험하게 됩니다.\n#유전 및 발생학 #생리학 #면역학 #미생물학 #유전공학",
-                "vi": "Năm 3 trải nghiệm thế giới khoa học sự sống chuyên sâu qua học chuyên ngành nâng cao, thí nghiệm và phân tích.\n#Di truyền và phát triển học #Sinh lý học #Miễn dịch học #Vi sinh vật học #Kỹ thuật di truyền"
+                "ko": "전공심화, 실험·분석을 통한 심층 생명과학 경험\n#유전 및 발생학 #생리학 #면역학 #미생물학 #유전공학"
               }
             },
             {
@@ -2061,19 +1876,16 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "4학년 과정에는 종합적 사고를 위한 전공심화과정으로서 실증적 생명과학에 중점을 두어 커리큘럼을 운영하고 있습니다.\n#분자생물학 #기능유전체학 #진화생물학 #생명과학 현장실습 #생명과학캡스톤디자인",
-                "vi": "Năm 4 là chương trình chuyên sâu cho tư duy tổng hợp, tập trung vào khoa học sự sống thực chứng.\n#Sinh học phân tử #Hệ gen chức năng #Sinh học tiến hóa #Thực tập thực tế khoa học sự sống #Capstone design khoa học sự sống"
+                "ko": "실증적 생명과학에 중점을 둔 전공심화과정 운영\n#분자생물학 #기능유전체학 #진화생물학 #생명과학 현장실습 #생명과학캡스톤디자인"
               }
             },
             {
               "year": null,
               "label": {
-                "ko": "기타",
-                "vi": "Khác"
+                "ko": "프로그래밍·모델링 과정"
               },
               "text": {
-                "ko": "또한 최근 바이오 분야 의사결정시스템이 파이썬 기반 프로그래밍으로 구성되는 관계로, 신입학과 동시에 컴퓨터 프로그래밍, 기초통계학, 생물통계학, 생물정보학으로 이어지는 프로그래밍과 모델링 과정을 통하여 빅데이터 시대에 걸맞는 교육환경을 구축하였습니다.",
-                "vi": "Ngoài ra, do hệ thống ra quyết định trong lĩnh vực sinh học gần đây được xây dựng bằng lập trình Python, ngay từ khi nhập học sinh viên được học chuỗi lập trình và mô hình hóa gồm lập trình máy tính, thống kê cơ bản, thống kê sinh học, tin sinh học, tạo môi trường học tập phù hợp với thời đại dữ liệu lớn."
+                "ko": "최근 바이오 분야 의사결정시스템이 파이썬 기반 프로그래밍으로 구성되므로 입학과 동시에 컴퓨터 프로그래밍, 기초통계학, 생물통계학, 생물정보학으로 이어지는 과정 운영"
               }
             }
           ],
@@ -2107,25 +1919,30 @@
                 "ko": "보건직, 방역직, 환경직, 임업직, 농업직 등",
                 "vi": "Ngạch y tế, phòng dịch, môi trường, lâm nghiệp, nông nghiệp…"
               }
+            },
+            {
+              "category": {
+                "ko": "교육 분야",
+                "vi": "Lĩnh vực giáo dục"
+              },
+              "detail": {
+                "ko": "교수, 교사 등"
+              }
             }
           ],
           "certificates": [],
           "programs": [
             {
-              "ko": "생명과학 멘토링 : 40년간 배출한 졸업생을 중심으로, 여러분이 원하는 분야에 대한 고민을 멘토와 연결지어 해결하도록 합니다.",
-              "vi": "Mentoring khoa học sự sống: Dựa trên mạng lưới cựu sinh viên 40 năm, kết nối bạn với mentor để giải đáp băn khoăn về lĩnh vực bạn mong muốn."
+              "ko": "생명과학 멘토링"
             },
             {
-              "ko": "홈커밍데이 : 사회에 먼저 나간 선배들과의 만남(두근두근^^)",
-              "vi": "Homecoming Day: Gặp gỡ các anh chị đã ra trường đi làm (thật hồi hộp ^^)"
+              "ko": "홈커밍데이"
             },
             {
-              "ko": "생명과학 인턴십 : 원하는 곳, 원하는 기업에 미리미리 체험^^",
-              "vi": "Thực tập khoa học sự sống: Trải nghiệm trước tại nơi bạn muốn, doanh nghiệp bạn muốn ^^"
+              "ko": "생명과학 인턴쉽"
             },
             {
-              "ko": "학부생을 위한 학부연구생 운영(internship) : 학부생이 학부생이 아닌 대학원생 같은 생명과학과",
-              "vi": "Chương trình sinh viên nghiên cứu (internship) dành cho sinh viên đại học: Khoa Khoa học Đời sống nơi sinh viên đại học được làm việc như học viên cao học"
+              "ko": "학부연구생 운영"
             }
           ],
           "admission": {
@@ -2185,17 +2002,15 @@
             }
           ],
           "description": {
-            "ko": "건설시스템공학과는 1950년 설립 이후 구조공학, 수자원 및 환경공학, 토질 및 도로공학을 비롯한 다양한 최첨단 스마트 건설기술과 다학제적인 접근방식을 접목한 교육을 실시하고 있으며, 실무기술과 현장적응력을 갖춘 고급 엔지니어링 양성을 목표로 하고 있습니다.",
-            "vi": "Từ khi thành lập năm 1950, Khoa Kỹ thuật Hệ thống Xây dựng đào tạo kết hợp nhiều công nghệ xây dựng thông minh tiên tiến với cách tiếp cận liên ngành, bao gồm kỹ thuật kết cấu, tài nguyên nước và môi trường, địa kỹ thuật và kỹ thuật đường bộ, với mục tiêu đào tạo kỹ sư trình độ cao có kỹ năng thực tiễn và khả năng thích ứng với hiện trường."
-          },
-          "majorGuide": {
             "ko": "건설시스템공학(토목공학)은 도로, 철도, 공항, 수자원, 상하수도, 지반기초 등 사회기반시설의 계획, 설계, 시공, 유지관리 등의 이론과 기술을 연구하는 학문입니다. 탄탄한 공학기술 지식을 기반으로 정책, 경제, 경영 등 다양한 인문사회적 소양의 적용을 통해 안전하고 지속가능한 사회기반인프라를 구축하여 삶의 터전을 조성하고 발전시키는 데 이바지하고 있습니다.",
             "vi": "Kỹ thuật hệ thống xây dựng (kỹ thuật dân dụng) là ngành nghiên cứu lý thuyết và công nghệ về quy hoạch, thiết kế, thi công và bảo trì cơ sở hạ tầng xã hội như đường bộ, đường sắt, sân bay, tài nguyên nước, cấp thoát nước, nền móng. Trên nền tảng kiến thức kỹ thuật vững chắc, kết hợp các hiểu biết nhân văn – xã hội như chính sách, kinh tế, quản trị, ngành đóng góp vào việc xây dựng hạ tầng xã hội an toàn, bền vững, tạo dựng và phát triển nơi sinh sống của con người."
           },
+          "majorGuide": {
+            "ko": "1950년 설립된 영남대학교 건설시스템공학과는 구조공학, 수자원 및 환경공학, 토질 및 도로공학을 비롯한 다양한 최첨단 스마트 건설기술과 다학제적인 접근방식을 접목한 교육을 실시하고 있으며, 실무기술과 현장적응력을 갖춘 고급 엔지니어 양성을 목표로 하고 있습니다."
+          },
           "fields": [
             {
-              "ko": "건설관리, 도로공학, 도로교통, 수공학, 수문학, 수자원공학, 전산구조, 지반공학, 지반역학, 철근콘크리트, 콘크리트, 환경공학",
-              "vi": "Quản lý xây dựng, Kỹ thuật đường bộ, Giao thông đường bộ, Thủy lực, Thủy văn, Kỹ thuật tài nguyên nước, Kết cấu tính toán, Kỹ thuật địa kỹ thuật, Cơ học đất, Bê tông cốt thép, Bê tông, Kỹ thuật môi trường"
+              "ko": "건설관리, 도로공학, 도로교통, 수공학, 수문학, 수자원공학, 전산구조, 지반공학, 지반역학, 철근 콘크리트, 콘크리트, 환경공학"
             }
           ],
           "curriculum": [
@@ -2289,16 +2104,10 @@
           "certificates": [],
           "programs": [
             {
-              "ko": "전문인력양성을 위한 업무협약 : 건설회사와 업무협약을통해 현장을 경험할 수 있는 강의를 제공하고 있습니다.(현장견학, 현장실습, 현장기반 강의)",
-              "vi": "Thỏa thuận hợp tác đào tạo nhân lực chuyên môn: Qua thỏa thuận với các công ty xây dựng, khoa tổ chức các lớp học giúp sinh viên trải nghiệm hiện trường (tham quan, thực tập, bài giảng tại hiện trường)."
+              "ko": "전문인력양성을 위한 업무협약 : 건설회사와 업무협약을 통해 현장을 경험할 수 있는 강의 제공(현장견학, 현장실습, 현장기반 강의)"
             },
             {
-              "ko": "스마트워터융합전공 참여학과 : 미래 물산업 혁신인재 양성을 위한 융합전공을 배울 기회를 제공합니다.",
-              "vi": "Khoa tham gia chương trình liên ngành Smart Water: Tạo cơ hội học chuyên ngành liên ngành nhằm đào tạo nhân tài đổi mới cho ngành nước tương lai."
-            },
-            {
-              "ko": "스마트디지털엔지니어링 전문인력양성사업 : 건설산업 전문인력 양성을 위해 대학원과 연계한 전문화된 인재를 양성하고 있습니다.",
-              "vi": "Dự án đào tạo nhân lực chuyên môn Smart Digital Engineering: Đào tạo nhân tài chuyên môn hóa liên kết với cao học nhằm phát triển nhân lực chuyên môn cho ngành xây dựng."
+              "ko": "스마트디지털엔지니어링 전문인력양성사업 : 건설산업 전문인력 양성을 위해 대학원과 연계한 전문화된 인재 양성"
             }
           ],
           "admission": {
@@ -2328,53 +2137,26 @@
           },
           "phone": "053-810-2540",
           "slogan": {
-            "ko": "수질, 대기, 폐기물, 토양을 아우르는 환경 분야의 실무형 인재 양성",
-            "vi": "Đào tạo nhân tài thực tiễn trong lĩnh vực môi trường, bao gồm nước, không khí, chất thải và đất"
+            "ko": "수질, 대기, 폐기물부터 인공지능까지 아우르는 환경 분야의 차세대 혁신 인재 양성"
           },
           "tags": [
             {
-              "ko": "지구를 보호하고 자연과 인류를 지키는 학문"
+              "ko": "AI시대에도 대체불가"
+            },
+            {
+              "ko": "지속가능한 도시의 미래"
             },
             {
               "ko": "대구·경북 최초의 환경공학과"
-            },
-            {
-              "ko": "평생 직업이 가능한 전문기술 분야"
-            },
-            {
-              "ko": "22세기까지도 AI가 대체할 수 없는 영원한 환경공학!"
             }
           ],
           "description": {
-            "ko": "우리 환경공학과는 수질관리 연구실, 대기환경 연구실, 유해폐기물처리 연구실, 상수처리 연구실, 환경미생물 연구실, 환경에어로졸공학 연구실, 토양 및 지하수 연구실, 환경자원화 연구실 등으로 구성되어 환경공학에서 요구되는 모든 분야에 충실을 기하고 있습니다. 특히 각 연구실 단위로 운영되는 실험실의 실습형 시설 및 기기장비의 확충에 끊임없는 노력을 기울여 현재 기초장비 뿐만 아니라 고가의 첨단 분석 장비까지 두루 갖춤으로써 학생들의 교육과 실습에 많은 노력을 기울이고 있습니다.",
-            "vi": "Khoa Kỹ thuật Môi trường gồm các phòng nghiên cứu: quản lý chất lượng nước, môi trường không khí, xử lý chất thải nguy hại, xử lý nước cấp, vi sinh vật môi trường, kỹ thuật sol khí môi trường, đất và nước ngầm, tái chế tài nguyên môi trường…, đáp ứng đầy đủ mọi lĩnh vực mà kỹ thuật môi trường đòi hỏi. Đặc biệt, khoa không ngừng mở rộng cơ sở thực hành và thiết bị ở các phòng thí nghiệm của từng phòng nghiên cứu, hiện được trang bị không chỉ thiết bị cơ bản mà cả thiết bị phân tích tiên tiến đắt tiền, dành nhiều nỗ lực cho việc học và thực hành của sinh viên."
+            "ko": "환경공학은 지속가능한 도시의 미래를 설계하고 기후 위기에 대응하는 핵심 학문으로, 기술과 생태의 균형을 이끌어 갑니다. 대기, 수질, 폐기물, 에너지 등 다양한 분야를 아우르며 인간과 자연이 공존할 수 있는 해법을 제시합니다. 대구·경북 최초로 개설된 본 학과는 현장 중심 교육과 첨단 실험 시설을 갖추고, 미래 친환경 산업을 선도할 전문가를 양성합니다."
           },
           "majorGuide": {
-            "ko": "환경공학은 물, 공기, 토양, 쓰레기 등 우리 생활주변을 구성하는 환경의 질적 향상을 위한 학문과 기술을 연구하고 교육하는 전문 분야로서, 최근 전 세계적으로 모든 산업에서 핵심적인 이슈로 등장하고 있는 ESG(Environment, Social & Governance) 중에서도 첫 번째로 언급되는 가장 중요한 영역을 다루는 전공입니다. 특히 세계적으로 녹색산업의 성장세가 타 전공분야에 비해 압도적인 것은 매스컴을 통해서 우리 모두가 너무나 잘 알고 있는 내용이며, 그 중심에는 우리 환경공학이 있습니다.",
-            "vi": "Kỹ thuật môi trường là lĩnh vực chuyên môn nghiên cứu và đào tạo khoa học, công nghệ nhằm nâng cao chất lượng môi trường quanh cuộc sống như nước, không khí, đất, rác thải; là chuyên ngành xử lý lĩnh vực quan trọng nhất, được nhắc đến đầu tiên trong ESG (Environment, Social & Governance) – vấn đề cốt lõi của mọi ngành công nghiệp trên thế giới hiện nay. Đặc biệt, như chúng ta đều biết qua truyền thông, tốc độ tăng trưởng của ngành công nghiệp xanh trên thế giới vượt trội so với các lĩnh vực khác, và ở trung tâm của nó chính là kỹ thuật môi trường."
+            "ko": ""
           },
-          "fields": [
-            {
-              "ko": "물 분야 : 물(지하수를 포함한 먹는 물과 생활하수, 산업폐수, 하천∙호소수) 관리와 처리, 환경미생물, 환경화학 등",
-              "vi": "Lĩnh vực nước: Quản lý và xử lý nước (nước uống bao gồm nước ngầm, nước thải sinh hoạt, nước thải công nghiệp, nước sông hồ), vi sinh vật môi trường, hóa học môi trường…"
-            },
-            {
-              "ko": "공기 분야 : 온실가스 관리와 미세먼지 관리 및 처리, 대기기상 등",
-              "vi": "Lĩnh vực không khí: Quản lý khí nhà kính, quản lý và xử lý bụi mịn, khí tượng khí quyển…"
-            },
-            {
-              "ko": "쓰레기 분야 : 생활쓰레기와 산업쓰레기로 분류할 수 있으며, 이들 쓰레기의 자원화와 신재생 에너지화를 비롯한 쓰레기 관리방안과 처리기술 등",
-              "vi": "Lĩnh vực rác thải: Gồm rác sinh hoạt và rác công nghiệp; học các phương án quản lý và công nghệ xử lý rác, bao gồm tái chế rác thành tài nguyên và năng lượng tái tạo…"
-            },
-            {
-              "ko": "토양분야 : 오염된 토양을 관리하고 처리하는 기술을 연구하고 배우며, 이 모든 분야의 오염도와 특성을 조사 분석하기 위해 환경 시료를 채취하고 분석하는 이론과 기술 교육",
-              "vi": "Lĩnh vực đất: Nghiên cứu và học công nghệ quản lý, xử lý đất bị ô nhiễm; đào tạo lý thuyết và kỹ thuật lấy mẫu, phân tích mẫu môi trường để điều tra mức độ ô nhiễm và đặc tính của tất cả các lĩnh vực trên"
-            },
-            {
-              "ko": "또한 전과정평가(Life Cycle Assessment)라는 교과목을 통해 모든 제품과 서비스를 대상으로 자원(resources)의 채굴부터 제품이 생산되고 사용 후 완전히 폐기될 때까지 환경에 미치는 영향을 총괄적으로 평가함으로써 해당 제품의 환경개선 포인트를 찾아내고 친환경성(ESG 중 E)을 높이는 핵심전략을 구축할 수 있도록 하는 전문기술도 교육합니다.",
-              "vi": "Ngoài ra, qua môn Đánh giá vòng đời sản phẩm (Life Cycle Assessment), sinh viên được đào tạo kỹ thuật chuyên môn để đánh giá tổng thể tác động đến môi trường của mọi sản phẩm và dịch vụ, từ khai thác tài nguyên đến sản xuất, sử dụng và thải bỏ hoàn toàn; từ đó tìm ra điểm cải thiện môi trường của sản phẩm và xây dựng chiến lược cốt lõi nâng cao tính thân thiện môi trường (chữ E trong ESG)."
-            }
-          ],
+          "fields": [],
           "curriculum": [
             {
               "year": 1,
@@ -2383,8 +2165,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "기초수학, 일반화학 및 실험, 통계학, 환경공학계산 등 환경공학 전문분야를 학습하기 위한 기초를 학습합니다.",
-                "vi": "Học nền tảng để theo học các lĩnh vực chuyên môn của kỹ thuật môi trường như toán cơ bản, hóa học đại cương và thí nghiệm, thống kê, tính toán kỹ thuật môi trường."
+                "ko": "기초수학, 일반화학 및 실험, 통계학, 환경공학계산 등 환경공학 전문분야를 학습하기 위한 기초 학습"
               }
             },
             {
@@ -2394,8 +2175,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "환경공학의 전문기술 학습을 위해 필요한 기초교과로서 공업수학, 환경화학, 분석화학, 유체역학 등을 학습하고 기초전공으로는 수질관리와, 대기환경관리, 환경오염생태학, 환경에너지 계산 등을 학습합니다.",
-                "vi": "Học các môn cơ sở cần cho kỹ thuật chuyên môn như toán kỹ thuật, hóa học môi trường, hóa phân tích, cơ học chất lưu; và các môn nền tảng chuyên ngành như quản lý chất lượng nước, quản lý môi trường không khí, sinh thái học ô nhiễm môi trường, tính toán năng lượng môi trường."
+                "ko": "기초교과로서 공업수학, 환경화학, 분석화학, 유체역학 등을 학습하고 기초전공으로는 수질관리와, 대기환경관리 , 환경오염생태학, 환경에너지 계산 등 학습"
               }
             },
             {
@@ -2405,8 +2185,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "필수적인 전공교육으로 환경반응공학, 하.폐수처리, 상하수도공학 및 정수처리, 수질분석 시험법, 환경기기분석, 집진(미세먼지를 비롯한 입자성 오염물질)공학, 유해가스처리, 대기오염기상학, 폐기물처리, 토양환경공학 등을 학습합니다. 특히 3학년 교육과정은 4학년과정부터 응시자격이 주어지는 국가기술자격증 출제과목의 다수를 차지합니다. 또한 3학년 여름방학과 그 이후에는 현장실습을 통해 학교에서 교육한 내용을 실제 산업 현장에서 활용할 수 있는 기회도 가지게 됩니다.",
-                "vi": "Học các môn chuyên ngành bắt buộc: kỹ thuật phản ứng môi trường, xử lý nước thải, kỹ thuật cấp thoát nước và xử lý nước cấp, phương pháp phân tích chất lượng nước, phân tích môi trường bằng thiết bị, kỹ thuật thu bụi (chất ô nhiễm dạng hạt bao gồm bụi mịn), xử lý khí độc, khí tượng học ô nhiễm không khí, xử lý chất thải, kỹ thuật môi trường đất… Đặc biệt, chương trình năm 3 chiếm phần lớn các môn thi của chứng chỉ kỹ thuật quốc gia (được dự thi từ năm 4). Ngoài ra, từ kỳ nghỉ hè năm 3 trở đi, sinh viên có cơ hội thực tập thực tế để áp dụng kiến thức đã học vào hiện trường công nghiệp."
+                "ko": "필수적인 전공교육으로 환경반응공학, 하·폐수처리, 상하수도공학 및 정수처리, 수질분석 시험법, 환경기기분석 , 집진공학, 대기오염기상학, 폐기물처리, 토양환경공학 등 학습, 3학년 여름방학 이후 현장실습 경험"
               }
             },
             {
@@ -2416,22 +2195,75 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "보다 심화된(advanced) 전공분야로서 환경관련 정책 및 법규, 환경바이오기술과 실습, 수처리공정의 모델링과 실습, 환경전과정평가 실습, 빅데이터기반 환경공간 정보, 환경영향평가 등의 교과목을 학습합니다. 특히 4학년 1학기부터는 지금까지 배운 전공교육을 바탕으로 환경관련 국가기술자격증 취득을 위한 시험을 치르게 됩니다.",
-                "vi": "Học các môn chuyên ngành nâng cao (advanced): chính sách và luật môi trường, công nghệ sinh học môi trường và thực hành, mô hình hóa quy trình xử lý nước và thực hành, thực hành đánh giá vòng đời môi trường, thông tin không gian môi trường dựa trên dữ liệu lớn, đánh giá tác động môi trường… Đặc biệt, từ học kỳ 1 năm 4, dựa trên kiến thức chuyên ngành đã học, sinh viên dự thi để lấy chứng chỉ kỹ thuật quốc gia về môi trường."
+                "ko": "심화 전공분야로서 환경관련 정책 및 법규, 환경바이오기술과 실습, 수처리공정의 모델링과 실습, PBL(Project-Based Learning), 환경전과정평가 실습, 환경영향평가 등의 교과목 학습, 4학년 1학기부터 환경관련 국가기술자격증 취득을 위한 시험 응시"
               }
             }
           ],
-          "careers": [],
+          "careers": [
+            {
+              "category": {
+                "ko": "공공분야"
+              },
+              "detail": {
+                "ko": "환경부 산하기관 또는 환경직 공무원, 환경시설을 가진 국영기업체, 공사, 공기업 또는 공단 (환경부, 환경정책평가원, 전국 시·도 환경직 공무원, 수자원공사, 한국조폐공사, 대구환경공단 등)"
+              }
+            },
+            {
+              "category": {
+                "ko": "민간분야"
+              },
+              "detail": {
+                "ko": "환경 시설을 보유한 대한민국의 모든 기업, 환경 관련 시설 설계·건설·운영 기업 (삼성, LG, GS건설, 현대건설, (주)코엔텍, 도화엔지니어링, 현대차 등)"
+              }
+            },
+            {
+              "category": {
+                "ko": "국공립·민간연구소 및 환경질 측정·분석업체"
+              },
+              "detail": {
+                "ko": ""
+              }
+            }
+          ],
           "certificates": [
             {
-              "ko": "4년제 대학교 환경공학과 졸업자 혹은 졸업예정자(4학년)가 취득할 수 있는 국가기술자격증은 수질환경기사, 대기환경기사, 폐기물처리기사, 토양환경기사, 소음진동기사, 산업안전기사, 환경위해관리기사 등이 있습니다. 이들 중 대기업이나 중소기업의 환경안전부서에 취업하고자 하는 경우 수질환경기사나 대기환경기사 혹은 폐기물처리기사를 취득한 후 산업안전기사나 환경위해관리기사를 추가로 취득하면 많은 도움이 됩니다.\n위에 열거한 기사자격증을 취득한 후 4년 이상, 기사자격증이 없더라도 졸업 후 6년 이상 실무에 종사한 이후에는 평생의 직업이 보장되는 기술사 응시자격이 주어집니다.",
-              "vi": "Các chứng chỉ kỹ thuật quốc gia mà sinh viên tốt nghiệp hoặc sắp tốt nghiệp (năm 4) Khoa Kỹ thuật Môi trường đại học 4 năm có thể lấy gồm: Kỹ sư môi trường nước, Kỹ sư môi trường không khí, Kỹ sư xử lý chất thải, Kỹ sư môi trường đất, Kỹ sư tiếng ồn và rung động, Kỹ sư an toàn công nghiệp, Kỹ sư quản lý rủi ro môi trường… Nếu muốn làm việc ở bộ phận an toàn môi trường của tập đoàn lớn hoặc doanh nghiệp vừa và nhỏ, sau khi lấy chứng chỉ Kỹ sư môi trường nước, Kỹ sư môi trường không khí hoặc Kỹ sư xử lý chất thải, việc lấy thêm Kỹ sư an toàn công nghiệp hoặc Kỹ sư quản lý rủi ro môi trường sẽ rất hữu ích.\nSau khi có các chứng chỉ kỹ sư trên và làm việc thực tế từ 4 năm trở lên (hoặc từ 6 năm trở lên sau khi tốt nghiệp nếu không có chứng chỉ kỹ sư), bạn sẽ đủ điều kiện dự thi chứng chỉ Kỹ sư chuyên nghiệp – nghề nghiệp được bảo đảm suốt đời."
+              "ko": "수질환경기사"
+            },
+            {
+              "ko": "대기환경기사"
+            },
+            {
+              "ko": "폐기물처리기사"
+            },
+            {
+              "ko": "토양환경기사"
+            },
+            {
+              "ko": "소음진동기사"
+            },
+            {
+              "ko": "산업안전기사",
+              "vi": "Kỹ sư an toàn công nghiệp"
+            },
+            {
+              "ko": "환경위해관리기사"
             }
           ],
           "programs": [
             {
-              "ko": "영남대학교 환경공학과는 전국에서 오로지 3개 대학 환경공학과만을 지원하는 교육부의 인재육성사업인 [에코업 혁신융합대학 사업] 참여학과로서 ‘스마트 물 산업 인재양성’프로그램을 운영하고 있습니다. 본 프로그램에 참여하는 학생들은 2학년부터 졸업할 때까지 약 600만원 교육지원금을 받을 뿐만 아니라 다양한 현장교육과 생생한 실습교육 그리고 [국가물산업클러스터]에서 운영하는 각종 연계 프로그램에 참여할 수 있습니다. 또한 졸업 후 20여개 참여기업과 연계하여 우선적으로 취업할 수 있는 기회가 제공됩니다. 본 프로그램은 매년 2학년 재학생을 대상으로 약 40여명을 선발하고 있습니다.",
-              "vi": "Khoa Kỹ thuật Môi trường của Đại học Yeungnam là khoa tham gia [Dự án Đại học Hội tụ Đổi mới Eco-Up] – dự án đào tạo nhân tài của Bộ Giáo dục chỉ hỗ trợ khoa kỹ thuật môi trường của 3 trường đại học trên cả nước – và vận hành chương trình 'Đào tạo nhân tài ngành nước thông minh'. Sinh viên tham gia chương trình không chỉ nhận khoảng 6 triệu won hỗ trợ học tập từ năm 2 đến khi tốt nghiệp, mà còn được tham gia nhiều hoạt động đào tạo tại hiện trường, thực hành sinh động và các chương trình liên kết do [Cụm Công nghiệp Nước Quốc gia] vận hành. Ngoài ra, sau khi tốt nghiệp còn có cơ hội được ưu tiên tuyển dụng tại khoảng 20 doanh nghiệp tham gia. Hằng năm chương trình tuyển chọn khoảng 40 sinh viên năm 2."
+              "ko": "스마트 물 산업 인재양성 프로그램 운영 : (2학년 이후 재학생 대상)참여 시 재학중 교육지원금 약 600만원 지급"
+            },
+            {
+              "ko": "국가물산업클러스터에서 운영하는 각종 연계 프로그램 참여 가능"
+            },
+            {
+              "ko": "매 학기별 미국·호주·유럽 등 선진 해외 견학 실시"
+            },
+            {
+              "ko": "물산업 관련 20여 개 참여 기업 중 하나의 기업과 협업 프로젝트 실시(참여기업 방문 및 기업 수요기술 연구개발 과제 수행) 등"
+            },
+            {
+              "ko": "졸업 후 물산업 관련 20여 개 참여 기업 연계 우선 취업 기회 제공"
             }
           ],
           "admission": {
@@ -2461,47 +2293,46 @@
           },
           "phone": "053-810-2430",
           "slogan": {
-            "ko": "국토 공간에 평등 · 안전 · 편리 · 쾌적한 도시 조성!",
-            "vi": "Xây dựng đô thị bình đẳng, an toàn, tiện lợi và dễ chịu trên khắp lãnh thổ!"
+            "ko": "국토 공간을 대상으로 안전·편리·쾌적·지속가능한 스마트 도시의 계획과 설계"
           },
           "tags": [
             {
               "ko": "도시의 가치와 지속가능성"
             },
             {
-              "ko": "도시공학집합체"
+              "ko": "슬기로운 도시계획"
             },
             {
-              "ko": "취업실전파"
+              "ko": "스마트도시"
             },
             {
-              "ko": "찐도시공학"
+              "ko": "쾌적한도시"
             }
           ],
           "description": {
-            "ko": "도시공학과는 주택, 교통, 환경문제와 같이 복잡한 도시와 지역의 문제 진단과 함께 해결 방안을 제시하고, 미래 지향적인 도시와 지역을 계획·건설·관리하는데 필요한 역량과 지식을 갖춘 도시공학 전문인을 양성하기 위해 1980년에 개설되어 많은 졸업생들이 국내뿐만 아니라 해외에서 쾌적한 도시와 지역을 만들어 가기 위해 공공 및 민간 부분에서 빛나는 활약을 펼쳐가고 있습니다.",
-            "vi": "Khoa Kỹ thuật Đô thị được thành lập năm 1980 nhằm đào tạo chuyên gia kỹ thuật đô thị có năng lực và kiến thức cần thiết để chẩn đoán và đưa ra giải pháp cho các vấn đề phức tạp của đô thị và vùng như nhà ở, giao thông, môi trường, cũng như quy hoạch, xây dựng và quản lý đô thị, vùng hướng tới tương lai. Nhiều cựu sinh viên đang hoạt động nổi bật ở khu vực công và tư nhân, không chỉ trong nước mà cả nước ngoài, để kiến tạo những đô thị và vùng dễ sống."
+            "ko": "도시공학과는 도시계획 및 설계, 교통계획 및 공학, 환경계획 등 전통적인 도시공학 분야뿐 아니라 스마트 도시, 도시재생, 자율주행, 도시 및 교통 빅데이터 분석, 탄소중립도시 구축 등과 같은 새로운 도시공학 분야에 대한 이론과 실험실습 교육을 병행하여 사회 현장에서 필요로 하는 인재를 양성하고 있습니다."
           },
           "majorGuide": {
-            "ko": "도시공학은 공학 기술에 기반을 두고 법학, 사회학, 경제학, 역사학, 미학 등 사회과학, 인문과학과 밀접한 관계를 지니고 있는 융복합학문으로 발상력, 인식력, 창조력, 구상력, 분석력, 제시력을 갖춘 인재를 양성하는데 그 목표가 있다.",
-            "vi": "Kỹ thuật đô thị là ngành học liên ngành dựa trên công nghệ kỹ thuật và có liên hệ mật thiết với khoa học xã hội, nhân văn như luật học, xã hội học, kinh tế học, sử học, mỹ học; mục tiêu là đào tạo nhân tài có khả năng hình thành ý tưởng, nhận thức, sáng tạo, phác thảo, phân tích và trình bày."
+            "ko": "도시공학은 끊임없이 성장과 쇠퇴를 거듭하는 도시에서 기존 환경과 문화를 적극적으로 수용하고, 새롭게 발생되는 문제들에 대해 능동적으로 대응할 수 있는 방안을 모색하는 학문으로 공학, 인문학, 사회과학, 예술 등 다양한 학문들이 융복합되어 있습니다."
           },
           "fields": [
             {
-              "ko": "도시계획 및 설계",
-              "vi": "Quy hoạch và thiết kế đô thị"
+              "ko": "전공기초 : 도시의이해, 도시계획개론, 도시계획사, 도시설계CAD, 교통공학, 도시통계분석, 도시환경 도시정보체계(GIS)"
             },
             {
-              "ko": "도시교통계획 및 공학",
-              "vi": "Quy hoạch và kỹ thuật giao thông đô thị"
+              "ko": "개별전공\n도시계획 및 설계분야 : 토지이용계획, 지역계획, 단지계획, 도시계획법, 도시설계제도, 도시설계, 주민참여도시재생, 도시경관, 부동산개발론, 도시설계세미나 등\n교통계획 및 공학분야 : 교통계획, 교통시스템분석, 교통조사및분석, 교통안전, 교통운영, 지능형교통체계 등\n도시환경계획분야 : 도시환경조사분석, 도시폐기물관리계획, 도시환경시설계획 등"
             },
             {
-              "ko": "도시환경계획",
-              "vi": "Quy hoạch môi trường đô thị"
+              "ko": "도시계획 및 설계분야 : 토지이용계획, 지역계획, 단지계획, 도시계획법, 도시설계제도, 도시설계, 주민참여도시재생, 도시경관, 부동산개발론, 도시설계세미나 등"
             },
             {
-              "ko": "도시재생",
-              "vi": "Tái thiết đô thị"
+              "ko": "교통계획 및 공학분야 : 교통계획, 교통시스템분석, 교통조사및분석, 교통안전, 교통운영, 지능형교통체계 등"
+            },
+            {
+              "ko": "도시환경계획분야 : 도시환경조사분석, 도시폐기물관리계획, 도시환경시설계획 등"
+            },
+            {
+              "ko": "심화과정 : 단지설계실습, 도시설계실습, 교통설계, 환경계획"
             }
           ],
           "curriculum": [
@@ -2523,8 +2354,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "도시공학 전공 기초 소양 교육",
-                "vi": "Đào tạo nền tảng chuyên ngành kỹ thuật đô thị"
+                "ko": "도시공학과 전공 기초 소양 교육"
               }
             },
             {
@@ -2553,42 +2383,62 @@
           "careers": [
             {
               "category": {
-                "ko": "공공부문",
-                "vi": "Khu vực công"
+                "ko": "공무원",
+                "vi": "Công chức"
               },
               "detail": {
-                "ko": "공사 및 공단(한국도로공사, 한국수자원공사, 도로교통공단, 한국환경공단, 한국교통안전공단, LH공사, 도시철도공사, 한국부동산원, 도시개발공사), 공무원(국토교통부, 환경부, 광역 및 기초 지자체)",
-                "vi": "Tổng công ty và cơ quan công (Tổng công ty Đường cao tốc, Tổng công ty Tài nguyên nước, Cơ quan Giao thông Đường bộ, Tổng công ty Môi trường, Cơ quan An toàn Giao thông, Tổng công ty LH, Tổng công ty Đường sắt đô thị, Korea Real Estate Board, Tổng công ty Phát triển Đô thị), công chức (Bộ Đất đai, Hạ tầng và Giao thông, Bộ Môi trường, chính quyền địa phương các cấp)"
+                "ko": "중앙정부, 지방자치단체 등"
               }
             },
             {
               "category": {
-                "ko": "민간부문",
-                "vi": "Khu vực tư nhân"
+                "ko": "공기업",
+                "vi": "Doanh nghiệp nhà nước"
               },
               "detail": {
-                "ko": "도시·교통·환경 분야 엔지니어링 회사, 건설회사, 부동산개발회사, 부동산관련 금융기관 등",
-                "vi": "Công ty kỹ thuật lĩnh vực đô thị – giao thông – môi trường, công ty xây dựng, công ty phát triển bất động sản, tổ chức tài chính liên quan đến bất động sản…"
+                "ko": "LH공사, 한국도로공사, 한국수자원공사, 한국농어촌공사, 도로교통공단, 한국교통안전공단, 환경공단, 지자체 도시공사, 도시철도공사, 한국감정원 등"
+              }
+            },
+            {
+              "category": {
+                "ko": "학계",
+                "vi": "Giới học thuật"
+              },
+              "detail": {
+                "ko": "대학과 대학의 연구기관"
+              }
+            },
+            {
+              "category": {
+                "ko": "연구소",
+                "vi": "Viện nghiên cứu"
+              },
+              "detail": {
+                "ko": "중앙정부 출현 연구원과 연구소, 지방자치단체 출현 연구원과 연구소 등), 도시재생센터 등"
+              }
+            },
+            {
+              "category": {
+                "ko": "민간기업"
+              },
+              "detail": {
+                "ko": "도시계획/도시설계/교통계획,공학/환경관련엔지니어링회사, 건설회사, 건축사사무소, 부동산개발회사, 신탁회사, 금융관련 회사 등"
               }
             }
           ],
           "certificates": [],
           "programs": [
             {
-              "ko": "자격증 취득 지원 프로그램 운영 확대 : 방학 기간 중에 실무에 종사중인 현장 전문인력을 활용하여 자격증 준비반 운영을 확대하고 산업계와 학생들의 취업연계가 가능하도록 유도",
-              "vi": "Mở rộng chương trình hỗ trợ lấy chứng chỉ: Trong kỳ nghỉ, mở rộng lớp luyện thi chứng chỉ do chuyên gia đang làm việc thực tế giảng dạy, tạo điều kiện kết nối việc làm giữa doanh nghiệp và sinh viên"
+              "ko": "자격증 취득 지원 프로그램"
             },
             {
-              "ko": "현장실습 강화를 위한 산학연계 프로그램 운영 : 기업체와 상호교류 프로그램 체결과 운영을 통해 학생들의 현장 대응 능력 강화",
-              "vi": "Chương trình liên kết doanh nghiệp để tăng cường thực tập: Ký kết và vận hành chương trình giao lưu với doanh nghiệp, nâng cao năng lực ứng phó thực tế của sinh viên"
+              "ko": "현장실습 강화를 위한 산학연계 프로그램"
             },
             {
-              "ko": "전문가 초청 특강 프로그램 운영 : 산업계 인사, 지방정부 및 중앙정부 공무원, 연구소 전문인력 등 다양한 외부강사를 초청하여 외부 특강 프로그램 운영",
-              "vi": "Chương trình chuyên đề mời chuyên gia: Mời nhiều diễn giả bên ngoài như người trong ngành, công chức chính quyền địa phương và trung ương, chuyên gia viện nghiên cứu"
+              "ko": "전문가 초청 특강 프로그램"
             },
             {
-              "ko": "실무능력 강화 프로그램 운영 : 외부 전문가를 초청하여 CAD 및 GIS운용 능력 강화",
-              "vi": "Chương trình tăng cường năng lực thực tiễn: Mời chuyên gia bên ngoài để nâng cao năng lực sử dụng CAD và GIS"
+              "ko": "실무능력 강화 프로그램(CAD 및 GIS 운용 등)"
             }
           ],
           "admission": {
@@ -2649,10 +2499,12 @@
           },
           "phone": "053-810-2420",
           "slogan": {
-            "ko": "Blending New Architecture\n우리함께 아름답고 쓸모있고 튼튼한 건축물을 만들어 볼까요?",
-            "vi": "Blending New Architecture\nCùng nhau tạo nên những công trình đẹp, hữu ích và bền vững nhé?"
+            "ko": "미래를 선도하는 SMART 건축교육의 산실"
           },
           "tags": [
+            {
+              "ko": "Blending New Architecture"
+            },
             {
               "ko": "지속가능"
             },
@@ -2660,31 +2512,27 @@
               "ko": "관리가능"
             },
             {
-              "ko": "재생가능한 스마트건축"
+              "ko": "재생가능"
             },
             {
-              "ko": "미래를 선도하는 SMART 건축교육의 산실"
+              "ko": "스마트건축"
             }
           ],
           "description": {
-            "ko": "70년의 전통, 6,000여명의 동문, 최고수준의 교육환경을 자랑하는 영남대학교 건축학부는 5년제 건축학전공과 4년제 건축공학전공 및 건축디자인전공을 가진 독립학부로서 교수, 학생, 동문이 단결하여 4차 산업혁명 시대의 지역과 국가를 선도할 수 있는 건축인재를 양성하고 있다.",
-            "vi": "Với truyền thống 70 năm, khoảng 6.000 cựu sinh viên và môi trường giáo dục hàng đầu, Khoa Kiến trúc của Đại học Yeungnam là khoa độc lập gồm chuyên ngành Kiến trúc hệ 5 năm, chuyên ngành Kỹ thuật Kiến trúc và Thiết kế Kiến trúc hệ 4 năm; giảng viên, sinh viên và cựu sinh viên đoàn kết để đào tạo nhân tài kiến trúc dẫn dắt địa phương và quốc gia trong thời đại Cách mạng công nghiệp 4.0."
+            "ko": "70년의 전통, 6,000여명의 동문, 최고수준의 교육환경을 자랑하는 영남대학교 건축학부는 인간과 건축에 대한 깊은 이해와 애정을 바탕으로 지식과 기술을 겸비한 전문건축인을 양성하는 것을 교육의 기본목표로 삼고 있습니다. 학생들은 1년간의 건축학부 공통과정을 거친 후 5년제 건축학전공과 4년제 건축공학전공 또는 건축디자인전공을 선택할 수 있습니다."
           },
           "majorGuide": {
             "ko": ""
           },
           "fields": [
             {
-              "ko": "건축학전공 : 4회 연속 건축학교육인증을 받은 건축학전공은 실무중심의 전문건축가 양성을 목표로 해외 대학들과 학생교류프로그램을 활발하게 운영하고 있으며 높은 취업률을 자랑하고 있다.",
-              "vi": "Chuyên ngành Kiến trúc: Được kiểm định giáo dục kiến trúc 4 lần liên tiếp, chuyên ngành đặt mục tiêu đào tạo kiến trúc sư chuyên nghiệp định hướng thực tiễn, tích cực vận hành chương trình trao đổi sinh viên với các trường đại học nước ngoài và có tỷ lệ có việc làm cao."
+              "ko": "건축학전공 : 제적으로 인정받을 수 있는 건축사를 양성하는 5년제 학위과정으로 4회 연속 건축학교육인증을 받고 창의적이고 능동적인 실무능력을 배양하여 건축의 사회적 책무를 다할 수 있는 건축가 양성에 중점을 두고 있습니다."
             },
             {
-              "ko": "건축공학전공 : 국내 최초로 공학교육인증(ABEEK)을 받은 건축공학전공은 이론과 실무를 겸비한 글로벌 건축엔지니어를 양성하고 있다.",
-              "vi": "Chuyên ngành Kỹ thuật Kiến trúc: Là chuyên ngành đầu tiên trong nước được kiểm định giáo dục kỹ thuật (ABEEK), đào tạo kỹ sư kiến trúc toàn cầu vững cả lý thuyết lẫn thực tiễn."
+              "ko": "건축공학전공 : 국내 최초 공학교육인증(ABEEK)을 받은 건축공학전공은 시공현장과 구조 그리고 환경 및 설비의 직능분야에서 전문가의 역할을 다할 수 있도록 환경 기술 시스템에 대한 이해와 공학적 기술의 활용능력을 갖춘 인재를 양성합니다."
             },
             {
-              "ko": "건축디자인전공 : 실내건축과 경관건축의 개선에 중점을 두고 있는 건축디자인전공은 공간환경창조를 위한 건축디자이너를 양성하고 있다.",
-              "vi": "Chuyên ngành Thiết kế Kiến trúc: Tập trung vào cải thiện kiến trúc nội thất và kiến trúc cảnh quan, đào tạo nhà thiết kế kiến trúc kiến tạo môi trường không gian."
+              "ko": "건축디자인전공 : 건축과 디자인에 관한 이론적 기초를 바탕으로 건축설계, 경관설계, 실내건축을 디자인 할 수 있는 건축디자이너를 양성하고 있습니다."
             }
           ],
           "curriculum": [],
@@ -2736,12 +2584,10 @@
           ],
           "programs": [
             {
-              "ko": "건축학부는 매년 모든 전공졸업예정자들이 참여하는 졸업전시회를 개최하고 있다.",
-              "vi": "Hằng năm Khoa Kiến trúc tổ chức triển lãm tốt nghiệp với sự tham gia của tất cả sinh viên sắp tốt nghiệp các chuyên ngành."
+              "ko": "졸업전시회(모든 전공 졸업예정자 참여)"
             },
             {
-              "ko": "프랑스 대학들과의 교환학생제도, 해외인턴, 현장실습, 교환학생 제도, 동문초청 선진건축견학, 봉사활동 등 다양한 특성화 프로그램을 진행하고 있다.",
-              "vi": "Khoa vận hành nhiều chương trình đặc thù như trao đổi sinh viên với các trường đại học Pháp, thực tập nước ngoài, thực tập thực tế, trao đổi sinh viên, tham quan kiến trúc tiên tiến cùng cựu sinh viên, hoạt động tình nguyện…"
+              "ko": "프랑스 대학 교환학생 제도, 해외 인턴, 동문초청 선진건축 견학, 봉사활동 등"
             }
           ],
           "admission": {
@@ -2791,47 +2637,41 @@
           },
           "phone": "053-810-2450",
           "slogan": {
-            "ko": "미래가 필요로 하는 창의적 인재의 요람, 기계공학부",
-            "vi": "Khoa Cơ khí – cái nôi đào tạo nhân tài sáng tạo mà tương lai cần"
+            "ko": "혁신적인 신기술로 미래를 주도하는, 기계공학부"
           },
           "tags": [
             {
               "ko": "취업깡패"
             },
             {
-              "ko": "영남대원톱"
+              "ko": "영남대 대표학과"
             },
             {
               "ko": "장학금천국"
             },
             {
-              "ko": "역대급교육지원"
+              "ko": "역대급 교육지원"
             }
           ],
           "description": {
-            "ko": "공학이란 문자의 의미 그대로 무엇을 만들기 위한 원리 및 기술을 다루는 학문이고, 공학의 기본 원리가 실체화된 것이 「기계」입니다. 즉, 기계공학은 시대의 발전에 따라 나타나는 새로운 과학적 원리를 인간을 위해 유용한 목적으로 사용될 수 있게 만드는 핵심적인 도구입니다.\n모든 산업의 기초가 되는 동시에 첨단 분야를 선도해 가고 있는 기계공학 학문을 가르치는 우리 기계공학부는 1960년에 설립된 이래 15,000여명이 넘는 졸업생을 배출하였고 자동차, 전자, 조선, 원자력 등 다양한 방면에서 활동하고 있습니다. 또한, 수많은 전임교수와 다년간의 국책사업으로 구성된 교육시설을 바탕으로 수준 높은 교육과 연구, 산학협력에 힘쓰고 있습니다.",
-            "vi": "Kỹ thuật, đúng như nghĩa của từ, là ngành học về nguyên lý và công nghệ để tạo ra một thứ gì đó, và 'máy móc' là hiện thân của các nguyên lý cơ bản của kỹ thuật. Nói cách khác, cơ khí là công cụ cốt lõi biến những nguyên lý khoa học mới xuất hiện theo sự phát triển của thời đại thành những thứ hữu ích cho con người.\nKhoa Cơ khí – nơi giảng dạy ngành cơ khí, vừa là nền tảng của mọi ngành công nghiệp vừa dẫn đầu các lĩnh vực tiên tiến – từ khi thành lập năm 1960 đã đào tạo hơn 15.000 cựu sinh viên đang hoạt động trong nhiều lĩnh vực như ô tô, điện tử, đóng tàu, năng lượng hạt nhân. Ngoài ra, với đội ngũ giảng viên cơ hữu đông đảo và cơ sở đào tạo được xây dựng qua nhiều năm thực hiện dự án quốc gia, khoa nỗ lực cho giáo dục, nghiên cứu và hợp tác doanh nghiệp chất lượng cao."
+            "ko": "공학이란 문자의 의미 그대로 무엇을 만들기 위한 원리 및 기술을 다루는 학문이고, 공학의 기본 원리가 실체화된 것이 「기계」입니다. 즉, 기계공학은 시대의 발전에 따라 나타나는 새로운 과학적 원리를 인간을 위해 유용한 목적으로 사용될 수 있게 만드는 핵심적인 도구입니다. 모든 산업의 기초가 되는 동시에 첨단 분야를 선도해 가고 있는 기계공학 학문을 가르치는 우리 기계공학부는 1960년에 설립된 이래 12,000여명이 넘는 졸업생을 배출하였고 자동차, 전자, 조선, 원자력, 로봇 등 다양한 방면에서 활동하고 있습니다. 또한, 수많은 전임교수와 다년간의 국책사업으로 구성된 교육시설을 바탕으로 수준 높은 교육과 연구, 산학협력에 힘쓰고 있습니다."
           },
           "majorGuide": {
-            "ko": "기계공학은 인류의 생활을 편리하게 하기 위하여 기계에 관한 원리를 연구하고 이를 실용화시키기 위하여 기계 설계, 개발, 생산에 관련된 제반기술을 탐구하는 학문으로서 공학의 거의 모든 분야와 연계되어 있으며, 최근에는 전통적 제조업 분야를 넘어 신에너지개발, 환경보호, 신소재개발 등 첨단 분야에서도 중요한 위치를 차지하고 있습니다.",
-            "vi": "Cơ khí là ngành nghiên cứu nguyên lý về máy móc để làm cuộc sống con người thuận tiện hơn và tìm hiểu mọi công nghệ liên quan đến thiết kế, phát triển, sản xuất máy để đưa vào thực tiễn; ngành này liên kết với hầu hết các lĩnh vực kỹ thuật và gần đây còn giữ vị trí quan trọng trong các lĩnh vực tiên tiến như phát triển năng lượng mới, bảo vệ môi trường, phát triển vật liệu mới, vượt ra ngoài ngành sản xuất truyền thống."
+            "ko": ""
           },
           "fields": [
             {
-              "ko": "고체 / 재료 분야",
-              "vi": "Cơ học vật rắn / Vật liệu"
+              "ko": "고체/재료 분야"
             },
             {
               "ko": "열유체 분야",
               "vi": "Nhiệt – Chất lưu"
             },
             {
-              "ko": "제어 / 제작 분야",
-              "vi": "Điều khiển / Chế tạo"
+              "ko": "제어/제작 분야"
             },
             {
-              "ko": "동역학 / 진동 분야",
-              "vi": "Động lực học / Rung động"
+              "ko": "동역학/진동 분야"
             },
             {
               "ko": "융복합 분야",
@@ -2846,8 +2686,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "기초교양 및 수학물리교양, 정역학",
-                "vi": "Đại cương cơ bản, toán và vật lý đại cương, tĩnh học"
+                "ko": "기초 교양 및 수학·물리교양, 정역학"
               }
             },
             {
@@ -2868,8 +2707,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "기계요소설계, 진동, 열전달 등 응용과정",
-                "vi": "Các môn ứng dụng như thiết kế chi tiết máy, rung động, truyền nhiệt"
+                "ko": "기계요소설계, 진동, 열전달, 로봇공학 등 응용과정"
               }
             },
             {
@@ -2879,8 +2717,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "제어, 자동차, 조선, 항공 등 심화과정",
-                "vi": "Các môn chuyên sâu như điều khiển, ô tô, đóng tàu, hàng không"
+                "ko": "자동차, 조선, 항공 등 심화과정"
               }
             }
           ],
@@ -2891,8 +2728,7 @@
                 "vi": "Doanh nghiệp tư nhân"
               },
               "detail": {
-                "ko": "각종기계 및 관련 장비 생산업체, 산업기계제작회사, 자동차생산업체, 자동차부품 설계 및 생산 업체, 자동차정비 및 감사업체, 항공기 제작회사, 항공기 부품 회사, 조선소 등",
-                "vi": "Doanh nghiệp sản xuất máy móc và thiết bị liên quan, công ty chế tạo máy công nghiệp, nhà sản xuất ô tô, doanh nghiệp thiết kế và sản xuất linh kiện ô tô, doanh nghiệp bảo dưỡng và kiểm định ô tô, công ty chế tạo máy bay, công ty linh kiện máy bay, nhà máy đóng tàu…"
+                "ko": "삼성전자, 현대자동차, LG, SK, 현대중공업 등 각종 기계, 장비 산업 분야의 대기업 및 중견기업 등"
               }
             },
             {
@@ -2901,17 +2737,16 @@
                 "vi": "Cơ quan nhà nước"
               },
               "detail": {
-                "ko": "중앙정부 및 지방자치단체(기계직), 한국기계연구원, 한국생산기술연구원, 한국표준과학연구원, 한국과학기술연구원, 한국원자력연구원, 한국국방연구원, 산업연구원 등",
-                "vi": "Chính phủ trung ương và chính quyền địa phương (ngạch cơ khí), Viện Máy móc và Vật liệu Hàn Quốc, Viện Công nghệ Công nghiệp Hàn Quốc, Viện Tiêu chuẩn và Khoa học Hàn Quốc, Viện Khoa học và Công nghệ Hàn Quốc (KIST), Viện Nghiên cứu Năng lượng Nguyên tử Hàn Quốc, Viện Phân tích Quốc phòng Hàn Quốc, Viện Kinh tế Công nghiệp…"
+                "ko": "중앙정부 및 지방자치단체(기계직), 한국전력, 한국가스공사, 한국기계연구원, 한국생산기술연구원, 한국원자력연구원, 한국국방연구원, 산업연구원 등"
               }
             },
             {
               "category": {
-                "ko": ""
+                "ko": "기타",
+                "vi": "Khác"
               },
               "detail": {
-                "ko": "비파괴검사원, 기관사, 제도사, 철도 및 지하철 기관사, 항공공학기술자, 자동차공학기술자, 엔지기계공학기술자 등",
-                "vi": "Kiểm tra viên không phá hủy, kỹ sư máy tàu, họa viên kỹ thuật, lái tàu đường sắt và tàu điện ngầm, kỹ sư hàng không, kỹ sư ô tô, kỹ sư cơ khí động cơ…"
+                "ko": "항공공학, 자동차공학, 로봇공학 등 관련 산업분야의 창업 또는 대학원 진학"
               }
             }
           ],
@@ -2971,8 +2806,7 @@
               "vi": "Triển lãm đồ án cơ khí:\nSinh viên lập nhóm thực hiện đồ án trong 1 năm (học kỳ 2 năm 3 – học kỳ 1 năm 4) và trưng bày, đánh giá tại triển lãm"
             },
             {
-              "ko": "우수한 해외대학에 교환학생으로 참여 :\n영남대학교와 교류협력을 체결한 여러 우수대학에 학생이 교환학생으로 교류 실시",
-              "vi": "Tham gia trao đổi sinh viên tại các trường đại học xuất sắc ở nước ngoài:\nSinh viên được trao đổi tại nhiều trường đại học xuất sắc đã ký kết hợp tác với Đại học Yeungnam"
+              "ko": "해외대학 교환학생 :\n영남대학교와 교류협력을 체결한 여러 우수대학에 학생이 교환학생으로 교류 실시"
             },
             {
               "ko": "한일자매대학 기계공학심포지엄 :\n일본 3개 대학과 2년마다 기계공학 주제 관련으로 심포지엄 실시",
@@ -3114,12 +2948,16 @@
           "certificates": [],
           "programs": [
             {
-              "ko": "재료공학캡스톤디자인\n학생들의 전공지식을 실제의 생산공정 또는 제품의 설계에 응용하는 경험을 할 수 있도록 2학기 연속과목으로 개설되었으며, 연구팀을 구성하여 학부 교수의 지도 하에 산업에서의 문제점을 발견하여 이를 해결하기 위한 연구계획을 수립하여 작성하고, 실험, 모델링, 소프트웨어를 이용한 시뮬레이션을 통한 시작품 제작, 제품 또는 공정 개선 등의 결과를 구두로 발표하고 보고서를 제출하는 과목입니다.",
-              "vi": "Capstone design kỹ thuật vật liệu\nMôn học kéo dài 2 học kỳ liên tiếp giúp sinh viên trải nghiệm việc áp dụng kiến thức chuyên ngành vào quy trình sản xuất hoặc thiết kế sản phẩm thực tế. Sinh viên lập nhóm nghiên cứu, dưới sự hướng dẫn của giảng viên phát hiện vấn đề trong công nghiệp, lập kế hoạch nghiên cứu để giải quyết, chế tạo mẫu thử qua thí nghiệm, mô hình hóa, mô phỏng bằng phần mềm, cải tiến sản phẩm hoặc quy trình, rồi trình bày kết quả và nộp báo cáo."
+              "ko": "데이터분석/AI 기초"
             },
             {
-              "ko": "학생들의 전공지식을 실제의 생산공정 또는 제품의 설계에 응용하는 경험을 할 수 있도록 2학기 연속과목으로 개설되었으며, 연구팀을 구성하여 학부 교수의 지도 하에 산업에서의 문제점을 발견하여 이를 해결하기 위한 연구계획을 수립하여 작성하고, 실험, 모델링, 소프트웨어를 이용한 시뮬레이션을 통한 시작품 제작, 제품 또는 공정 개선 등의 결과를 구두로 발표하고 보고서를 제출하는 과목입니다.",
-              "vi": "Môn học kéo dài 2 học kỳ liên tiếp giúp sinh viên trải nghiệm việc áp dụng kiến thức chuyên ngành vào quy trình sản xuất hoặc thiết kế sản phẩm thực tế. Sinh viên lập nhóm nghiên cứu, dưới sự hướng dẫn của giảng viên phát hiện vấn đề trong công nghiệp, lập kế hoạch nghiên cứu để giải quyết, chế tạo mẫu thử qua thí nghiệm, mô hình hóa, mô phỏng bằng phần mềm, cải tiến sản phẩm hoặc quy trình, rồi trình bày kết quả và nộp báo cáo."
+              "ko": "반도체·이차전지·금속·세라믹 분야 특강"
+            },
+            {
+              "ko": "산업체전문가 초청세미나"
+            },
+            {
+              "ko": "취업역량강화 프로그램"
             }
           ],
           "admission": {
@@ -6472,26 +6310,24 @@
           },
           "phone": "053-810-2970",
           "slogan": {
-            "ko": "인간과 지구환경, 공간을 위한 조경 분야의 총괄전문가 양성",
-            "vi": "Đào tạo chuyên gia tổng hợp về cảnh quan vì con người, môi trường Trái Đất và không gian"
+            "ko": "사람과 도시, 자연을 잇는 조경분야 총괄전문가 양성"
           },
           "tags": [
             {
-              "ko": "한국최초의 조경학과"
+              "ko": "한국최초 조경학과"
             },
             {
-              "ko": "자연과 함께하는 종합 환경디자인"
+              "ko": "종합환경계획"
             },
             {
               "ko": "정원설계 제대로\n배우기"
             },
             {
-              "ko": "인간과 지구환경의 연결고리"
+              "ko": "환경디자인"
             }
           ],
           "description": {
-            "ko": "영남대학교 조경학과는 1972년 전국 최초로 설립되어 명실공히 한국 최고의 정통성을 갖추었으며, 본 학과는 자연의 질서에\n대한 문화적·과학적 지식을 바탕으로 토지의 개발과 보전에 관한 종합과학을 터득하며 이와 연계된 디자인 및 예술적 감성을 배양하는 것에 목적을 가집니다.",
-            "vi": "Khoa Kiến trúc Cảnh quan của Đại học Yeungnam được thành lập năm 1972, là khoa đầu tiên của cả nước và thực sự mang tính chính thống hàng đầu Hàn Quốc. Khoa đặt mục tiêu giúp sinh viên nắm vững khoa học tổng hợp về phát triển và bảo tồn đất đai dựa trên kiến thức văn hóa – khoa học về trật tự của tự nhiên, đồng thời bồi dưỡng cảm quan thiết kế và nghệ thuật liên quan."
+            "ko": "조경학은 조경설계, 정원설계, 단지계획, 환경복원계획, 도시계획, 공원 및 레크리에이션 공간의 계획과 설계, 광역조경계획, 역사지 보존계획 등을 포함한 학문입니다. 영남대학교 조경학과는 1972년 전국 최초로 설립되었으며, 본 학과는 자연의 질서에 대한 문화적·과학적 지식을 바탕으로 토지의 개발과 보전에 관한 종합과학을 터득하며 이와 연계된 디자인 및 예술적 감성을 배양하는 것에 목적을 가집니다."
           },
           "majorGuide": {
             "ko": "조경학의 전문적 영역은 조경설계, 정원설계, 단지계획, 환경복원계획, 도시계획, 공원 및 레크리에이션 공간의 계획과 설계,\n광역조경계획, 역사지 보존계획 등을 포함하고 있습니다.",
@@ -6527,8 +6363,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "환경과 조경, 조경계획, 조경드로잉 및 표현기법 CAD 및 컴퓨터그래픽 등",
-                "vi": "Môi trường và cảnh quan, Quy hoạch cảnh quan, Vẽ cảnh quan và kỹ thuật thể hiện, CAD và đồ họa máy tính…"
+                "ko": "환경과 조경, 조경계획, 조경드로잉 및 표현기법, 조경디지털 그래픽, 수목의 이해와 연습 등"
               }
             },
             {
@@ -6538,8 +6373,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "정원설계, 단지계획, 조경식물학, 조경디지털표현기법, 서양조경사, 커뮤니티디자인, 경관생태학, 조경소재론 등",
-                "vi": "Thiết kế sân vườn, Quy hoạch khu, Thực vật học cảnh quan, Kỹ thuật thể hiện số trong cảnh quan, Lịch sử cảnh quan phương Tây, Thiết kế cộng đồng, Sinh thái học cảnh quan, Vật liệu cảnh quan…"
+                "ko": "공원녹지계획, 커뮤니티 단지계획, 조경식물학, 조경사, 경관생태학, GIS 및 공간분석, 조경소재론 등"
               }
             },
             {
@@ -6549,8 +6383,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "조경설계스튜디오 1&2, 시공학, 적산학, 관리학, 경관분석, 여가공간계획, 동양조경사, 공원녹지계획 등",
-                "vi": "Studio thiết kế cảnh quan 1 & 2, Thi công học, Dự toán học, Quản lý học, Phân tích cảnh quan, Quy hoạch không gian giải trí, Lịch sử cảnh quan phương Đông, Quy hoạch công viên – cây xanh…"
+                "ko": "정원설계, 조경설계스튜디오, 시공구조학, 적산학, 관리학, 경관분석, 여가공간계획 등"
               }
             },
             {
@@ -6560,8 +6393,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "조경설계세미나,현대조경론 등",
-                "vi": "Seminar thiết kế cảnh quan, Lý luận cảnh quan hiện đại…"
+                "ko": "조경실무, 조경설계세미나, 현대조경론 등"
               }
             }
           ],
@@ -6657,38 +6489,37 @@
               "vi": "Kỹ sư bảo vệ thực vật"
             },
             {
-              "ko": "문화재기술사",
-              "vi": "Kỹ sư chuyên nghiệp về di sản văn hóa"
+              "ko": "자연생태복원기사"
             },
             {
-              "ko": "환경생태복원기사",
-              "vi": "Kỹ sư phục hồi sinh thái môi trường"
+              "ko": "건설안전기사"
             },
             {
-              "ko": "실내조경기사",
-              "vi": "Kỹ sư cảnh quan nội thất"
+              "ko": "국가유산수리기술자"
+            },
+            {
+              "ko": "나무의사"
             }
           ],
           "programs": [
             {
-              "ko": "미국 아이오와 주립대학교 조경학과와 복수학위제 운영",
-              "vi": "Chương trình song bằng với Khoa Kiến trúc Cảnh quan Đại học Bang Iowa (Mỹ)"
-            },
-            {
-              "ko": "졸업작품전 및 과제전시회 개최",
-              "vi": "Tổ chức triển lãm đồ án tốt nghiệp và triển lãm bài tập"
+              "ko": "미국 텍사스 A&M 대학교 조경학과 석사과정 MOA 체결"
             },
             {
               "ko": "영남지역 조경학과 작품교류전시회",
               "vi": "Triển lãm giao lưu tác phẩm giữa các khoa kiến trúc cảnh quan khu vực Yeongnam"
             },
             {
-              "ko": "홈커밍데이를 통한 동문 교류",
-              "vi": "Giao lưu cựu sinh viên qua Homecoming Day"
-            },
-            {
               "ko": "한국 우수조경 사례답사",
               "vi": "Khảo sát các công trình cảnh quan xuất sắc của Hàn Quốc"
+            },
+            {
+              "ko": "졸업작품전 및 과제전시회 개최",
+              "vi": "Tổ chức triển lãm đồ án tốt nghiệp và triển lãm bài tập"
+            },
+            {
+              "ko": "홈커밍데이를 통한 동문 교류",
+              "vi": "Giao lưu cựu sinh viên qua Homecoming Day"
             }
           ],
           "admission": {
@@ -7136,29 +6967,22 @@
           },
           "phone": "053-810-3020",
           "slogan": {
-            "ko": "생명공학은 미래과학의 새로운 패러다임",
-            "vi": "Công nghệ sinh học – mô hình mới của khoa học tương lai"
+            "ko": "첨단 바이오산업의 핵심기술, 생명공학!"
           },
           "tags": [
             {
-              "ko": "생명의 감동"
-            },
-            {
-              "ko": "생명공학의\n경이!"
+              "ko": "미래 바이오산업을 선도하는 생명공학 인재 양성!"
             }
           ],
           "description": {
-            "ko": "영남대 생명공학과는 2004년에 신설된 생명공학부의 전통을 이어받아 2016년 생명공학과로 개명하여 기본적인 생명과학적\n지식을 습득하고 여러 가지 최신 생명공학 기법을 익혀 학계는 물론 다양한 생물산업 분야로 진출할 수 있는 인재를 양성하기 위해 실험실습, 현장견학, 해외 방문 등 실질적인 교육과정 프로그램을\n운영하고 있습니다. 이러한 교육 프로그램들은 바이오기술(BT), 첨단나노기술(NT), 생물정보기술(IT)를 융합하여 이를 실용화 하는데에 필요한 지식과 기술을 교육하는 데에 초점이 맞추어져\n있습니다. 또한 교수와 학생간 친밀한 유대관계와 컨설팅 시스템을 바탕으로 적극적이고 실용적인 학생 진로 지도를 해 나가고 있습니다.",
-            "vi": "Khoa Công nghệ sinh học của Đại học Yeungnam kế thừa truyền thống của Khoa Công nghệ sinh học (bộ môn) thành lập năm 2004, đổi tên thành Khoa Công nghệ sinh học năm 2016. Để đào tạo nhân tài nắm vững kiến thức khoa học sự sống cơ bản và nhiều kỹ thuật công nghệ sinh học mới nhất, có thể làm việc trong giới học thuật và nhiều lĩnh vực công nghiệp sinh học, khoa vận hành chương trình đào tạo thực chất như thí nghiệm thực hành, tham quan thực tế, thăm quan nước ngoài.\nCác chương trình tập trung đào tạo kiến thức và kỹ thuật cần để kết hợp công nghệ sinh học (BT), công nghệ nano tiên tiến (NT) và công nghệ thông tin sinh học (IT) và đưa vào thực tiễn.\nNgoài ra, dựa trên mối quan hệ gắn bó giữa giảng viên và sinh viên cùng hệ thống tư vấn, khoa hướng nghiệp tích cực và thiết thực cho sinh viên."
+            "ko": "생명공학(Biotechnology, BT)은 바이오의약품, 헬스케어, 식품, 화장품, 친환경 소재 등 다양한 산업의 혁신을 이끄는 미래 핵심 기술 분야입니다. 생명공학과는 생명과학을 기반으로 정보기술(IT), 인공지능(AI), 나노기술(NT) 등을 융합한 첨단 BT 교육을 통해 연구개발, 생산, 품질관리 및 산업화를 주도할 전문 인재를 양성합니다. 영남대학교 생명공학과 졸업생들은 국내외 바이오기업, 제약·화장품·식품·바이오소재 산업체와 연구기관 등 다양한 분야에서 활약하며 우리나라 바이오산업의 발전과 경쟁력 강화에 기여하고 있습니다."
           },
           "majorGuide": {
-            "ko": "생명공학과의 교육목표는 생명의 소중함을 아는 인성을 바탕으로 하여 미생물, 식물, 동물(인체)을 소재로 하여 첨단 생명과학의 기초와\n생명공학의 응용 기술을 교육하여 21세기 생명공학산업을 선도할 기본적인 자질과 실무능력을 갖춘 창의적인 전문 인력을 양성함을 목표로 하고 있습니다",
-            "vi": "Mục tiêu giáo dục của Khoa Công nghệ sinh học là trên nền tảng nhân cách biết trân trọng sự sống, đào tạo nền tảng khoa học sự sống tiên tiến và kỹ thuật ứng dụng công nghệ sinh học với đối tượng là vi sinh vật, thực vật, động vật (cơ thể người), nhằm đào tạo nhân lực chuyên môn sáng tạo có phẩm chất cơ bản và năng lực thực tiễn để dẫn đầu ngành công nghiệp công nghệ sinh học thế kỷ 21."
+            "ko": "학생들은 유전공학, 미생물공학, 동물세포공학, 생물정보학, 합성생물학 등 생명공학의 핵심 분야를 체계적으로 학습합니다. 이를 바탕으로 줄기세포, 유전자치료제, 미생물 비료, 유용물질 생산과 AI 기반 유전체·단백질 분석 등 첨단 기술을 익힙니다. 또한 실험·실습, 캡스톤디자인, 연구실 참여 및 현장실습을 통해 실무 역량과 문제 해결 능력을 강화합니다."
           },
           "fields": [
             {
-              "ko": "학년별 단계별 학습 교육과정은 기초교육과정(1,2학년), 전공심화교육과정(3학년), 전공응용 교육과정(4학년)으로 구성됩니다.",
-              "vi": "Chương trình học theo từng năm gồm giai đoạn cơ bản (năm 1, 2), giai đoạn chuyên sâu (năm 3) và giai đoạn ứng dụng chuyên ngành (năm 4)."
+              "ko": "학년별 단계별 학습 교육과정은 바이오 관련 기초교육과정(1,2학년), 전공심화교육과정(3학년), 전공응용 교육과정(4학년)으로 구성됩니다."
             },
             {
               "ko": "세계화 전문 인력을 양성을 위하여 영어강좌 및 학점교류 프로그램을 병행합니다.",
@@ -7177,8 +7001,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "생명공학입문, 미생물학, 식물학, 생명공학과 PC활용",
-                "vi": "Nhập môn công nghệ sinh học, Vi sinh vật học, Thực vật học, Công nghệ sinh học và ứng dụng máy tính"
+                "ko": "생명공학입문, 유기화학, 미생물이론및실험, 생명공학과PC활용"
               }
             },
             {
@@ -7188,8 +7011,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "유전학, 인체생명과학, 인간유전체학, 동물세포공학",
-                "vi": "Di truyền học, Khoa học sự sống cơ thể người, Hệ gen người, Kỹ thuật tế bào động vật"
+                "ko": "미생물학, 생화학, 인체생명과학, 바이러스학, 시스템생물학, 유전학, 발생학, 인간유전체학, 동물세포공학, 생물정보학이론및실험, 미생물분자유전학"
               }
             },
             {
@@ -7199,8 +7021,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "유전공학, 인간미생물체공학, 식물대사공학, 생물정보학, 줄기세포공학",
-                "vi": "Kỹ thuật di truyền, Kỹ thuật hệ vi sinh vật người, Kỹ thuật chuyển hóa thực vật, Tin sinh học, Kỹ thuật tế bào gốc"
+                "ko": "세포생물학, 의학유전학, 분자생물학, 합성생물학, 생물정보학, 기기분석화학, 화장품생명공학, 줄기세포공학, 발생공학, 생물통계학, 캡스톤디자인연구, 전공연계취업설계, 현장실습"
               }
             },
             {
@@ -7210,84 +7031,61 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "의약품생명공학, 인공지능과 뇌과학, 바이오벤처창업실무, 바이오기숱투자",
-                "vi": "Công nghệ sinh học dược phẩm, Trí tuệ nhân tạo và khoa học thần kinh, Thực hành khởi nghiệp sinh học, Đầu tư công nghệ sinh học"
+                "ko": "역학, 캡스톤디자인연구, AI도구기반생물정보분석및시각화, 바이오의약품품질관리실무, 현장실습, 의약품생명공학, 바이오기술투자, 인공지능과뇌과학, 디지털바이오신약"
               }
             }
           ],
           "careers": [
             {
               "category": {
-                "ko": "기업체연구원",
-                "vi": "Nghiên cứu viên doanh nghiệp"
+                "ko": "바이오산업체"
               },
               "detail": {
-                "ko": "식품 및 화장품 공학, 바이오헬스, 의/약학, 생명공학, 생태학 등",
-                "vi": "Kỹ thuật thực phẩm và mỹ phẩm, sức khỏe sinh học, y – dược học, công nghệ sinh học, sinh thái học…"
+                "ko": "삼성 바이오로직스, 삼성바이오에피스, LG 생명과학, SK바이오사이언스, SK케미칼, 메디톡스, 메디포스트 등"
               }
             },
             {
               "category": {
-                "ko": "생명공학업체",
-                "vi": "Doanh nghiệp công nghệ sinh học"
+                "ko": "제약산업체"
               },
               "detail": {
-                "ko": "삼성바이오로직스, 셀트리온, SK바이오사이언스, SK케미칼, 삼성토탈, LG 생명공학",
-                "vi": "Samsung Biologics, Celltrion, SK Bioscience, SK Chemicals, Samsung Total, LG Life Sciences"
+                "ko": "SK바이오팜, 경남제약, 대웅제약, 동아에스티, 동아제약, 동화약품 등"
               }
             },
             {
               "category": {
-                "ko": "식품업체",
-                "vi": "Doanh nghiệp thực phẩm"
+                "ko": "화장품산업체"
               },
               "detail": {
-                "ko": "CJ, 롯데제과, 크라운제과, 해태제과",
-                "vi": "CJ, Lotte Confectionery, Crown Confectionery, Haitai Confectionery"
+                "ko": "LG생활건강, 내츄럴엔도텍, 아모레퍼시픽, 애경산업, 엔에프씨 등"
               }
             },
             {
               "category": {
-                "ko": "제약회사",
-                "vi": "Công ty dược phẩm"
+                "ko": "화학 및 바이오 소재산업체"
               },
               "detail": {
-                "ko": "녹십자, 한미약품, 동아제약, 유한양행, 한독약품",
-                "vi": "Green Cross, Hanmi Pharm, Dong-A Pharm, Yuhan, Handok"
+                "ko": "CJ바이오사이언스, CJ제일제당, F&B, LG화학, SK케미컬, 그린케미컬 등"
               }
             },
             {
               "category": {
-                "ko": "화장품업체",
-                "vi": "Doanh nghiệp mỹ phẩm"
+                "ko": "기타",
+                "vi": "Khác"
               },
               "detail": {
-                "ko": "LG생활건강, 아모레퍼시픽, 애경산업",
-                "vi": "LG H&H, Amorepacific, Aekyung Industrial"
-              }
-            },
-            {
-              "category": {
-                "ko": "교수",
-                "vi": "Giảng viên đại học"
-              },
-              "detail": {
-                "ko": "생명공학분야 대학교수",
-                "vi": "Giảng viên đại học ngành công nghệ sinh học"
-              }
-            },
-            {
-              "category": {
-                "ko": "공공부문",
-                "vi": "Khu vực công"
-              },
-              "detail": {
-                "ko": "국공립연구소/농촌진흥청/국립산림과학원/한국생명공학연구원/한국화학연구원/한국한의학연구원/포항테크노파크/경북바이오산업연구원/경북보건환경연구원/한약진흥재단 등",
-                "vi": "Viện nghiên cứu quốc gia và công lập / Cục Phát triển Nông thôn / Viện Khoa học Lâm nghiệp Quốc gia / Viện Nghiên cứu Khoa học và Công nghệ Sinh học Hàn Quốc / Viện Nghiên cứu Công nghệ Hóa học Hàn Quốc / Viện Y học Cổ truyền Hàn Quốc / Pohang Techno Park / Viện Công nghiệp Sinh học Gyeongbuk / Viện Nghiên cứu Y tế và Môi trường Gyeongbuk / Quỹ Phát triển Dược liệu Hàn Quốc…"
+                "ko": "정부기관·지자체연구원·대학교, 금융·언론 업계 등"
               }
             }
           ],
-          "certificates": [],
+          "certificates": [
+            {
+              "ko": "바이오화학제품제조기사·산업기사, 화학분석기사, 수질환경기사, 빅데이터분석기사, 정보처리기사 등 국가기술자격"
+            },
+            {
+              "ko": "바이오의약품 GMP, 품질보증(QA), 품질관리(QC) 등 바이오산업 관련 전문교육 및 자격과정"
+            }
+          ],
           "programs": [
             {
               "ko": "평생지도교수\n학생들은 1학년부터 지도교수를 결정하며, 지도교수는 학생들의 취업, 대학원 진학, 인생 상담 등을 포함하는 \"평생지도교수\"로\n운영합니다.",
@@ -7584,33 +7382,20 @@
             "vi": "Môi trường nhà ở là lĩnh vực kết hợp nhân văn, khoa học và nghệ thuật, giúp nắm vững kiến thức và kỹ thuật cơ bản để lên kế hoạch, thiết kế, tạo hình, phúc lợi và quản lý mọi không gian sống của con người lấy nhà ở làm trung tâm,\nđồng thời tìm cách nâng cao chất lượng môi trường không gian. Khoa Môi trường Nhà ở của Đại học Yeungnam khởi đầu là Khoa Gia chính (12/1963), đổi tên thành Khoa Gia đình và Nhà ở (3/2007),\nvà đổi tên thành Khoa Môi trường Nhà ở kèm cải tổ chương trình học (3/2022)."
           },
           "majorGuide": {
-            "ko": "21세기 급변하고 다양한 요구에 부응하고자 사용자 관점에서 편리하고 쾌적한 주거 및 실내 환경 창출을 궁극적 목표로 하여 인간을\n둘러싼 모든 환경문제를 해결하고 미래지향적 디자인방향을 제시하는 인재를 양성하고자 합니다.",
-            "vi": "Để đáp ứng các yêu cầu đa dạng, thay đổi nhanh của thế kỷ 21, với mục tiêu cuối cùng là tạo ra môi trường nhà ở và nội thất tiện lợi, dễ chịu từ góc nhìn người sử dụng, khoa đào tạo nhân tài giải quyết mọi vấn đề môi trường bao quanh con người\nvà đưa ra định hướng thiết kế hướng tới tương lai."
+            "ko": ""
           },
           "fields": [
             {
-              "ko": "인간의 기본적인 생활환경인 주거 및 내·외부 환경의 제반현상을 이해하는 분야",
-              "vi": "Lĩnh vực tìm hiểu các hiện tượng của nhà ở và môi trường trong – ngoài, môi trường sống cơ bản của con người"
+              "ko": "주거환경 및 실내공간에 대한 이해와 분석"
             },
             {
-              "ko": "주거환경 및 실내공간 전문가로서 자질을 기르는 분야",
-              "vi": "Lĩnh vực bồi dưỡng phẩm chất chuyên gia môi trường nhà ở và không gian nội thất"
+              "ko": "주거 계획 및 실내 디자인"
             },
             {
-              "ko": "주거환경 및 실내공간에 대한 분석 및 계획분야",
-              "vi": "Lĩnh vực phân tích và quy hoạch môi trường nhà ở và không gian nội thất"
+              "ko": "주거복지 및 주거관리"
             },
             {
-              "ko": "주거환경 및 실내 공간 디자인 분야",
-              "vi": "Lĩnh vực thiết kế môi trường nhà ở và không gian nội thất"
-            },
-            {
-              "ko": "주거복지 분야",
-              "vi": "Lĩnh vực phúc lợi nhà ở"
-            },
-            {
-              "ko": "주거관리 분야",
-              "vi": "Lĩnh vực quản lý nhà ở"
+              "ko": "가정/기술가정 교직"
             }
           ],
           "curriculum": [
@@ -7621,8 +7406,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "한국주거의 이해, 주택과실내디자인, 주거공간디자인 등",
-                "vi": "Hiểu về nhà ở Hàn Quốc, Nhà ở và thiết kế nội thất, Thiết kế không gian nhà ở…"
+                "ko": "한국주거의이해, 주택과실내디자인, 주거설계기초, 공간설계와조형, 공간과CAD 등"
               }
             },
             {
@@ -7632,8 +7416,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "주거와복지, 주거환경학, 친환경주거, 환경행태와 심리, 조명디자인, 환경색채학, 공간과 그래픽, 공동주택디자인스튜디오 등",
-                "vi": "Nhà ở và phúc lợi, Môi trường nhà ở học, Nhà ở thân thiện môi trường, Hành vi môi trường và tâm lý, Thiết kế chiếu sáng, Màu sắc môi trường, Không gian và đồ họa, Studio thiết kế nhà chung cư…"
+                "ko": "공간디자인각론, 생활시스템과주거환경, 주거계획과서비스, 주거와복지, 실내디자인사, 특수계층과주거, 공간과그래픽, 지속가능공동주택디자인, AI기반공간환경디자인스튜디오(1), 공간과미디어, 조명디자인 등"
               }
             },
             {
@@ -7643,8 +7426,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "인간공학디자인, 실내환경재료, 주거(단지)와 커뮤니티, 디자인과 3D프린팅, 상업공간과 디스플레이, 상업공간과 디스플레이 공간환경 디자인스튜디오 Ⅰ 등",
-                "vi": "Thiết kế công thái học, Vật liệu môi trường nội thất, Nhà ở (khu dân cư) và cộng đồng, Thiết kế và in 3D, Không gian thương mại và trưng bày, Studio thiết kế môi trường không gian Ⅰ…"
+                "ko": "인간공학, 환경색채학, 주거단지와커뮤니티, AI기반공간환경디자인스튜디오(2), 디지털디자인, 실내환경재료, GIS기반공간디자인스튜디오, 공간환경심리, 상업공간과디스플레이, 실내건축시공관리, 주거관리행정, 주거및시설안전관리, 주택유지관리 등"
               }
             },
             {
@@ -7654,8 +7436,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "주거(복지)컨설팅, 주거환경조사기획, 융합공간디자인기획, 공간마케팅과 경영, 가구디자인, 공간환경디자인스튜디오 Ⅱ, Ⅲ, 등",
-                "vi": "Tư vấn nhà ở (phúc lợi), Lập kế hoạch điều tra môi trường nhà ở, Lập kế hoạch thiết kế không gian hội tụ, Marketing và quản trị không gian, Thiết kế đồ nội thất, Studio thiết kế môi trường không gian Ⅱ, Ⅲ…"
+                "ko": "공간환경디자인스튜디오, 융합공간디자인기획, 가구디자인, 인간공학실무, 주거복지컨설팅, 주거환경조사기획, 도시환경디자인기획, 디자인과포트폴리오, 주거와실내디자인현장실습 등"
               }
             }
           ],
@@ -7838,18 +7619,6 @@
               "ko": "철(Fe)이_없었죠_영양학을_몰라서_빈혈에_걸릴_뻔_했다는_게"
             },
             {
-              "ko": "시험_전에_초콜릿_왜_먹는지_아나_Hoxy?"
-            },
-            {
-              "ko": "바닥에_떨어진_음식_3초_안에_주워_먹어도_괜찮을까?"
-            },
-            {
-              "ko": "알아두면_쓸데있는_식사요법_잡학사전"
-            },
-            {
-              "ko": "발걸음을_멈추게_하는_빵의_향기_그_비밀은?"
-            },
-            {
               "ko": "급식_먹기만_하지_말고_배워_볼래?"
             }
           ],
@@ -7881,8 +7650,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "생화학, 식품학, 기초영양학, 식품미생물학, 조리원리, 급식경영학 등",
-                "vi": "Hóa sinh, Thực phẩm học, Dinh dưỡng cơ bản, Vi sinh vật thực phẩm, Nguyên lý nấu ăn, Quản trị suất ăn…"
+                "ko": "생화학, 식품학, 기초영양학, 고급영양학, 급식경영학, 조리원리 등"
               }
             },
             {
@@ -7892,8 +7660,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "고급영양학, 임상영양학, 식사요법, 식품위생학 등",
-                "vi": "Dinh dưỡng nâng cao, Dinh dưỡng lâm sàng, Liệu pháp ăn uống, Vệ sinh thực phẩm…"
+                "ko": "공중보건학, 식품미생물학, 임상영양학, 식사요법, 식품위생학,\n식생활관리, 식품영양분석, 영양교육 및 상담 등"
               }
             },
             {
@@ -7903,8 +7670,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "단체급식관리, 영양판정, 생애주기영양학, 지역사회영양학 등",
-                "vi": "Quản lý suất ăn tập thể, Đánh giá dinh dưỡng, Dinh dưỡng theo vòng đời, Dinh dưỡng cộng đồng…"
+                "ko": "단체급식관리, 영양판정, 생애주기영양학, 지역사회영양학,\n식품가공및저장학, 실험조리, 영양사현장실습 등"
               }
             }
           ],
@@ -7941,21 +7707,11 @@
             },
             {
               "category": {
-                "ko": "교육직",
-                "vi": "Ngành giáo dục"
+                "ko": "기타",
+                "vi": "Khác"
               },
               "detail": {
-                "ko": "영양교사, 대학교수",
-                "vi": "Giáo viên dinh dưỡng, giảng viên đại học"
-              }
-            },
-            {
-              "category": {
-                "ko": ""
-              },
-              "detail": {
-                "ko": "어린이급식관리지원센터",
-                "vi": "Trung tâm hỗ trợ quản lý suất ăn trẻ em"
+                "ko": "어린이‧사회복지급식관리센터"
               }
             }
           ],
@@ -7979,12 +7735,10 @@
           ],
           "programs": [
             {
-              "ko": "식영인의 날\n동아리의 학술 발표, 취업특강, 포트폴리오 발표, 동문과의 만남 등으로 구성된 학과 학술발표회 행사",
-              "vi": "Ngày hội Thực phẩm dinh dưỡng\nSự kiện hội thảo học thuật của khoa gồm báo cáo học thuật của câu lạc bộ, chuyên đề việc làm, trình bày portfolio, gặp gỡ cựu sinh viên…"
+              "ko": "식영인의 날\n동아리의 학술 발표, 취업특강, 포트폴리오 발표 등으로 구성된 학과 학술발표회 행사"
             },
             {
-              "ko": "동아리의 학술 발표, 취업특강, 포트폴리오 발표, 동문과의 만남 등으로 구성된 학과 학술발표회 행사",
-              "vi": "Sự kiện hội thảo học thuật của khoa gồm báo cáo học thuật của câu lạc bộ, chuyên đề việc làm, trình bày portfolio, gặp gỡ cựu sinh viên…"
+              "ko": "동아리의 학술 발표, 취업특강, 포트폴리오 발표 등으로 구성된 학과 학술발표회 행사"
             },
             {
               "ko": "식단전시회\n전공동아리 “식영사랑”을 중심으로 학내 구성원을 대상으로 바른 식생활 실천을 위한 홍보 행사",
@@ -7995,12 +7749,10 @@
               "vi": "Sự kiện quảng bá thực hành ăn uống đúng cách dành cho các thành viên trong trường, do câu lạc bộ chuyên ngành 'Sikyoung Sarang' tổ chức"
             },
             {
-              "ko": "뉴스레터 발간\n학생활동 및 취업관련 정보를 학생들이 직접 취재, 작성, 편집하여 매년 발간되는 학과 소식지",
-              "vi": "Phát hành bản tin\nBản tin của khoa phát hành hằng năm, do sinh viên trực tiếp lấy tin, viết và biên tập về hoạt động sinh viên và thông tin việc làm"
+              "ko": "뉴스레터 발간\n학생활동 및 취업 관련 정보를 학생들이 직접 취재, 작성, 편집하여 매년 발간되는 학과 소식지"
             },
             {
-              "ko": "학생활동 및 취업관련 정보를 학생들이 직접 취재, 작성, 편집하여 매년 발간되는 학과 소식지",
-              "vi": "Bản tin của khoa phát hành hằng năm, do sinh viên trực tiếp lấy tin, viết và biên tập về hoạt động sinh viên và thông tin việc làm"
+              "ko": "학생활동 및 취업 관련 정보를 학생들이 직접 취재, 작성, 편집하여 매년 발간되는 학과 소식지"
             }
           ],
           "admission": {
@@ -8396,8 +8148,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "결혼과 가족, 휴먼서비스론, 인간발달",
-                "vi": "Hôn nhân và gia đình, Lý luận dịch vụ con người, Phát triển con người"
+                "ko": "결혼과가족, 휴먼서비스론, 심리학의이해, 사회복지학개론"
               }
             },
             {
@@ -8407,8 +8158,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "가족관계, 미술치료학개론, 인간행동과사회환경, 사회복지정책론, 집단상담및미술치료실습, 사회복지역사, 상담심리학, 색채및매체연구실습, 사회복지와문화다양성, 성격심리학, 장애아동의이해, 청소년상담",
-                "vi": "Quan hệ gia đình, Nhập môn trị liệu nghệ thuật, Hành vi con người và môi trường xã hội, Chính sách phúc lợi xã hội, Thực hành tư vấn nhóm và trị liệu nghệ thuật, Lịch sử phúc lợi xã hội, Tâm lý học tư vấn, Thực hành nghiên cứu màu sắc và chất liệu, Phúc lợi xã hội và đa dạng văn hóa, Tâm lý học nhân cách, Hiểu về trẻ khuyết tật, Tư vấn thanh thiếu niên"
+                "ko": "미술치료학개론, 가족관계, 상담심리학, 사회복지정책론, 가족상담및가족치료, 집단미술치료, 장애아동의이해, 사회복지문화다양성"
               }
             },
             {
@@ -8418,8 +8168,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "가족상담및가족치료, 미술심리진단평가, 사회복지조사론, 가족미술치료, 부모교육및상담, 사회복지법제와실천, 아동청소년상담및미술치료, 사회복지자료분석론, 심리평가와측정, 장애재활미술치료",
-                "vi": "Tư vấn gia đình và trị liệu gia đình, Chẩn đoán đánh giá tâm lý qua mỹ thuật, Phương pháp điều tra phúc lợi xã hội, Trị liệu nghệ thuật gia đình, Giáo dục và tư vấn cha mẹ, Pháp luật và thực hành phúc lợi xã hội, Tư vấn và trị liệu nghệ thuật cho trẻ em – thanh thiếu niên, Phân tích dữ liệu phúc lợi xã hội, Đánh giá và đo lường tâm lý, Trị liệu nghệ thuật phục hồi chức năng cho người khuyết tật"
+                "ko": "사회복지조사론, 사회복지행정론, 매체연구및실습, 청소년상담, 부모교육및상담, 사회복지자료분석론, 심리평가와측정, 장애아동미술재활"
               }
             },
             {
@@ -8429,8 +8178,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "가족생활교육, 미술치료현장실습, 사회복지실천기술론, 사회복지현장실습, 놀이치료원리와실습, 미술치료사례연구및슈퍼비전, 프로그램개발과평가, 국제사회복지론, 정신건강론",
-                "vi": "Giáo dục đời sống gia đình, Thực tập trị liệu nghệ thuật, Kỹ năng thực hành công tác xã hội, Thực tập phúc lợi xã hội, Nguyên lý và thực hành trị liệu bằng trò chơi, Nghiên cứu trường hợp và giám sát trị liệu nghệ thuật, Phát triển và đánh giá chương trình, Phúc lợi xã hội quốc tế, Sức khỏe tâm thần"
+                "ko": "미술심리진단평가, 건강가정현장실습, 프로그램개발과평가, 미술치료현장실습, 사회복지실천기술론, 놀이치료원리와실습, 정신건강론"
               }
             }
           ],
@@ -8608,9 +8356,6 @@
             },
             {
               "ko": "두려움 없는 창의적 사고와 표현"
-            },
-            {
-              "ko": "사람과 사람, 사람과 예술이 만나는 곳"
             }
           ],
           "description": {
@@ -8618,8 +8363,7 @@
             "vi": "Khoa Hội họa tập trung vào thực hành thành thạo các chất liệu và kỹ thuật đa dạng của phương Đông và phương Tây, song song với các lớp về nhiều phương tiện và truyền thông như tranh in, nhiếp ảnh, video và sắp đặt. Ngoài ra, trên nền tảng giáo dục lý thuyết chuyên sâu về truyền thống hội họa Hàn Quốc và Đông – Tây, cùng hiểu biết rộng về xu hướng và hiện trường mỹ thuật đương đại, khoa đào tạo nhân tài nghệ thuật sáng tạo dẫn dắt thời đại liên ngành tương lai."
           },
           "majorGuide": {
-            "ko": "회화전공은 회화의 정체성에 관한 확고한 인식과 현대미술의 다양성에 관한 폭넓은 이해를 토대로 21세기 미술을 선도할 창의적 작가를 육성합니다.",
-            "vi": "Chuyên ngành Hội họa đào tạo những nghệ sĩ sáng tạo dẫn đầu mỹ thuật thế kỷ 21, trên nền tảng nhận thức vững chắc về bản sắc của hội họa và hiểu biết rộng về sự đa dạng của mỹ thuật đương đại."
+            "ko": "회화과는 회화의 정체성에 관한 확고한 인식과 현대미술의 다양성에 관한 폭넓은 이해를 토대로 21세기 미술을 선도할 창의적 작가를 육성합니다."
           },
           "fields": [
             {
@@ -8643,8 +8387,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "기초교육과정은 체계적인 커리큘럼에 따라 창의적 사고의 기반이 되는 이론과 실기교육을 통합적으로 운영",
-                "vi": "Chương trình cơ bản vận hành tích hợp giáo dục lý thuyết và thực hành – nền tảng của tư duy sáng tạo – theo chương trình học bài bản"
+                "ko": "기초교육과정으로써 체계적인 커리큘럼에 따라 창의적 사고의 기반이 되는 이론과 실기교육을 통합적으로 운영"
               }
             },
             {
@@ -8665,8 +8408,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "스튜디오과정에서는 지도교수의 집중수업이 이루어지고, 학생은 졸업 작품 제작을 통해 창작능력 심화.",
-                "vi": "Trong chương trình studio, giảng viên hướng dẫn giảng dạy tập trung; sinh viên đào sâu năng lực sáng tác qua thực hiện đồ án tốt nghiệp."
+                "ko": "스튜디오과정에서는 지도교수의 집중수업이 이루어지고, 학생은 졸업 작품 제작을 통해 창작능력 심화"
               }
             }
           ],
@@ -8743,8 +8485,7 @@
           },
           "phone": "053-810-3320",
           "slogan": {
-            "ko": "트랜스아트과(융복합예술)는 동시대의 다양한 예술 활동들을 횡단하고 초월하는 융복합 예술을 선도합니다.",
-            "vi": "Khoa Nghệ thuật truyền thông (nghệ thuật liên ngành) dẫn đầu nghệ thuật liên ngành, vượt qua và kết nối các hoạt động nghệ thuật đa dạng của thời đại."
+            "ko": "동시대의 다양한 예술 활동들을 횡단하고 초월하는 융복합 예술 선도"
           },
           "tags": [
             {
@@ -8788,8 +8529,7 @@
                 "vi": "Năm 1"
               },
               "text": {
-                "ko": "기초교육과정체계적인 커리큘럼에 따라 창의적 사고의 기반이 되는 이론과 실기교육을 통합적으로 운영",
-                "vi": "Chương trình cơ bản vận hành tích hợp giáo dục lý thuyết và thực hành – nền tảng của tư duy sáng tạo – theo chương trình học bài bản"
+                "ko": "기초교육과정으로 체계적인 커리큘럼에 따라 창의적 사고의 기반이 되는 이론과 실기교육을 통합적으로 운영"
               }
             },
             {
@@ -8799,8 +8539,7 @@
                 "vi": "Năm 2"
               },
               "text": {
-                "ko": "트랜스아트전공의 기초가 되는 다양한 매체를 실습",
-                "vi": "Thực hành nhiều phương tiện – nền tảng của chuyên ngành Nghệ thuật truyền thông"
+                "ko": "트랜스아트전공의 기초가 되는 다양한 매체 실습"
               }
             },
             {
@@ -8810,8 +8549,7 @@
                 "vi": "Năm 3"
               },
               "text": {
-                "ko": "심화된 작업을 토대로 본인에게 적합한 매체를 선택하여 작업방향을 결정",
-                "vi": "Dựa trên các tác phẩm chuyên sâu, chọn phương tiện phù hợp với bản thân và xác định hướng sáng tác"
+                "ko": "심화된 작업을 토대로 본인에게 적합한 매체를 선택하여 작업방향 결정"
               }
             },
             {
@@ -8821,8 +8559,7 @@
                 "vi": "Năm 4"
               },
               "text": {
-                "ko": "스튜디오과정에서 학생은 본인이 선택한 지도교수와의 일대일 수업을 통해 졸업작품전을 준비하며 예술가로서의 역량을 키워나감",
-                "vi": "Trong chương trình studio, sinh viên chuẩn bị triển lãm tốt nghiệp qua các buổi học 1:1 với giảng viên hướng dẫn mình chọn, phát triển năng lực của một nghệ sĩ"
+                "ko": "스튜디오과정에서 학생은 본인이 선택한 지도교수와의 일대일 수업을 통해 졸업작품전을 준비하며 예술가로서의 역량 배양"
               }
             }
           ],
@@ -8832,8 +8569,7 @@
                 "ko": ""
               },
               "detail": {
-                "ko": "대학원 진학, 전업예술가, 공공조형물제작의 크레이티브 아티스트, 중등학교 미술교사, 미술및사진강사 (방과후 학교, 유치원, 아동미술학원, 입시미술학원, 문화센터), 영화미술감독, 무대디자이너, 광고디자이너, 사진영상촬영감독, 신문방송 프로듀서, 미술치료사, 미술비평가, 전시기획자, 미술관과 박물관의 학예연구원, 독립큐레이터, 아트디렉터, 문화기획자, 사진관련 산업체 사진가",
-                "vi": "Học cao học, nghệ sĩ chuyên nghiệp, nghệ sĩ sáng tạo chế tác công trình điêu khắc công cộng, giáo viên mỹ thuật trung học, giảng viên mỹ thuật và nhiếp ảnh (lớp sau giờ học, mẫu giáo, trung tâm mỹ thuật thiếu nhi, trung tâm luyện thi mỹ thuật, trung tâm văn hóa), đạo diễn mỹ thuật điện ảnh, nhà thiết kế sân khấu, nhà thiết kế quảng cáo, đạo diễn hình ảnh, nhà sản xuất báo chí – truyền hình, chuyên viên trị liệu bằng mỹ thuật, nhà phê bình mỹ thuật, người tổ chức triển lãm, nghiên cứu viên giám tuyển tại bảo tàng mỹ thuật và bảo tàng, giám tuyển độc lập, art director, người lên kế hoạch văn hóa, nhiếp ảnh gia tại doanh nghiệp ngành nhiếp ảnh"
+                "ko": "대학원 진학, 전업예술가, 공공조형물제작의 크레이티브 아티스트, 중등학교 미술교사, 미술 및 사진강사 (방과후 학교, 유치원, 아동미술학원, 입시미술학원, 문화센터), 영화미술감독, 무대디자이너, 광고디자이너, 사진영상촬영감독, 신문방송 프로듀서, 미술치료사, 미술비평가, 전시기획자, 미술관과 박물관의 학예연구원, 독립큐레이터, 아트디렉터, 문화기획자, 사진관련 산업체 사진가 등"
               }
             }
           ],
@@ -8859,6 +8595,9 @@
             {
               "ko": "대동제연계 캠퍼스조성사업",
               "vi": "Dự án tạo cảnh quan khuôn viên gắn với lễ hội trường"
+            },
+            {
+              "ko": "메타버스와 디지털공간을 위한 컴퓨터아트"
             }
           ],
           "admission": {
@@ -8896,18 +8635,39 @@
               "ko": "지역거점"
             },
             {
-              "ko": "문화융합디자인"
+              "ko": "AI융합디자인"
             }
           ],
           "description": {
-            "ko": "시각디자인은 다양한 정보의 전달과 효율적 커뮤니케이션을 위해 이미지와 텍스트의 관계를 탐구하고 시각화하는 전문분야이다. 전공분야는 그래픽디자인, 브랜드디자인, 편집출판디자인, 영상디자인, 멀티미디어디자인, UX/UI디자인 등으로 구성되어 있으며 이에 대한 실기와 이론 교과목을 편성하고 있다. 영남대학교 시각디자인학과는 융합형디자인대학, 문화융합디자인(교육부 CK-1사업) 특성화를 통해 지역의 디자인-산업-문화의 미래가치 발굴을 선도해왔으며, 지역 거점 디자인학과로 자리잡았다.",
-            "vi": "Thiết kế đồ họa (thị giác) là lĩnh vực chuyên môn nghiên cứu và trực quan hóa mối quan hệ giữa hình ảnh và văn bản để truyền tải thông tin đa dạng và giao tiếp hiệu quả. Chuyên ngành gồm thiết kế đồ họa, thiết kế thương hiệu, thiết kế biên tập – xuất bản, thiết kế video, thiết kế đa phương tiện, thiết kế UX/UI…, với các môn thực hành và lý thuyết tương ứng. Thông qua đặc thù hóa Trường Thiết kế hội tụ và Thiết kế hội tụ văn hóa (dự án CK-1 của Bộ Giáo dục), khoa đã dẫn đầu việc khai thác giá trị tương lai của thiết kế – công nghiệp – văn hóa địa phương và trở thành khoa thiết kế trọng điểm của khu vực."
+            "ko": "시각디자인은 다양한 정보의 전달과 효율적 커뮤니케이션을 위해 이미지와 텍스트의 관계를 탐구하고 시각화하는 전문분야이다. 전공분야는 그래픽디자인, 브랜드디자인, 편집출판디자인, 영상디자인, 멀티미디어디자인, UX/UI디자인 등으로 구성되어 있으며 이에 대한 실기와 이론 교과목을 편성하고 있다. 영남대학교 시각디자인학과는 융합형디자인대학, 문화융합디자인(교육부 사업) 특성화를 통해 지역의 디자인-산업-문화의 미래가치 발굴을 선도해왔으며, 첨단AI산업인재양성부트캠프사업, SW중심대학사업, 인문사회디지털융합인재양성사업 등 학제간 융합교육 기반을 확장하여 지역 거점 디자인학과로 자리잡았다."
           },
           "majorGuide": {
             "ko": "영남대학교 시각디자인학과는 ‘창의 디자인 인재 양성’과 ‘미래 디자인 가치 발굴’을 교육목표로 삼는다. 이를 실천하기 위한 전략으로 ‘프로젝트 중심 실기 교육’ ‘디자인 문화 연구’ ‘학제간 교육’ ‘협업 교육’의 방향을 세웠다.",
             "vi": "Mục tiêu giáo dục của khoa là 'đào tạo nhân tài thiết kế sáng tạo' và 'khai thác giá trị thiết kế tương lai'. Để thực hiện, khoa đề ra định hướng 'đào tạo thực hành lấy dự án làm trung tâm', 'nghiên cứu văn hóa thiết kế', 'giáo dục liên ngành' và 'giáo dục hợp tác'."
           },
-          "fields": [],
+          "fields": [
+            {
+              "ko": "그래픽디자인"
+            },
+            {
+              "ko": "편집출판디자인"
+            },
+            {
+              "ko": "BX디자인"
+            },
+            {
+              "ko": "UI/UX디자인"
+            },
+            {
+              "ko": "영상디자인"
+            },
+            {
+              "ko": "서비스디자인"
+            },
+            {
+              "ko": "캐릭터&애니메이션 등"
+            }
+          ],
           "curriculum": [],
           "careers": [
             {
@@ -9137,28 +8897,24 @@
           },
           "tags": [
             {
-              "ko": "생활제품디자인"
-            },
-            {
               "ko": "리빙디자인"
             },
             {
               "ko": "가구디자인"
             },
             {
-              "ko": "섬유디자인"
+              "ko": "세라믹디자인"
             },
             {
-              "ko": "세라믹디자인"
+              "ko": "텍스타일디자인",
+              "vi": "Thiết kế dệt may"
             }
           ],
           "description": {
-            "ko": "생활제품디자인학과는 21세기의 디지털 정보화시대의 새로운 영향력으로 부각되는 디자인 분야에서 글로벌화, 즉 디자인의 다변화와 국제 경쟁력 강화에 부응하는 현대적 감성과 예술적 감각이 돋보이는 디자인을 제시하고 있으며, 다양한 문화와의 공존과 조화를 바탕으로 현대인의 문화 및 생활환경 그리고 새로운 라이프 스타일의 구현을 통한 이상적인 삶의 변화를 추구하는 창의적인 디자이너 양성을 목표로 하고 있다.",
-            "vi": "Trong lĩnh vực thiết kế – một sức ảnh hưởng mới nổi bật của thời đại thông tin số thế kỷ 21 – Khoa Thiết kế Sản phẩm sinh hoạt đưa ra những thiết kế mang cảm quan hiện đại và nghệ thuật, đáp ứng xu hướng toàn cầu hóa, tức đa dạng hóa thiết kế và tăng cường năng lực cạnh tranh quốc tế; với mục tiêu đào tạo nhà thiết kế sáng tạo theo đuổi sự thay đổi lý tưởng của cuộc sống thông qua hiện thực hóa văn hóa, môi trường sống và lối sống mới của con người hiện đại trên nền tảng cùng tồn tại và hài hòa với các nền văn hóa đa dạng."
+            "ko": "생활제품디자인학과는 디지털 정보화 시대 속에서 국제 경쟁력과 창의적 감성을 갖춘 디자이너를 양성하는 것을 목표로 합니다. 다양한 문화와 조화를 이루며 현대인의 삶을 풍요롭게 하는 디자인을 통해 실생활에 적용 가능한 창의적 제품을 기획하고 제작할 수 있는 능력을 키울 수 있습니다."
           },
           "majorGuide": {
-            "ko": "생활제품디자인학과는 현대 주거환경에서 의, 식, 주 생활문화를 기반으로 텍스타일디자인, 세라믹디자인, 가구디자인, 디지털디자인, 공간디자인 등의 체계적인 디자인 교육을 통해 미래 리빙디자인 문화를 선도할 전문디자이너 육성 교육을 지향한다.",
-            "vi": "Dựa trên văn hóa đời sống ăn – mặc – ở trong môi trường sống hiện đại, khoa hướng tới đào tạo nhà thiết kế chuyên nghiệp dẫn đầu văn hóa thiết kế living tương lai thông qua giáo dục thiết kế bài bản về thiết kế dệt, thiết kế gốm, thiết kế đồ nội thất, thiết kế số, thiết kế không gian…"
+            "ko": "주거환경을 구성하는 가구, 세라믹, 텍스타일, 디지털, 공간디자인 등 다양한 영역을 융합한 디자인 교육을 제공합니다. 전공 분야에 대한 체계적인 교육을 통해 자신이 생활 속에서 필요했던 것들을 직접 현실화하며 실용성과 창의성을 동시에 키울 수 있습니다."
           },
           "fields": [],
           "curriculum": [],
@@ -9349,7 +9105,7 @@
           },
           "phone": "053-810-1570",
           "slogan": {
-            "ko": "중국 언어·문화·사회를 이해하는 진정한 글로벌 중국 실무전문가 양성!!"
+            "ko": "중국 언어·문화·사회를 이해하는 진정한 글로벌 중국 실무전문가 양성!"
           },
           "tags": [
             {
@@ -9513,8 +9269,7 @@
                 "vi": "Học lên cao học"
               },
               "detail": {
-                "ko": "북경대학, 상해교통대학, 남경사범대, Le Cordon Bleu Brisbone , 한국외국어대학교, 경희대학교, 단국대학교, 서울시립대학교, 영남대학교 등 국내외 유수대학 대학원 석박사 진학",
-                "vi": "Học thạc sĩ, tiến sĩ tại các trường đại học danh tiếng trong và ngoài nước như Đại học Bắc Kinh, Đại học Giao thông Thượng Hải, Đại học Sư phạm Nam Kinh, Le Cordon Bleu Brisbane, Đại học Ngoại ngữ Hankuk, Đại học Kyung Hee, Đại học Dankook, Đại học Thành phố Seoul, Đại học Yeungnam…"
+                "ko": "북경대학, 상해교통대학, 남경사범대, Le Cordon Bleu Brisbone, 한국외국어대학교, 경희대학교, 단국대학교, 서울시립대학교, 영남대학교 등 국내외 유수대학 대학원 석박사 진학"
               }
             }
           ],
@@ -9609,13 +9364,10 @@
               "ko": "사회복지"
             },
             {
-              "ko": "경제 등의"
+              "ko": "경제"
             },
             {
-              "ko": "융합학문으로서"
-            },
-            {
-              "ko": "국제개발새마을 전문가·실천가 양성"
+              "ko": "국제개발새마을 전문가"
             }
           ],
           "description": {
@@ -9712,10 +9464,22 @@
             "vi": "Quốc tế\n- Trong thời đại quốc tế hóa, hãy cùng tỏa sáng trên sân khấu thế giới!\nTiếng Hàn\n- Hãy trở thành người thầy của bạn bè khắp thế giới bằng tiếng Hàn\nGiáo dục\n- Chắp cánh để trở thành chuyên gia giáo dục."
           },
           "majorGuide": {
-            "ko": "국제한국어교육 전공에서는 세계인에게 한국어를 가르칠 전문가를 양성합니다. 한국어를 외국어로 배워야 하는 학습자들이 한국어교육 전문가를 기다립니다.",
-            "vi": "Chuyên ngành Giáo dục Ngôn ngữ Hàn Quốc quốc tế đào tạo chuyên gia dạy tiếng Hàn cho người dân khắp thế giới. Những người học tiếng Hàn như một ngoại ngữ đang chờ đợi các chuyên gia giáo dục tiếng Hàn."
+            "ko": "국제한국어교육전공은 국가공인 한국어교원 자격증을 취득하도록 국어기본법(2005)에 따른 교육과정을 운영합니다. 한국어를 널리 알리는 실천적 교육자, 세계화 전문가로 함께 성장합시다."
           },
-          "fields": [],
+          "fields": [
+            {
+              "ko": "외국어 교육자를 위한 내용\n제2 언어 습득론, 교수방법론, 교재론, 교실 언어 분석, 교사교육론 등"
+            },
+            {
+              "ko": "제2 언어 습득론, 교수방법론, 교재론, 교실 언어 분석, 교사교육론 등"
+            },
+            {
+              "ko": "한국어교원의 자질 향상을 위한 내용\n한국어교육 내용과 방법론, 평가론, 교육실습 등"
+            },
+            {
+              "ko": "한국어교육 내용과 방법론, 평가론, 교육실습 등"
+            }
+          ],
           "curriculum": [
             {
               "year": 1,
@@ -9765,8 +9529,7 @@
           "careers": [
             {
               "category": {
-                "ko": "국가 파견 국외 한국어교원",
-                "vi": "Giáo viên tiếng Hàn được nhà nước cử ra nước ngoài"
+                "ko": "한국어교원"
               },
               "detail": {
                 "ko": ""
@@ -9783,11 +9546,10 @@
             },
             {
               "category": {
-                "ko": "국내 다양한 기관의 한국어교원",
-                "vi": "Giáo viên tiếng Hàn tại nhiều cơ sở trong nước"
+                "ko": ""
               },
               "detail": {
-                "ko": ""
+                "ko": "다문화교육종사자\n다문화 코디네이터\n다문화언어지도사"
               }
             },
             {
@@ -9808,24 +9570,10 @@
           ],
           "programs": [
             {
-              "ko": "현재 107개국 대학에 한국어 수업이 열려 있습니다.",
-              "vi": "Hiện có các lớp tiếng Hàn tại các trường đại học ở 107 quốc gia."
+              "ko": "우리 학과는 한국어전공이 있는 국외 대학과 1:1로 교류합니다. 불가리아, 싱가포르, 영국, 튀르키예, 태국, 키르기스스탄 등지 한국어학과에 교환학생을 파견합니다."
             },
             {
-              "ko": "우리 학과는 한국어 전공이 있는 국외 대학과 1:1로 교류합니다. 불가리아, 싱가폴, 영국, 터키, 태국, 키르키즈스탄 등지 한국어학과에 교환학생을 파견합니다.",
-              "vi": "Khoa giao lưu 1:1 với các trường đại học nước ngoài có chuyên ngành tiếng Hàn, cử sinh viên trao đổi đến khoa tiếng Hàn ở Bulgaria, Singapore, Anh, Thổ Nhĩ Kỳ, Thái Lan, Kyrgyzstan…"
-            },
-            {
-              "ko": "우리 학과의 교수님은 한국국제교류재단의 지원을 받아 아시아, 유럽 등 5개국에 온라인 강좌를 송출 중입니다.",
-              "vi": "Với sự hỗ trợ của Quỹ Giao lưu Quốc tế Hàn Quốc, giảng viên của khoa đang phát các khóa học trực tuyến đến 5 quốc gia ở châu Á, châu Âu…"
-            },
-            {
-              "ko": "강좌가 송출 중인 학교에 인턴과 강의조교로 활동할 수 있습니다.",
-              "vi": "Sinh viên có thể làm thực tập sinh và trợ giảng tại các trường đang nhận khóa học trực tuyến."
-            },
-            {
-              "ko": "한국어 교육자로서 실력을 더할 다양한 비교과활동을 운영합니다. 한국인 학생은 다양한 외국어와 문화를 익히고, 외국인 학생은 한국어 실력을 더할 교육 프로그램에 참여합니다.",
-              "vi": "Khoa vận hành nhiều hoạt động ngoại khóa để nâng cao năng lực của nhà giáo dục tiếng Hàn. Sinh viên Hàn Quốc học nhiều ngoại ngữ và văn hóa, còn sinh viên quốc tế tham gia các chương trình nâng cao tiếng Hàn."
+              "ko": "학과 교수님의 강좌가 송출 중인 아시아, 유럽 등 9개국의 대학에 인턴과 강의조교로 활동할 수 있습니다."
             },
             {
               "ko": "한국어 전공은 한국어로 세계와 소통합니다. 멘토-멘티로 활동할 다양한 프로그램이 준비되어 있습니다.",
@@ -9869,8 +9617,7 @@
           },
           "phone": "053-810-7807",
           "slogan": {
-            "ko": "글로벌비즈니스를 선도하는 비즈니스 인재 양성",
-            "vi": "Đào tạo nhân tài kinh doanh dẫn đầu kinh doanh toàn cầu"
+            "ko": "경계를 초월하는 기업가정신으로 세상을 바꾸는 글로벌비즈니스 전문가 양성"
           },
           "tags": [
             {
@@ -9881,15 +9628,44 @@
             }
           ],
           "description": {
-            "ko": "글로벌비즈니스학과는 대한민국을 넘어 세계 각 지역의 비즈니스 현상에서 활약할 전문가를 양성하기 위해 2023년 신설되는 학과입니다. 글로벌 시대의 품격있는 미래 인재 양성을 위해 다양한 전공교육들과 아울러 다양한 문화적 소양(cultural literacy)과 연관된 교과목과 글로벌 커뮤니케이션 향상을 위한 외국어를 집중하여 학습함으로써 준비된 미래 세계인을 양성하고자 합니다.",
-            "vi": "Khoa Kinh doanh Toàn cầu được thành lập năm 2023 nhằm đào tạo chuyên gia hoạt động trong các hiện tượng kinh doanh không chỉ ở Hàn Quốc mà ở mọi khu vực trên thế giới. Để đào tạo nhân tài tương lai có phẩm chất trong thời đại toàn cầu, bên cạnh nhiều môn chuyên ngành, khoa tập trung vào các môn liên quan đến hiểu biết văn hóa (cultural literacy) và ngoại ngữ để nâng cao giao tiếp toàn cầu, hướng tới đào tạo những công dân thế giới tương lai đã sẵn sàng."
+            "ko": "글로벌비즈니스학과는 대한민국을 넘어 세계 각 지역의 비즈니스 현상에서 활약할 전문가를 양성하기 위해 설립된 학과입니다. 글로벌 시대의 품격있는 미래 인재 양성을 위해 다양한 전공교육들과 아울러 다양한 문화적 소양(cultural literacy)과 연관된 교과목과 글로벌 커뮤니케이션 향상을 위한 외국어를 집중하여 학습함으로써 준비된 미래 세계인을 양성하고자 합니다."
           },
           "majorGuide": {
             "ko": "글로벌비즈니스학과는 기존의 상경계열 전공에서 보여주지 못했던 차별화된 교육을 다음과 같이 제공하고자 합니다.",
             "vi": "Khoa Kinh doanh Toàn cầu mong muốn mang đến chương trình đào tạo khác biệt, điều mà các chuyên ngành kinh tế – thương mại truyền thống chưa có, như sau."
           },
           "fields": [],
-          "curriculum": [],
+          "curriculum": [
+            {
+              "year": 1,
+              "label": {
+                "ko": "1학년",
+                "vi": "Năm 1"
+              },
+              "text": {
+                "ko": "글로벌 기업경영의 기초를 다지는데 필요한 전공 기본과목 위주의 과정(경영학 원론, 경제학 원론, 기업회계의 이해 등)"
+              }
+            },
+            {
+              "year": 2,
+              "label": {
+                "ko": "2,3학년"
+              },
+              "text": {
+                "ko": "다양한 비즈니스 관련 전공과목 및 관심 어학 및 IT 과정 학습"
+              }
+            },
+            {
+              "year": 4,
+              "label": {
+                "ko": "4학년",
+                "vi": "Năm 4"
+              },
+              "text": {
+                "ko": "기업 실무에 필요한 비즈니스문제 해결 기반 (BPBL) 교육과정"
+              }
+            }
+          ],
           "careers": [
             {
               "category": {
@@ -10021,17 +9797,18 @@
           },
           "phone": null,
           "slogan": {
-            "ko": "인간과 사회에 대한 통찰력을 갖춘, 외국어 의사소통 및 실무 전문가 양성\n- 지금이 바로 응용중국어통번역을 공부할 적기입니다. -",
-            "vi": "Đào tạo chuyên gia giao tiếp ngoại ngữ và thực tiễn có hiểu biết sâu sắc về con người và xã hội\n- Bây giờ chính là thời điểm thích hợp để học Biên phiên dịch tiếng Trung ứng dụng. -"
+            "ko": "인간과 사회에 대한 통찰력을 갖춘, 외국어 의사소통 및 실무 전문가 양성"
           },
           "tags": [
             {
-              "ko": "인문학적 소양을 갖춘,\n첨단 기술 시대의 외국어 의사소통 실무 인재 양성"
+              "ko": "외국어 의사소통 실무 전문가 양성"
+            },
+            {
+              "ko": "지금이 바로 응용중국어통번역을 공부할 적기"
             }
           ],
           "description": {
-            "ko": "인공지능의 출현으로 인해 지금까지의 외국어 학습과 교육은 완전히 바뀌어야 합니다. 영남대 응용중국어통번역전공에서는 실질적인 외국어 커뮤니케이션 및 분야별 실무 지식을 동시에 배움으로써, 사회가 필요로 하는 외국어 의사소통 전문가를 양성합니다. 응용중국어통번역의 교육과정은 인공지능번역(언어) 분야의 국내 권위자(공학) 및 통번역 분야 전문가의 자문과 협조를 거친 것으로, 4차산업혁명시대 경쟁력을 갖춘 외국어 전공자의 필수 교육 내용을 담고 있습니다.",
-            "vi": "Với sự xuất hiện của trí tuệ nhân tạo, việc học và dạy ngoại ngữ cho đến nay cần thay đổi hoàn toàn. Chuyên ngành Biên phiên dịch tiếng Trung ứng dụng của Đại học Yeungnam đào tạo chuyên gia giao tiếp ngoại ngữ mà xã hội cần, bằng cách học đồng thời giao tiếp ngoại ngữ thực tế và kiến thức thực tiễn theo từng lĩnh vực. Chương trình học được xây dựng với sự tư vấn và hợp tác của chuyên gia hàng đầu trong nước về dịch máy trí tuệ nhân tạo (ngôn ngữ – kỹ thuật) và chuyên gia biên phiên dịch, chứa đựng nội dung thiết yếu cho người học ngoại ngữ có năng lực cạnh tranh trong thời đại Cách mạng công nghiệp 4.0."
+            "ko": "응용중국어통번역전공에서는 실질적인 외국어 커뮤니케이션 및 분야별 실무 지식을 동시에 배움으로써, 사회가 필요로 하는 외국어 의사소통 전문가를 양성합니다. 영남대학교는 18년의 중국어 통번역(중한-한중) 교육 경험이 있으며, 중국 전역 20개 세종학당에서 시행 예정인 통번역 교육 교재 및 평가 등을 주관하면서 전국 최고의 한중·중한 통번역 교육 능력을 입증하고 있습니다. 응용중국어통번역의 교육과정은 인공지능번역(언어) 분야의 국내 권위자(공학) 및 통번역 분야 전문가의 자문과 협조를 거친 것으로, 경쟁력을 갖춘 외국어 전공자의 필수 교육 내용을 담고 있습니다."
           },
           "majorGuide": {
             "ko": "각 분야 전문가에 의한 실무 교육으로, 전공 공부 따로 취업 공부 따로가 아니라, 전공 수업이 바로 취업 준비가 됩니다.\n뿐만 아니라 역사와 문화를 비롯하여 인공지능과 빅데이터 처리, 협상론 등 미래 인재로서 필요한 인문학적 기반 지식과 첨단 기술 이해를 위한 기초 지식도 눈높이 교육을 실시합니다.",
