@@ -5,7 +5,7 @@
   "languages": [
     { "code": "ko", "label": "한국어", "enabled": true, "fallback": [] },
     { "code": "vi", "label": "Tiếng Việt", "enabled": true, "fallback": ["en", "ko"] },
-    { "code": "en", "label": "English", "enabled": false, "fallback": ["ko"] },
+    { "code": "en", "label": "English", "enabled": true, "fallback": ["ko"] },
     { "code": "zh", "label": "中文", "enabled": false, "fallback": ["en", "ko"] },
     { "code": "mn", "label": "Монгол", "enabled": false, "fallback": ["en", "ko"] }
   ]
